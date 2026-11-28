@@ -1,0 +1,327 @@
+{
+  "id": "2026-668",
+  "localitate": "cluj",
+  "hcl": {
+    "nr": 668,
+    "an": 2026,
+    "data_sedinta": "2026-11-06",
+    "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-668-din-2026/",
+    "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-668.pdf"
+  },
+  "titlu": "P.U.Z. de urbanizare, str. Liviu Rusu – latura nordică (parcelare și construire locuințe individuale cu regim redus de înălțime)",
+  "plansa": {
+    "pagina_pdf": 15,
+    "dpi": 200,
+    "denumire": "A.03 Reglementări urbanistice (hotărârea o numește „Planșa A05 – Reglementări urbanistice – zonificare”)",
+    "scara": "1:500",
+    "nota": "PDF-ul are 17 pagini: pp. 1-2 hotărârea (textul de pe pagina hotărârii coincide cu cel scanat, fără articole adăugate), pp. 3-6 regulamentul local de urbanism (Anexa 1), p. 7 planșa redusă alb-negru pe A3, întoarsă, ștampilată ca anexă la hotărâre, pp. 8-13 avizul Arhitectului-șef nr. 51/6.04.2026, p. 14 planul anexat avizului de oportunitate, pp. 16-17 restul actelor. S-a folosit p. 15: aceeași planșă de reglementări, color, la mărime întreagă (4713×6732 px la 200 ppi), cu viza „Avizat spre neschimbare”. Scara reală a scanării, din potrivire: ~15,5 px/m (1:500 tipărită la ~98%). Proiect S.C. CSC Construction S.R.L. nr. 347/2025, februarie 2026. Legenda publicată cuprinde cheia simbolurilor, nota „Propunere urbanistică” (3 loturi Lid* de 800-1 049 mp, o locuință unifamilială pe parcelă, lotul 4 circulație) și caseta „Indici urbanistici propuși” (UTR Lid* și UTR Ve); peste partea dreaptă a acesteia se suprapune ștampila RUR a urbanistului, care a rămas parțial în decupaj ca să nu se taie regimul de înălțime. Au rămas pe dinafară: caseta „Amplasament”, estimarea traficului și calculul locurilor de parcare, tabelul „Zonificare funcțională”, inventarul de coordonate, profilurile transversale, cartușul și semnăturile. Planșa nu scrie nume de proprietari pe loturi; numele de pe parcelele vecine din est (zona PUZ-ului HCL 197/2025), cartușul și semnăturile digitale sunt în afara conturului, deci nu s-a acoperit nimic."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Tabelul „Coordonate pct. de contur” de pe planșă: 35 de puncte (800-834), X (Nord) / Y (Est) în Stereo 70, cu lungimile laturilor D(i,i+1); tabelul nu tipărește suprafața, care e luată din legendă și din hotărâre (zona reglementată 3 768 mp). Puncte de control pe colțurile liniei negre groase a limitei (marginită de liniuțe roșii spre interior și albastre spre exterior): 800 (NV), 803 (NE), 810 (E), 815 (SE), 823 (SV) și 821 (S). Verificare: colțurile 809 și 816 și trei cruci ale caroiajului Stereo 70 de 20 m de pe planșă (E 391520/N 580860, E 391500/N 580720, E 391540/N 580780), neetichetate, dar fără ambiguitate: potrivirea pe inventar le plasează la sub 1 m de crucile desenate, iar pasul e de 20 m.",
+    "suprafata_declarata_m2": 3768.0,
+    "puncte": {
+      "800": [
+        580860.112,
+        391493.606
+      ],
+      "801": [
+        580860.111,
+        391498.611
+      ],
+      "802": [
+        580860.249,
+        391503.19
+      ],
+      "803": [
+        580860.656,
+        391516.708
+      ],
+      "804": [
+        580854.992,
+        391517.156
+      ],
+      "805": [
+        580848.462,
+        391516.726
+      ],
+      "806": [
+        580828.312,
+        391514.633
+      ],
+      "807": [
+        580818.407,
+        391513.545
+      ],
+      "808": [
+        580808.809,
+        391512.712
+      ],
+      "809": [
+        580801.05,
+        391512.078
+      ],
+      "810": [
+        580794.746,
+        391540.169
+      ],
+      "811": [
+        580790.829,
+        391538.176
+      ],
+      "812": [
+        580780.449,
+        391533.027
+      ],
+      "813": [
+        580765.825,
+        391527.062
+      ],
+      "814": [
+        580766.169,
+        391526.223
+      ],
+      "815": [
+        580746.437,
+        391519.294
+      ],
+      "816": [
+        580753.054,
+        391504.283
+      ],
+      "817": [
+        580743.833,
+        391501.941
+      ],
+      "818": [
+        580741.037,
+        391501.101
+      ],
+      "819": [
+        580726.163,
+        391497.621
+      ],
+      "820": [
+        580719.162,
+        391495.983
+      ],
+      "821": [
+        580708.701,
+        391493.535
+      ],
+      "822": [
+        580709.676,
+        391489.663
+      ],
+      "823": [
+        580710.572,
+        391485.449
+      ],
+      "824": [
+        580717.436,
+        391485.843
+      ],
+      "825": [
+        580734.738,
+        391487.103
+      ],
+      "826": [
+        580750.33,
+        391488.207
+      ],
+      "827": [
+        580761.595,
+        391489.009
+      ],
+      "828": [
+        580773.351,
+        391490.058
+      ],
+      "829": [
+        580779.691,
+        391490.422
+      ],
+      "830": [
+        580788.598,
+        391491.111
+      ],
+      "831": [
+        580801.909,
+        391492.068
+      ],
+      "832": [
+        580810.069,
+        391492.879
+      ],
+      "833": [
+        580828.828,
+        391493.03
+      ],
+      "834": [
+        580848.97,
+        391493.511
+      ]
+    },
+    "laturi_declarate_m": {
+      "800": 5.005,
+      "801": 4.581,
+      "802": 13.524,
+      "803": 5.682,
+      "804": 6.544,
+      "805": 20.258,
+      "806": 9.965,
+      "807": 9.634,
+      "808": 7.785,
+      "809": 28.79,
+      "810": 4.395,
+      "811": 11.587,
+      "812": 15.794,
+      "813": 0.907,
+      "814": 20.913,
+      "815": 16.405,
+      "816": 9.514,
+      "817": 2.919,
+      "818": 15.276,
+      "819": 7.19,
+      "820": 10.744,
+      "821": 3.993,
+      "822": 4.308,
+      "823": 6.875,
+      "824": 17.348,
+      "825": 15.631,
+      "826": 11.294,
+      "827": 11.803,
+      "828": 6.35,
+      "829": 8.934,
+      "830": 13.345,
+      "831": 8.2,
+      "832": 18.76,
+      "833": 20.148,
+      "834": 11.142
+    },
+    "nota": "Colțurile sudice (821, 823, pe marginea de jos a fâșiei de lărgire a str. Liviu Rusu) cad pe planșă cu ~1 m mai la sud decât le prezice o potrivire numai pe colțurile din nord și mijloc; crucea de caroiaj de lângă 820 arată aceeași deplasare, deci e o deformare a scanării (foaia are urme de împăturire), nu o citire greșită. Cu 821 și 823 printre punctele de control, rezidualele rămân sub 0,33 m. Crucile de pe coloana E 391540 cad cu 0,5-0,8 m mai la sud decât potrivirea, tot din deformarea locală a foii. Punctele 813-814 sunt o frântură de 0,9 m pe latura de est (prea mică pentru reper), iar celelalte vârfuri sunt pe aliniamente aproape drepte."
+  },
+  "gcp_px": {
+    "800": [
+      1370,
+      2689
+    ],
+    "803": [
+      1729,
+      2683
+    ],
+    "810": [
+      2091,
+      3708
+    ],
+    "815": [
+      1774,
+      4460
+    ],
+    "823": [
+      1246,
+      5030
+    ],
+    "821": [
+      1372,
+      5050
+    ]
+  },
+  "verificare_px": {
+    "809": [
+      1657,
+      3608
+    ],
+    "816": [
+      1537,
+      4357
+    ],
+    "C391520_580860": [
+      1778,
+      2693
+    ],
+    "C391500_580720": [
+      1472,
+      4881
+    ],
+    "C391540_580780": [
+      2091,
+      3949
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      3990,
+      2742,
+      4617,
+      4544
+    ],
+    [
+      3990,
+      4776,
+      4617,
+      4960
+    ],
+    [
+      3990,
+      5180,
+      4432,
+      5506
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Lid*",
+      "denumire": "Locuințe cu regim redus de înălțime, de mică densitate, pe teritorii fără infrastructură completă: locuințe individuale (unifamiliale), izolate, cu anexele lor; loturile 1-3",
+      "pot_max": "20%",
+      "cut_max": "0,4",
+      "h_max": "8 m la cornișă sau atic, 12 m la coamă; două niveluri supraterane: (S)+P+M, (S)+P+1 sau D+P"
+    },
+    {
+      "cod": "Ve",
+      "denumire": "Zonă verde de protecție a apelor sau cu rol de culoar ecologic, în interiorul loturilor (200 mp după tabelul de zonificare al planșei); se mențin prevederile R.L.U. al P.U.G."
+    }
+  ],
+  "valabilitate": {
+    "ani": 7,
+    "pana_la": "2033-11-06",
+    "verificat": "2026-11-28: Art. 2, șapte ani de la aprobare; nicio prelungire sau modificare în indexul hotărârilor P.U.Z. (actualizat 2026-11-28)."
+  },
+  "prelungiri": [],
+  "modifica": [],
+  "modificat_de": [],
+  "diferente_fata_de_plansa": [
+    "Înălțimea la coamă: planșa scrie „H_max coamă = 10,00 m”; hotărârea (Art. 1) permite 12 m la coamă. La cornișă/atic ambele dau 8 m.",
+    "Pentru UTR Ve planșa dă POT max 1% și CUT max 1; hotărârea (Art. 1) spune doar că pentru terenul din UTR Ve se mențin prevederile RLU al PUG.",
+    "Hotărârea numește planșa anexă „A05 – Reglementări urbanistice – zonificare”; cartușul planșei scrie nr. A.03, „Reglementări urbanistice”.",
+    "Hotărârea (Art. 1) adaugă reguli pe care planșa nu le are: garajele retrase cu min. 6 m de la aliniament și cu min. 12 m de la limita posterioară, toate clădirile în fâșia de 25 m de la aliniament (edicule de grădină de cel mult 15 mp în total), retragerea posterioară cel puțin egală cu înălțimea clădirii."
+  ],
+  "conditii": [
+    "Suprafața necesară regularizării str. Liviu Rusu pe tronsonul adiacent PUZ se dezmembrează din parcelele inițiale și se înscrie în CF ca „drum” înainte de autorizațiile de construire pe parcele; până la recepția locuințelor se aduce la strat de uzură.",
+    "Strada A (lotul 4; ampriză 7,5 m: 6 m carosabil și trotuar de 1,5 m) se înscrie în CF ca „drum” înainte de autorizațiile de construire; până la recepția locuințelor se echipează edilitar și se aduce la strat de uzură, pe baza unui proiect autorizat, cu iluminat stradal și acces public nelimitat.",
+    "Accesul auto la teren se face din str. Liviu Rusu, iar pe parcele doar din strada A; fiecare parcelă are un singur acces auto (cel mult 5 m lățime) și unul pietonal.",
+    "Parcarea se face exclusiv în interiorul parcelei: cel puțin un loc pentru clădiri cu aria utilă sub 100 mp și două peste 100 mp.",
+    "În zonă nu există canalizare publică: apele uzate menajere se colectează în sisteme individuale în parcelă; apele pluviale se gestionează prin acumulare sau retenție și nu se pot dirija spre domeniul public sau spre vecini.",
+    "Cablurile nu se pot monta aerian; firidele de branșament se integrează în împrejmuire; fiecare parcelă are o platformă de deșeuri accesibilă din spațiul public.",
+    "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ],
+  "repere": {
+    "C391520_580860": [
+      580860.0,
+      391520.0
+    ],
+    "C391500_580720": [
+      580720.0,
+      391500.0
+    ],
+    "C391540_580780": [
+      580780.0,
+      391540.0
+    ]
+  },
+  "hotarare_text": "documente/2026-668/hotarare.txt"
+}
