@@ -264,6 +264,115 @@
   ]
  },
  {
+  "id": "2026-669",
+  "localitate": "cluj",
+  "hcl": "669/2026",
+  "data": "2026-11-06",
+  "titlu": "P.U.Z. – parcelare și construire locuințe cu regim redus de înălțime, str. Fabricii de Cărămidă nr. 22",
+  "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-669-din-2026/",
+  "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-669.pdf",
+  "utr": [
+   {
+    "cod": "Lip*",
+    "denumire": "Locuințe cu regim redus de înălțime pe parcelar de tip urban: locuințe individuale (unifamiliale) cuplate pe parcelele 1-4 și o locuință semicolectivă izolată pe parcela 5, cu anexele lor",
+    "pot_max": "35%",
+    "cut_max": "0,9",
+    "h_max": "8 m la cornișă, 12 m maxim; trei niveluri supraterane: (S)+P+1+M/R sau D+P+M/R; ultimul nivel retras cu cel puțin 1,8 m spre stradă"
+   }
+  ],
+  "suprafata_m2": 2510,
+  "imagine": "puz/2026-669/plansa.webp",
+  "bounds": {
+   "west": 23.5500641,
+   "south": 46.7836842,
+   "east": 23.5508613,
+   "north": 46.7843882
+  },
+  "limita": [
+   [
+    23.5505816,
+    46.7843668
+   ],
+   [
+    23.5508219,
+    46.7843058
+   ],
+   [
+    23.5508094,
+    46.7842597
+   ],
+   [
+    23.5507946,
+    46.7841869
+   ],
+   [
+    23.5507793,
+    46.7841226
+   ],
+   [
+    23.5507652,
+    46.7840356
+   ],
+   [
+    23.5507461,
+    46.7839229
+   ],
+   [
+    23.55072,
+    46.7837837
+   ],
+   [
+    23.5507054,
+    46.7837096
+   ],
+   [
+    23.5504957,
+    46.7837516
+   ],
+   [
+    23.5502499,
+    46.7838106
+   ],
+   [
+    23.5501215,
+    46.7838378
+   ],
+   [
+    23.5500898,
+    46.7841949
+   ],
+   [
+    23.5502898,
+    46.7841584
+   ],
+   [
+    23.5504962,
+    46.7841208
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "inventar de coordonate Stereo70",
+   "puncte": 4,
+   "rms_m": 0.17
+  },
+  "legenda": "puz/2026-669/legenda.webp",
+  "valabilitate": {
+   "ani": 7,
+   "pana_la": "2033-11-06"
+  },
+  "diferente_fata_de_plansa": [
+   "Planșa arată retragerea față de limita posterioară ca „retragere min. 6 m”; hotărârea (Art. 1) cere o distanță cel puțin egală cu înălțimea clădirii, dar nu mai puțin de 6 m, iar garajele retrase cu cel puțin 6 m.",
+   "Pentru UTR-Lip* planșa dă indicatorii și regimul de înălțime; hotărârea (Art. 1) adaugă retragerea ultimului nivel cu cel puțin 1,8 m spre stradă, retragerea garajelor de min. 6 m față de aliniament și regimul de construire (cuplat pe parcelele 1-4, izolat pe parcela 5)."
+  ],
+  "conditii": [
+   "Terenul pentru regularizarea str. Zânelor (lotul 6, 35 mp) și cel pentru aleea de acces cu ampriză de 9 m (lotul 7, 440 mp) se dezmembrează și se înscriu în CF ca „drum” înainte de autorizațiile de construire pentru locuințe; până la recepția locuințelor se aduc la strat de uzură.",
+   "Aleea propusă, care deservește parcelele 1-4 din str. Fabricii de Cărămidă, se echipează edilitar și se amenajează pe baza unui proiect autorizat și are acces public nelimitat; parcela 5 are acces din str. Zânelor regularizată.",
+   "Accesele se amenajează cu bordură teșită, fără modificarea cotei trotuarului existent (NP 051/2012); pe fiecare parcelă, un singur acces auto (cel mult 5 m lățime) și unul pietonal.",
+   "Autorizația de construire se eliberează după avizul favorabil al structurii de specialitate a Consiliului Județean Cluj, conform condițiilor din avizul Arhitectului șef al județului nr. 84/26.11.2025.",
+   "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ]
+ },
+ {
   "id": "2026-628",
   "localitate": "cluj",
   "hcl": "628/2026",

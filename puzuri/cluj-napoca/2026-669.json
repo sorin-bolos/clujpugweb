@@ -1,0 +1,180 @@
+{
+  "id": "2026-669",
+  "localitate": "cluj",
+  "hcl": {
+    "nr": 669,
+    "an": 2026,
+    "data_sedinta": "2026-11-06",
+    "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-669-din-2026/",
+    "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-669.pdf"
+  },
+  "titlu": "P.U.Z. – parcelare și construire locuințe cu regim redus de înălțime, str. Fabricii de Cărămidă nr. 22",
+  "plansa": {
+    "pagina_pdf": 7,
+    "dpi": 200,
+    "denumire": "U.04 Plan reglementări urbanistice",
+    "scara": "1:500",
+    "nota": "PDF-ul are 7 pagini: pp. 1-2 hotărârea (textul de pe pagina hotărârii coincide cu cel scanat, fără articole adăugate), pp. 3-5 regulamentul local de urbanism (Anexa 1), p. 6 planșa U.04 alb-negru, ștampilată „Anexa nr. 2 la Hotărârea nr. 669/2026”, p. 7 aceeași planșă color, cu viza „Avizat spre neschimbare” a Arhitectului șef (avizul nr. 37/30.03.2026). S-a folosit p. 7, mai clară (A3, 3307×2339 px la 200 ppi). Scara reală a scanării, din potrivire: ~15,4 px/m (1:500 tipărită la ~98%). Proiect S.C. Arhitectura Nouă S.R.L. nr. 378/10/2024, ian. 2026. Legenda publicată cuprinde cheia simbolurilor și caseta UTR-Lip* cu indicatorii. Au rămas pe dinafară: tabelul „Parcelar propus” (loturile 1-4 de min. 360 mp, lotul 5 de min. 500 mp, lotul 6 de 35 mp dezmembrat pentru str. Zânelor, lotul 7 de 440 mp pentru aleea de acces), bilanțul teritorial, inventarul de coordonate, cartușul, ștampilele și semnăturile. Planșa nu scrie nume de proprietari pe loturi; semnăturile digitale de pe planșă și cartușul sunt în afara conturului, deci nu s-a acoperit nimic."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Inventar de coordonate „Parcela (nr. cad. 298540)” de pe planșă: 15 puncte, Nord X / Est Y în Stereo 70, cu lungimile laturilor D(i,i+1), S = 2509,99 mp și P = 233,250 m. Puncte de control luate pe colțurile liniei roșii punctate „Parcelă reglementată”: 13 (NV), 12 (SV), 9 (SE), 2 (NE); verificare: colțul 1 (capătul de vest al frontului la str. Zânelor) și colțul interior 15.",
+    "suprafata_declarata_m2": 2509.99,
+    "puncte": {
+      "1": [
+        588213.969,
+        389466.634
+      ],
+      "2": [
+        588206.855,
+        389484.858
+      ],
+      "3": [
+        588201.745,
+        389483.812
+      ],
+      "4": [
+        588193.675,
+        389482.53
+      ],
+      "5": [
+        588186.557,
+        389481.231
+      ],
+      "6": [
+        588176.904,
+        389479.982
+      ],
+      "7": [
+        588164.408,
+        389478.289
+      ],
+      "8": [
+        588148.974,
+        389476.016
+      ],
+      "9": [
+        588140.756,
+        389474.753
+      ],
+      "10": [
+        588145.724,
+        389458.829
+      ],
+      "11": [
+        588152.62,
+        389440.184
+      ],
+      "12": [
+        588155.821,
+        389430.433
+      ],
+      "13": [
+        588195.553,
+        389428.742
+      ],
+      "14": [
+        588191.221,
+        389443.94
+      ],
+      "15": [
+        588186.751,
+        389459.618
+      ]
+    },
+    "laturi_declarate_m": {
+      "1": 19.563,
+      "2": 5.216,
+      "3": 8.171,
+      "4": 7.236,
+      "5": 9.733,
+      "6": 12.61,
+      "7": 15.6,
+      "8": 8.314,
+      "9": 16.681,
+      "10": 19.879,
+      "11": 10.263,
+      "12": 39.768,
+      "13": 15.803,
+      "14": 16.303,
+      "15": 28.108
+    },
+    "perimetru_declarat_m": 233.25,
+    "nota": "Pe planșă, punctele negre de pe liniile subțiri de lângă limită (13, 1, 2, 14) sunt capetele cotelor (14,25 / 13,72 / 13,22 pe latura de nord, 19,66 la str. Zânelor, 30,00 pe latura de vest), trase la ~1 m în afara limitei; o potrivire pe ele întindea planșa cu ~2 % pe verticală (cota de 30,00 m măsoară 459 px, adică 15,3 px/m, cât dă și potrivirea pe colțurile liniei roșii). De aceea s-au folosit colțurile liniei roșii punctate. Latura de est (2-9) și cea de sud (9-12) au doar frânturi mici, deci n-au puncte bune de verificare. Planșa mai are tabelele „Parcela (C1)” (puncte 16-21, 45,34 mp) și „Parcela (C2)” (puncte 18-20, 22-29, 111,27 mp): construcțiile existente C1 și C2 din interiorul parcelei, nu limite; nu intră în contur."
+  },
+  "gcp_px": {
+    "13": [
+      1204,
+      902
+    ],
+    "12": [
+      1226,
+      1510
+    ],
+    "9": [
+      1917,
+      1741
+    ],
+    "2": [
+      2066,
+      729
+    ]
+  },
+  "verificare_px": {
+    "1": [
+      1781,
+      615
+    ],
+    "15": [
+      1680,
+      1032
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      2552,
+      88,
+      3214,
+      842
+    ],
+    [
+      2552,
+      925,
+      3214,
+      1140
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Lip*",
+      "denumire": "Locuințe cu regim redus de înălțime pe parcelar de tip urban: locuințe individuale (unifamiliale) cuplate pe parcelele 1-4 și o locuință semicolectivă izolată pe parcela 5, cu anexele lor",
+      "pot_max": "35%",
+      "cut_max": "0,9",
+      "h_max": "8 m la cornișă, 12 m maxim; trei niveluri supraterane: (S)+P+1+M/R sau D+P+M/R; ultimul nivel retras cu cel puțin 1,8 m spre stradă"
+    }
+  ],
+  "valabilitate": {
+    "ani": 7,
+    "pana_la": "2033-11-06",
+    "verificat": "2026-11-28: Art. 2, șapte ani de la aprobare; nicio prelungire sau modificare în indexul hotărârilor P.U.Z. (actualizat 2026-11-28)."
+  },
+  "prelungiri": [],
+  "modifica": [],
+  "modificat_de": [],
+  "diferente_fata_de_plansa": [
+    "Planșa arată retragerea față de limita posterioară ca „retragere min. 6 m”; hotărârea (Art. 1) cere o distanță cel puțin egală cu înălțimea clădirii, dar nu mai puțin de 6 m, iar garajele retrase cu cel puțin 6 m.",
+    "Pentru UTR-Lip* planșa dă indicatorii și regimul de înălțime; hotărârea (Art. 1) adaugă retragerea ultimului nivel cu cel puțin 1,8 m spre stradă, retragerea garajelor de min. 6 m față de aliniament și regimul de construire (cuplat pe parcelele 1-4, izolat pe parcela 5)."
+  ],
+  "conditii": [
+    "Terenul pentru regularizarea str. Zânelor (lotul 6, 35 mp) și cel pentru aleea de acces cu ampriză de 9 m (lotul 7, 440 mp) se dezmembrează și se înscriu în CF ca „drum” înainte de autorizațiile de construire pentru locuințe; până la recepția locuințelor se aduc la strat de uzură.",
+    "Aleea propusă, care deservește parcelele 1-4 din str. Fabricii de Cărămidă, se echipează edilitar și se amenajează pe baza unui proiect autorizat și are acces public nelimitat; parcela 5 are acces din str. Zânelor regularizată.",
+    "Accesele se amenajează cu bordură teșită, fără modificarea cotei trotuarului existent (NP 051/2012); pe fiecare parcelă, un singur acces auto (cel mult 5 m lățime) și unul pietonal.",
+    "Autorizația de construire se eliberează după avizul favorabil al structurii de specialitate a Consiliului Județean Cluj, conform condițiilor din avizul Arhitectului șef al județului nr. 84/26.11.2025.",
+    "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ],
+  "hotarare_text": "documente/2026-669/hotarare.txt"
+}
