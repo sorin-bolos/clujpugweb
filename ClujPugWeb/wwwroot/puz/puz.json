@@ -660,6 +660,79 @@
   ]
  },
  {
+  "id": "2026-666",
+  "localitate": "cluj",
+  "hcl": "666/2026",
+  "data": "2026-11-06",
+  "titlu": "P.U.Z. – Corectare limită U.T.R. între U.T.R. S_Et, U.T.R. S_Is și U.T.R. Lc_A și construire imobil cu funcțiuni terțiare – str. Ciobanului nr. 8",
+  "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-666-din-2026/",
+  "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-666.pdf",
+  "utr": [
+   {
+    "cod": "S_Et_C",
+    "denumire": "Subzonă de activități economice cu caracter terțiar situată în zonă cu caracter rezidențial; funcțiune predominantă: activități economice de tip terțiar (turism); regim de construire izolat",
+    "pot_max": "40%",
+    "cut_max": "1,8",
+    "h_max": "15 m la aticul ultimului nivel neretras; 4 niveluri supraterane: (1-2S)+P+3E"
+   }
+  ],
+  "suprafata_m2": 532,
+  "imagine": "puz/2026-666/plansa.webp",
+  "bounds": {
+   "west": 23.5478634,
+   "south": 46.7562353,
+   "east": 23.5482558,
+   "north": 46.7565463
+  },
+  "limita": [
+   [
+    23.5482303,
+    46.756293
+   ],
+   [
+    23.5480098,
+    46.7562521
+   ],
+   [
+    23.5479785,
+    46.7562669
+   ],
+   [
+    23.547889,
+    46.7564864
+   ],
+   [
+    23.5481402,
+    46.7565289
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "inventar de coordonate Stereo70",
+   "puncte": 4,
+   "rms_m": 0.04
+  },
+  "legenda": "puz/2026-666/legenda.webp",
+  "valabilitate": {
+   "ani": 5,
+   "pana_la": "2031-11-06"
+  },
+  "diferente_fata_de_plansa": [
+   "Planșa dă pentru UTR S_Et_C doar suprafața, POT 40% și CUT 1,8; hotărârea (Art. 1) adaugă regimul de înălțime (max. 4 niveluri supraterane, (1-2S)+P+3E), înălțimea maximă de 15 m la atic, regimul de construire izolat și funcțiunea predominantă (turism).",
+   "Nota de pe planșă propune cel mult 6 locuri de parcare, toate la subsol (unul pentru aprovizionare); hotărârea (Art. 1) cere parcarea în interiorul parcelei, la sol și în subsoluri, cu necesarul dimensionat conform Anexei 2 a Regulamentului PUG."
+  ],
+  "conditii": [
+   "Prin P.U.Z. se corectează limita dintre UTR S_Et, S_Is și Lc_A astfel încât toată parcela (nr. cad. 268716, 532 mp) să intre în subzona de activități terțiare S_Et_C.",
+   "Retrageri: min. 1,5 m față de aliniament (str. Ciobanului), min. 4,5 m față de limitele laterale și min. 6 m față de limita posterioară.",
+   "Accesul pe parcelă se face din str. Ciobanului; accesul auto se amenajează prin grija și pe cheltuiala investitorului, fără modificarea cotei trotuarului existent, cu bordură teșită (NP 051/2012), conform avizului Serviciului Siguranța Circulației nr. 417775/446/30.03.2026.",
+   "Intrarea în incintă trebuie prioritizată față de ieșire printr-o instalație de semaforizare, funcțională la recepție și pe toată durata de existență a clădirii.",
+   "Parcarea se organizează în interiorul parcelei, la sol și în subsoluri, cu necesarul dimensionat conform Anexei 2 a Regulamentului PUG.",
+   "Clădirile se racordează la rețelele edilitare publice; cablurile aeriene sunt interzise (cu excepția iluminatului decorativ și a evenimentelor publice autorizate).",
+   "Deșeurile se colectează selectiv, pe 5 fracții, în spații amenajate în clădire sau în exterior (cu spălare și canalizare); ediculele se autorizează odată cu celelalte construcții, pe baza unui proiect tehnic complet.",
+   "La faza D.T.A.C. proiectul se avizează în Comisia de Estetică Urbană.",
+   "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ]
+ },
+ {
   "id": "2026-628",
   "localitate": "cluj",
   "hcl": "628/2026",
