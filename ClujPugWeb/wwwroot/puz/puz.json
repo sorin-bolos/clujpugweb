@@ -570,6 +570,96 @@
   ]
  },
  {
+  "id": "2026-667",
+  "localitate": "cluj",
+  "hcl": "667/2026",
+  "data": "2026-11-06",
+  "titlu": "P.U.Z. – Construire locuințe cu regim redus de înălțime, Colonia Borhanci nr. 72",
+  "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-667-din-2026/",
+  "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-667.pdf",
+  "utr": [
+   {
+    "cod": "Liu*",
+    "denumire": "Locuințe cu regim redus de înălțime dispuse pe un parcelar de tip urban: locuințe individuale (unifamiliale) și familiale (două unități locative pe parcelă, suprapuse sau alipite), cu anexele lor; regim de construire izolat; parcelele nr. cad. 286449 și 286450",
+    "pot_max": "35%",
+    "cut_max": "0,9",
+    "h_max": "8 m la cornișă sau atic, 12 m la coamă sau la aticul nivelului retras; trei niveluri supraterane: (S)+P+E+M/R sau D+P+M/R; ultimul nivel retras cu cel puțin 1,8 m spre stradă"
+   },
+   {
+    "cod": "Ve",
+    "denumire": "Zonă verde de protecție a apelor sau cu rol de culoar ecologic: fâșia de 27 mp de pe latura de sud-vest a parcelei 286449; se mențin prevederile R.L.U. al P.U.G."
+   }
+  ],
+  "suprafata_m2": 1259,
+  "imagine": "puz/2026-667/plansa.webp",
+  "bounds": {
+   "west": 23.6393421,
+   "south": 46.7488893,
+   "east": 23.6400082,
+   "north": 46.7494135
+  },
+  "limita": [
+   [
+    23.6395955,
+    46.7489804
+   ],
+   [
+    23.6395323,
+    46.7489145
+   ],
+   [
+    23.6394822,
+    46.7489573
+   ],
+   [
+    23.6393735,
+    46.7490738
+   ],
+   [
+    23.6395047,
+    46.7492271
+   ],
+   [
+    23.6396441,
+    46.7493902
+   ],
+   [
+    23.6399716,
+    46.7492419
+   ],
+   [
+    23.6398204,
+    46.7490842
+   ],
+   [
+    23.639683,
+    46.7489408
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "inventar de coordonate Stereo70",
+   "puncte": 5,
+   "rms_m": 0.06
+  },
+  "legenda": "puz/2026-667/legenda.webp",
+  "valabilitate": {
+   "ani": 7,
+   "pana_la": "2033-11-06"
+  },
+  "diferente_fata_de_plansa": [
+   "Planșa desenează retragerile minime: 5 m față de aliniament (aleea nr. cad. 286448), 3 m față de limitele laterale și 6 m față de limita posterioară; hotărârea (Art. 1) cere lateral cel puțin jumătate din înălțimea clădirii (min. 3 m) și posterior cel puțin înălțimea clădirii (min. 6 m).",
+   "Hotărârea (Art. 1) adaugă reguli pe care planșa nu le are: înălțimea maximă de 8 m la cornișă/atic și 12 m la coamă, ultimul nivel retras cu min. 1,8 m spre stradă, garajele retrase cu min. 6 m de la aliniament și de la limita posterioară (alipite limitelor laterale doar cu calcan de cel mult 2,8 m), toate clădirile în fâșia de 25 m de la aliniament (edicule de grădină de cel mult 15 mp în total)."
+  ],
+  "conditii": [
+   "Accesul pe parcele se face din aleea de interes local nr. cad. 286448, care se desprinde din str. Borhanciului; pe o parcelă, câte un acces pietonal și un acces carosabil (cel mult 3 m lățime) pentru fiecare unitate locativă; pentru căile din interiorul parcelelor se recomandă învelitori permeabile.",
+   "Parcarea se face exclusiv în interiorul parcelelor: la locuințe unifamiliale cel puțin un loc pentru clădiri cu aria utilă sub 100 mp și două peste 100 mp; la locuințe semicolective (familiale), un loc pentru fiecare unitate locativă.",
+   "Toate construcțiile se racordează la rețelele edilitare existente (apă, canalizare, electricitate, gaz); apele meteorice nu se pot dirija spre domeniul public sau spre parcelele vecine.",
+   "Cablurile nu se pot monta aerian; firidele de branșament și contorizare se integrează în împrejmuire; fiecare parcelă are o platformă sau un spațiu pentru colectarea selectivă a deșeurilor pe 5 fracții, accesibil din spațiul public.",
+   "Pentru terenul din UTR Ve se mențin prevederile R.L.U. al P.U.G.",
+   "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ]
+ },
+ {
   "id": "2026-628",
   "localitate": "cluj",
   "hcl": "628/2026",

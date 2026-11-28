@@ -1,0 +1,112 @@
+{
+  "id": "2026-667",
+  "localitate": "cluj",
+  "hcl": {
+    "nr": 667,
+    "an": 2026,
+    "data_sedinta": "2026-11-06",
+    "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-667-din-2026/",
+    "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-667.pdf"
+  },
+  "titlu": "P.U.Z. – Construire locuințe cu regim redus de înălțime, Colonia Borhanci nr. 72",
+  "plansa": {
+    "pagina_pdf": 16,
+    "dpi": 200,
+    "denumire": "A05 Reglementări urbanistice – zonificare",
+    "scara": "1:500",
+    "nota": "PDF-ul are 18 pagini: pp. 1-2 hotărârea (textul de pe pagina hotărârii coincide cu cel scanat, fără articole adăugate), pp. 3-7 regulamentul local de urbanism (Anexa 1), p. 8 planșa A05 ca Anexa 2, întoarsă cu 180°, ștearsă, aproape alb-negru, cu ștampila Consiliului local, p. 16 aceeași planșă color, la mărime întreagă (A3, 3307×2339 px la 200 ppi), cu viza „Vizat spre neschimbare” (anexă la avizul Arhitectului-șef nr. 130 din 20.08.2025, cel citat de hotărâre) și mențiunea de mână „HCL 667 din 6.11.2026”; s-a folosit p. 16, mult mai clară (ștampila vizei e la est de drumul de acces, în afara conturului). Paginile 9-15 și 17-18 țin de alt P.U.Z., str. Liviu Rusu – latura nordică (HCL 668/2026): avizul Arhitectului-șef nr. 51/6.04.2026, avizul de oportunitate nr. 34/18.08.2025, planul anexat acestuia și raportul informării publicului; avizele P.U.Z.-ului de la Colonia Borhanci nu sunt în PDF. Scara reală a scanării, din potrivire: ~15,6 px/m (1:500 tipărită la ~99%), cu nordul în sus (rotație 0,24°). Proiect MOUA Industrial S.R.L. nr. 241/2023, februarie 2026. Legenda publicată e caseta „LEGENDĂ” (cheia simbolurilor); indicatorii U.T.R. Liu* (POT 35%, CUT 0,9, (S)+P+1+M/R sau D+P+M/R) sunt scriși pe cele două parcele, în desen, deci apar pe hartă. Au rămas pe dinafară bilanțul teritorial, inventarul de coordonate, cartușul, ștampilele și semnăturile. Pe parcele nu e scris niciun nume de proprietar (doar numerele cadastrale, suprafețele și indicatorii); numele beneficiarilor apar numai în cartuș, departe de contur, deci nu s-a acoperit nimic."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Inventarul de coordonate de pe planșă, în două tabele: „Parcela (IE286449)” (pct. 1-7, S = 640,76 mp, P = 106,01 m) și „Parcela (IE286450)” (pct. 5, 8, 9, 6, S = 617,84 mp, P = 100,87 m), X (Nord) / Y (Est) în Stereo 70, cu lungimile laturilor D(i,i+1). Cele două parcele au latura comună 5-6 (28,88 m); limita reglementată e reuniunea lor, inelul 1-2-3-4-5-8-9-6-7 (în `ordine`): 1 258,60 mp, cât suma celor două tabele și „S totală teren 1.259 mp” din bilanț (Liu* 1 232 mp + Ve 27 mp); perimetrul declarat, 149,12 m = 106,01 + 100,87 − 2 × 28,88. Fiecare tabel verificat și separat: arii și laturi exacte. Puncte de control pe colțurile liniei roșii întrerupte „Limită teritoriu reglementat”, peste liniile cadastrale: 8 (N), 9 (E), 7 (S), 2 (SV) și 4 (V); verificare: colțul 1, punctul 3 (frântură de ~6° pe latura de sud-vest) și 5 și 6, capetele laturii comune pe laturile drepte 4-8 și 9-7.",
+    "suprafata_declarata_m2": 1258.6,
+    "puncte": {
+      "1": [584160.639, 396194.288],
+      "2": [584153.395, 396189.335],
+      "3": [584158.22, 396185.586],
+      "4": [584171.307, 396177.508],
+      "5": [584188.18, 396187.82],
+      "6": [584171.878, 396211.663],
+      "7": [584156.124, 396200.893],
+      "8": [584206.122, 396198.785],
+      "9": [584189.214, 396223.516]
+    },
+    "ordine": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "8",
+      "9",
+      "6",
+      "7"
+    ],
+    "laturi_declarate_m": {
+      "1": 8.78,
+      "2": 6.11,
+      "3": 15.38,
+      "4": 19.77,
+      "5": 21.03,
+      "8": 29.96,
+      "9": 21.0,
+      "6": 19.08,
+      "7": 8.0
+    },
+    "perimetru_declarat_m": 149.12
+  },
+  "gcp_px": {
+    "8": [922, 1153],
+    "9": [1305, 1420],
+    "7": [946, 1940],
+    "2": [763, 1980],
+    "4": [583, 1699]
+  },
+  "verificare_px": {
+    "1": [843, 1867],
+    "5": [750, 1430],
+    "6": [1120, 1692],
+    "3": [710, 1908]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [2319, 195, 2770, 915]
+  ],
+  "utr": [
+    {
+      "cod": "Liu*",
+      "denumire": "Locuințe cu regim redus de înălțime dispuse pe un parcelar de tip urban: locuințe individuale (unifamiliale) și familiale (două unități locative pe parcelă, suprapuse sau alipite), cu anexele lor; regim de construire izolat; parcelele nr. cad. 286449 și 286450",
+      "pot_max": "35%",
+      "cut_max": "0,9",
+      "h_max": "8 m la cornișă sau atic, 12 m la coamă sau la aticul nivelului retras; trei niveluri supraterane: (S)+P+E+M/R sau D+P+M/R; ultimul nivel retras cu cel puțin 1,8 m spre stradă"
+    },
+    {
+      "cod": "Ve",
+      "denumire": "Zonă verde de protecție a apelor sau cu rol de culoar ecologic: fâșia de 27 mp de pe latura de sud-vest a parcelei 286449; se mențin prevederile R.L.U. al P.U.G."
+    }
+  ],
+  "valabilitate": {
+    "ani": 7,
+    "pana_la": "2033-11-06",
+    "verificat": "2026-11-28: Art. 2, șapte ani de la aprobare; nicio prelungire sau modificare în indexul hotărârilor P.U.Z. (actualizat 2026-11-28)."
+  },
+  "prelungiri": [],
+  "modifica": [],
+  "modificat_de": [],
+  "diferente_fata_de_plansa": [
+    "Planșa desenează retragerile minime: 5 m față de aliniament (aleea nr. cad. 286448), 3 m față de limitele laterale și 6 m față de limita posterioară; hotărârea (Art. 1) cere lateral cel puțin jumătate din înălțimea clădirii (min. 3 m) și posterior cel puțin înălțimea clădirii (min. 6 m).",
+    "Hotărârea (Art. 1) adaugă reguli pe care planșa nu le are: înălțimea maximă de 8 m la cornișă/atic și 12 m la coamă, ultimul nivel retras cu min. 1,8 m spre stradă, garajele retrase cu min. 6 m de la aliniament și de la limita posterioară (alipite limitelor laterale doar cu calcan de cel mult 2,8 m), toate clădirile în fâșia de 25 m de la aliniament (edicule de grădină de cel mult 15 mp în total)."
+  ],
+  "conditii": [
+    "Accesul pe parcele se face din aleea de interes local nr. cad. 286448, care se desprinde din str. Borhanciului; pe o parcelă, câte un acces pietonal și un acces carosabil (cel mult 3 m lățime) pentru fiecare unitate locativă; pentru căile din interiorul parcelelor se recomandă învelitori permeabile.",
+    "Parcarea se face exclusiv în interiorul parcelelor: la locuințe unifamiliale cel puțin un loc pentru clădiri cu aria utilă sub 100 mp și două peste 100 mp; la locuințe semicolective (familiale), un loc pentru fiecare unitate locativă.",
+    "Toate construcțiile se racordează la rețelele edilitare existente (apă, canalizare, electricitate, gaz); apele meteorice nu se pot dirija spre domeniul public sau spre parcelele vecine.",
+    "Cablurile nu se pot monta aerian; firidele de branșament și contorizare se integrează în împrejmuire; fiecare parcelă are o platformă sau un spațiu pentru colectarea selectivă a deșeurilor pe 5 fracții, accesibil din spațiul public.",
+    "Pentru terenul din UTR Ve se mențin prevederile R.L.U. al P.U.G.",
+    "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ],
+  "hotarare_text": "documente/2026-667/hotarare.txt"
+}
