@@ -1120,14 +1120,22 @@ def check_area(r, ring):
     if sides:
         pts = points_en(r)
         order = c.get("ordine") or sorted(pts, key=lambda k: int(re.sub(r"\D", "", k) or 0))
-        bad = []
+        bad, checked = [], 0
+        if not isinstance(sides, dict):
+            # A list matched no vertex and still printed "checked -> OK" (666/2026).
+            bad.append("laturi_declarate_m must be {point: length}, not a %s" % type(sides).__name__)
+            sides = {}
+        unknown = [k for k in sides if k not in order]
+        if unknown:
+            bad.append("not boundary vertices: " + ", ".join(unknown))
         for i, n in enumerate(order):
             if n in sides:
+                checked += 1
                 m = order[(i + 1) % len(order)]
                 d = math.dist(pts[n], pts[m])
                 if abs(d - sides[n]) > 0.01:
                     bad.append("%s->%s %.3f (table %.3f)" % (n, m, d, sides[n]))
-        print("side lengths: %d checked -> %s" % (len(sides), "OK" if not bad else "MISMATCH " + "; ".join(bad)))
+        print("side lengths: %d checked -> %s" % (checked, "OK" if not bad else "MISMATCH " + "; ".join(bad)))
         ok = ok and not bad
     per = c.get("perimetru_declarat_m")
     if per:
