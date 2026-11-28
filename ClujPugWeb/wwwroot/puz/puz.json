@@ -733,6 +733,140 @@
   ]
  },
  {
+  "id": "2026-665",
+  "localitate": "cluj",
+  "hcl": "665/2026",
+  "data": "2026-11-06",
+  "titlu": "P.U.Z. – de urbanizare – str. Remenyik Șandor vest",
+  "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-665-din-2026/",
+  "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-665.pdf",
+  "utr": [
+   {
+    "cod": "Liu_b",
+    "denumire": "Locuințe individuale și cuplate cu regim redus de înălțime dispuse pe un parcelar de tip urban – locuințe individuale (unifamiliale) sau semicolective cu cel mult două unități locative pe parcelă; regim de construire izolat",
+    "pot_max": "35%",
+    "cut_max": "0,9",
+    "h_max": "8 m la cornișă/atic, 12 m la coamă; (S)+P+1+M, (S)+P+1+R, D+P+M sau D+P+R"
+   },
+   {
+    "cod": "S_UIs_b",
+    "denumire": "Subzona de instituții și servicii publice sau de interes public în clădiri dedicate, în zone de urbanizare cu regim redus de înălțime – sănătate și asistență socială, administrative, învățământ și cercetare; regim de construire deschis",
+    "pot_max": "60%",
+    "cut_max": "2,2",
+    "h_max": "12 m la cornișă, 15 m maxim; S+P+2E"
+   },
+   {
+    "cod": "S_UVa_b",
+    "denumire": "Subzona verde – scuar, grădină, parc cu acces public nelimitat",
+    "pot_max": "5%",
+    "cut_max": "0,1",
+    "h_max": "4 m; S/D+P"
+   },
+   {
+    "cod": "Ve",
+    "denumire": "Zonă verde de protecție a apelor sau cu rol de culoar ecologic (7,92 mp pe planșă, o fâșie îngustă la limita de vest, spre pârâu) – se mențin prevederile R.L.U. al P.U.G."
+   }
+  ],
+  "suprafata_m2": 17000,
+  "imagine": "puz/2026-665/plansa.webp",
+  "bounds": {
+   "west": 23.6408245,
+   "south": 46.7471648,
+   "east": 23.645643,
+   "north": 46.7479866
+  },
+  "limita": [
+   [
+    23.6410201,
+    46.7472056
+   ],
+   [
+    23.6409687,
+    46.7473016
+   ],
+   [
+    23.6408612,
+    46.7475107
+   ],
+   [
+    23.641276,
+    46.7475515
+   ],
+   [
+    23.6413538,
+    46.7475591
+   ],
+   [
+    23.6428452,
+    46.7477054
+   ],
+   [
+    23.643185,
+    46.7477388
+   ],
+   [
+    23.6435788,
+    46.7477774
+   ],
+   [
+    23.6443263,
+    46.7478509
+   ],
+   [
+    23.6446827,
+    46.7478858
+   ],
+   [
+    23.6450288,
+    46.7479197
+   ],
+   [
+    23.6455448,
+    46.7479705
+   ],
+   [
+    23.6455519,
+    46.7479278
+   ],
+   [
+    23.6456061,
+    46.7476057
+   ],
+   [
+    23.6456163,
+    46.7474557
+   ],
+   [
+    23.641031,
+    46.7471818
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "inventar de coordonate Stereo70",
+   "puncte": 4,
+   "rms_m": 0.05
+  },
+  "legenda": "puz/2026-665/legenda.webp",
+  "valabilitate": {
+   "ani": 7,
+   "pana_la": "2033-11-06"
+  },
+  "diferente_fata_de_plansa": [
+   "Tabelul „Reglementări urbanistice” al planșei dă pentru S_UIs_b retragerea laterală „pe latura fără calcan: 6 m, minim H/2”, adică admite o clădire alipită unei limite laterale; hotărârea (Art. 1) cere retragerea față de limitele laterale cu cel puțin H/2, dar nu mai puțin de 6 m, fără să pomenească calcanul.",
+   "Planșa dă pentru U.T.R. Ve P.O.T. 1% și C.U.T. 0,01; hotărârea nu dă indicatori, ci menține pentru acest teren prevederile R.L.U. al P.U.G."
+  ],
+  "conditii": [
+   "Terenul necesar lărgirii str. Remenyik Șandor (301,32 mp pe planșă) se dezmembrează din parcela inițială și se înscrie în CF ca „drum” înainte de autorizațiile de construire pe parcelele cu front la str. Remenyik Șandor; până la recepția construcțiilor se aduce la strat de uzură și se transferă gratuit în domeniul public.",
+   "Înainte de autorizațiile de construire pe parcele, străzile noi propuse se amenajează, se echipează edilitar (apă-canal, electricitate, canalizare pluvială, iluminat public) și se asfaltează, pe baza unui proiect de specialitate: strada perpendiculară pe str. Remenyik Șandor, cu ampriza de 12 m (carosabil 6 m, trotuare de 1,75 m, parcări de 2,5 m în lungul ei, cu arbori intercalați), și strada paralelă cu str. Remenyik Șandor, cu ampriza de 9 m (carosabil 6 m, trotuare de 1,5 m). Ambele au acces public nelimitat.",
+   "Spațiul verde cu acces public nelimitat (U.T.R. S_UVa_b) se amenajează pe baza unui proiect autorizat înainte de recepția locuințelor.",
+   "În Liu_b, construcțiile se amplasează în fâșia de 25 m de la aliniament (în afară de edicule provizorii de grădină, de cel mult 15 mp în total); pe o parcelă, de regulă, un singur acces pietonal și unul carosabil, de cel mult 5 m; garajele se retrag cel puțin 6 m de la aliniament și de la limitele posterioare și se pot alipi limitelor laterale doar cu calcan de cel mult 2,80 m. Două locuințe izolate pe aceeași parcelă se admit doar pe parcele de cel puțin 700 mp, pe baza unui P.U.D.",
+   "Parcarea se face în interiorul parcelelor: în Liu_b cel puțin un loc pentru o clădire cu AU sub 100 mp și două peste 100 mp; în S_UIs_b conform Anexei 2 a R.L.U. al P.U.G. Parcarea e interzisă în zona verde, în afară de vehiculele de întreținere.",
+   "Toate clădirile se racordează la rețelele publice; cablurile nu se montează aerian, apele meteorice nu se scurg spre domeniul public sau spre vecini, firidele de branșament se integrează în împrejmuire, iar fiecare parcelă are o platformă sau un spațiu pentru colectarea selectivă a deșeurilor pe 5 fracții.",
+   "Pentru terenul din U.T.R. Ve se mențin prevederile R.L.U. al P.U.G.",
+   "Toate investițiile propuse sunt suportate de beneficiari."
+  ]
+ },
+ {
   "id": "2026-628",
   "localitate": "cluj",
   "hcl": "628/2026",

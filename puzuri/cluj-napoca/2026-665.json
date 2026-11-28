@@ -1,0 +1,254 @@
+{
+  "id": "2026-665",
+  "localitate": "cluj",
+  "hcl": {
+    "nr": 665,
+    "an": 2026,
+    "data_sedinta": "2026-11-06",
+    "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-665-din-2026/",
+    "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-665.pdf"
+  },
+  "titlu": "P.U.Z. – de urbanizare – str. Remenyik Șandor vest",
+  "plansa": {
+    "pagina_pdf": 30,
+    "dpi": 200,
+    "denumire": "3 – Plan reglementări urbanistice – zonificare",
+    "scara": "1:500",
+    "nota": "Planșa apare de două ori în PDF: p. 20 e copia anexată hotărârii (Anexa 2, micșorată pe A3, ștampilată), iar p. 30 e aceeași planșă 3 (1:500, oct. 2025, proiect nr. 02/2022), color, la format mare, scanată la 200 ppi, cu viza Arhitectului-șef nr. 158/29.09.2025; s-a folosit p. 30. P. 21 și 31 sunt planșa 4 „Proprietatea asupra terenurilor. Regim juridic” (Anexa 3). Legenda cuprinde cheia de simboluri (în șase coloane) și tabelul „Reglementări urbanistice”, tăiat în două (denumire U.T.R. și regim de înălțime; retrageri, P.O.T. și C.U.T.), rândurile corespunzându-și după culoare. Bilanțul teritorial, necesarul de parcaje, profilele stradale, secțiunile și cartușul, cu numele beneficiarilor, sunt lăsate afară. Pe loturi nu sunt scrise nume (doar „LOT n” și suprafața), așa că nu s-a acoperit niciun nume."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Inventar de coordonate pe planșa 3 (16 puncte, 726-741, N/E, cu lungimile laturilor D(i,i+1); S=16999,72 mp, P=809,427 m). Zona e un patrulater cu patru colțuri ascuțite, 728, 737, 740 și 741, folosite la potrivire (nu formează un paralelogram: laturile de vest și est au ~39 m și ~57 m). Celelalte puncte stau pe laturi aproape drepte (729-736 pe latura nordică, 726-727 pe cea vestică, 738-739 pe cea estică). Verificare: 727 (lângă eticheta lui, pe linia limitei), 731, 733 și 735 (unde liniile verzi ale limitelor parcelelor vecine întâlnesc limita, chiar la etichetele punctelor) și 739 (frântura de ~4° a laturii estice, ca intersecție a liniilor de mijloc ale limitei, măsurate rând cu rând pe cele două segmente).",
+    "suprafata_declarata_m2": 16999.72,
+    "puncte": {
+      "726": [
+        583961.526,
+        396299.728
+      ],
+      "727": [
+        583972.262,
+        396295.986
+      ],
+      "728": [
+        583995.65,
+        396288.17
+      ],
+      "729": [
+        583999.632,
+        396319.936
+      ],
+      "730": [
+        584000.376,
+        396325.891
+      ],
+      "731": [
+        584014.687,
+        396440.098
+      ],
+      "732": [
+        584017.947,
+        396466.119
+      ],
+      "733": [
+        584021.728,
+        396496.281
+      ],
+      "734": [
+        584028.908,
+        396553.519
+      ],
+      "735": [
+        584032.32,
+        396580.81
+      ],
+      "736": [
+        584035.639,
+        396607.315
+      ],
+      "737": [
+        584040.611,
+        396646.835
+      ],
+      "738": [
+        584035.856,
+        396647.293
+      ],
+      "739": [
+        583999.985,
+        396650.819
+      ],
+      "740": [
+        583983.303,
+        396651.312
+      ],
+      "741": [
+        583958.872,
+        396300.514
+      ]
+    },
+    "laturi_declarate_m": {
+      "726": 11.369,
+      "727": 24.659,
+      "728": 32.015,
+      "729": 6.001,
+      "730": 115.1,
+      "731": 26.224,
+      "732": 30.398,
+      "733": 57.687,
+      "734": 27.503,
+      "735": 26.712,
+      "736": 39.832,
+      "737": 4.777,
+      "738": 36.044,
+      "739": 16.689,
+      "740": 351.648,
+      "741": 2.768
+    },
+    "perimetru_declarat_m": 809.427,
+    "nota": "Latura nordică desenată se arcuiește cu ~5 px (~0,35 m) spre nord la mijloc față de dreapta dintre colțurile 728 și 737 (deformare a hârtiei/scanării); de aici reziduurile de 0,3-0,5 m ale punctelor de verificare 731, 733 și 735."
+  },
+  "gcp_px": {
+    "728": [
+      199,
+      1527
+    ],
+    "737": [
+      5867,
+      1200
+    ],
+    "740": [
+      5877,
+      2111
+    ],
+    "741": [
+      351,
+      2122
+    ]
+  },
+  "verificare_px": {
+    "727": [
+      295,
+      1904
+    ],
+    "731": [
+      2598,
+      1383
+    ],
+    "733": [
+      3485,
+      1330
+    ],
+    "735": [
+      4821,
+      1256
+    ],
+    "739": [
+      5885,
+      1841
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      600,
+      2768,
+      1400,
+      3105
+    ],
+    [
+      1460,
+      2768,
+      1990,
+      3105
+    ],
+    [
+      2030,
+      2768,
+      2620,
+      3105
+    ],
+    [
+      2670,
+      2768,
+      3280,
+      3105
+    ],
+    [
+      3300,
+      2768,
+      3970,
+      3105
+    ],
+    [
+      4000,
+      2768,
+      4590,
+      3105
+    ],
+    [
+      4290,
+      3700,
+      5125,
+      4360
+    ],
+    [
+      5118,
+      3700,
+      5945,
+      4360
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Liu_b",
+      "denumire": "Locuințe individuale și cuplate cu regim redus de înălțime dispuse pe un parcelar de tip urban – locuințe individuale (unifamiliale) sau semicolective cu cel mult două unități locative pe parcelă; regim de construire izolat",
+      "pot_max": "35%",
+      "cut_max": "0,9",
+      "h_max": "8 m la cornișă/atic, 12 m la coamă; (S)+P+1+M, (S)+P+1+R, D+P+M sau D+P+R"
+    },
+    {
+      "cod": "S_UIs_b",
+      "denumire": "Subzona de instituții și servicii publice sau de interes public în clădiri dedicate, în zone de urbanizare cu regim redus de înălțime – sănătate și asistență socială, administrative, învățământ și cercetare; regim de construire deschis",
+      "pot_max": "60%",
+      "cut_max": "2,2",
+      "h_max": "12 m la cornișă, 15 m maxim; S+P+2E"
+    },
+    {
+      "cod": "S_UVa_b",
+      "denumire": "Subzona verde – scuar, grădină, parc cu acces public nelimitat",
+      "pot_max": "5%",
+      "cut_max": "0,1",
+      "h_max": "4 m; S/D+P"
+    },
+    {
+      "cod": "Ve",
+      "denumire": "Zonă verde de protecție a apelor sau cu rol de culoar ecologic (7,92 mp pe planșă, o fâșie îngustă la limita de vest, spre pârâu) – se mențin prevederile R.L.U. al P.U.G."
+    }
+  ],
+  "valabilitate": {
+    "ani": 7,
+    "pana_la": "2033-11-06",
+    "verificat": "2026-11-28: Art. 2, șapte ani de la aprobare; nicio prelungire sau modificare în indexul hotărârilor P.U.Z. (actualizat 2026-11-28)"
+  },
+  "prelungiri": [],
+  "modifica": [],
+  "modificat_de": [],
+  "diferente_fata_de_plansa": [
+    "Tabelul „Reglementări urbanistice” al planșei dă pentru S_UIs_b retragerea laterală „pe latura fără calcan: 6 m, minim H/2”, adică admite o clădire alipită unei limite laterale; hotărârea (Art. 1) cere retragerea față de limitele laterale cu cel puțin H/2, dar nu mai puțin de 6 m, fără să pomenească calcanul.",
+    "Planșa dă pentru U.T.R. Ve P.O.T. 1% și C.U.T. 0,01; hotărârea nu dă indicatori, ci menține pentru acest teren prevederile R.L.U. al P.U.G."
+  ],
+  "conditii": [
+    "Terenul necesar lărgirii str. Remenyik Șandor (301,32 mp pe planșă) se dezmembrează din parcela inițială și se înscrie în CF ca „drum” înainte de autorizațiile de construire pe parcelele cu front la str. Remenyik Șandor; până la recepția construcțiilor se aduce la strat de uzură și se transferă gratuit în domeniul public.",
+    "Înainte de autorizațiile de construire pe parcele, străzile noi propuse se amenajează, se echipează edilitar (apă-canal, electricitate, canalizare pluvială, iluminat public) și se asfaltează, pe baza unui proiect de specialitate: strada perpendiculară pe str. Remenyik Șandor, cu ampriza de 12 m (carosabil 6 m, trotuare de 1,75 m, parcări de 2,5 m în lungul ei, cu arbori intercalați), și strada paralelă cu str. Remenyik Șandor, cu ampriza de 9 m (carosabil 6 m, trotuare de 1,5 m). Ambele au acces public nelimitat.",
+    "Spațiul verde cu acces public nelimitat (U.T.R. S_UVa_b) se amenajează pe baza unui proiect autorizat înainte de recepția locuințelor.",
+    "În Liu_b, construcțiile se amplasează în fâșia de 25 m de la aliniament (în afară de edicule provizorii de grădină, de cel mult 15 mp în total); pe o parcelă, de regulă, un singur acces pietonal și unul carosabil, de cel mult 5 m; garajele se retrag cel puțin 6 m de la aliniament și de la limitele posterioare și se pot alipi limitelor laterale doar cu calcan de cel mult 2,80 m. Două locuințe izolate pe aceeași parcelă se admit doar pe parcele de cel puțin 700 mp, pe baza unui P.U.D.",
+    "Parcarea se face în interiorul parcelelor: în Liu_b cel puțin un loc pentru o clădire cu AU sub 100 mp și două peste 100 mp; în S_UIs_b conform Anexei 2 a R.L.U. al P.U.G. Parcarea e interzisă în zona verde, în afară de vehiculele de întreținere.",
+    "Toate clădirile se racordează la rețelele publice; cablurile nu se montează aerian, apele meteorice nu se scurg spre domeniul public sau spre vecini, firidele de branșament se integrează în împrejmuire, iar fiecare parcelă are o platformă sau un spațiu pentru colectarea selectivă a deșeurilor pe 5 fracții.",
+    "Pentru terenul din U.T.R. Ve se mențin prevederile R.L.U. al P.U.G.",
+    "Toate investițiile propuse sunt suportate de beneficiari."
+  ],
+  "hotarare_text": "documente/2026-665/hotarare.txt"
+}
