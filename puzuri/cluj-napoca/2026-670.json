@@ -1,0 +1,458 @@
+{
+  "id": "2026-670",
+  "localitate": "cluj",
+  "hcl": {
+    "nr": 670,
+    "an": 2026,
+    "data_sedinta": "2026-11-06",
+    "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-670-din-2026/",
+    "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-670.pdf"
+  },
+  "titlu": "P.U.Z. – de urbanizare, strada Odobești – est",
+  "plansa": {
+    "pagina_pdf": 42,
+    "dpi": 200,
+    "denumire": "U.05 Reglementări urbanistice și zonificare",
+    "scara": "1:1000",
+    "nota": "PDF-ul are 45 de pagini: pp. 1-5 hotărârea (textul de pe pagina hotărârii coincide cu cel scanat, fără articole adăugate), pp. 6-30 regulamentul (Anexa 1), p. 31 planșa U.05 micșorată pe A3, alb-negru, ștampilată „Anexa 2 la Hotărârea nr. 670/2026”, p. 32 planșa U.08 „Circulația terenurilor” (Anexa 3), pp. 33-41 avize, p. 42 planșa U.05 color, A1 (4678×6623 px la 200 ppi), p. 43 planșa U.08 color. S-a folosit p. 42, cea mai clară. Planșa e culcată: nordul e spre stânga, textul se citește de jos în sus. Scara reală a scanării, din potrivire: 7,9 px/m (1:1000 tipărită la ~100%). Proiect SAA Selart Proiect nr. 59/2020, martie 2026. Legenda publicată cuprinde cheia simbolurilor și casetele „Zonificare propusă” (Liu¹, S_Is¹, S_Et¹, S_Va¹, S_Vpr¹, S_ED¹), întoarse cu 90°. Ultimele trei rânduri ale casetei S_ED¹ (regim de înălțime, H max. 12 m, retragere 1 m) sunt acoperite de ștampilele și semnătura proiectantului și au rămas pe dinafară (cifrele sunt în hotărâre); peste titlul casetei S_Va¹ trece marginea ștampilei unei societăți. Au rămas pe dinafară: profilul str. Odobești în dreptul stației de autobuz, bilanțul teritorial și nota cu parcările, schema „Circuit intern transport în comun” (acoperită de o semnătură), inventarul de coordonate, tabelul parcelelor studiate, schema „Exemplificare reglementări la parcelele pentru locuințe”, cartușul, ștampilele. Planșa nu scrie nume de proprietari pe loturi (doar suprafețele), deci nu s-a acoperit nimic."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Inventar de coordonate „Calculul analitic al suprafeței” de pe planșă: 47 de puncte (410-455, 600-606), Nord X / Est Y în Stereo 70, cu lungimile laturilor D(i,i+1). Puncte de control luate pe limita zonei reglementate desenată pe planșă (linia roșie groasă de lângă șirul de pătrate al zonei studiate; pe latura dinspre str. Odobești, marginea de jos a fâșiei roșii „propus spre cedare”): colțurile 445, 410, 439, 606, 418 și treapta 414 (414-415, 2,2 m); verificare: colțul 440 și 415, celălalt capăt al treptei.",
+    "suprafata_declarata_m2": 93834.0,
+    "puncte": {
+      "447": [
+        591021.233,
+        393124.009
+      ],
+      "448": [
+        591007.007,
+        393128.806
+      ],
+      "449": [
+        590992.78,
+        393133.603
+      ],
+      "450": [
+        590978.554,
+        393138.4
+      ],
+      "451": [
+        590964.327,
+        393143.197
+      ],
+      "452": [
+        590950.1,
+        393147.994
+      ],
+      "453": [
+        590938.719,
+        393151.832
+      ],
+      "454": [
+        590910.24,
+        393161.434
+      ],
+      "410": [
+        590879.172,
+        393171.91
+      ],
+      "411": [
+        590878.399,
+        393169.673
+      ],
+      "600": [
+        590863.858,
+        393127.708
+      ],
+      "601": [
+        590854.617,
+        393105.676
+      ],
+      "414": [
+        590839.433,
+        393061.061
+      ],
+      "415": [
+        590837.337,
+        393061.759
+      ],
+      "602": [
+        590837.266,
+        393061.801
+      ],
+      "416": [
+        590818.769,
+        393018.919
+      ],
+      "417": [
+        590796.335,
+        392960.789
+      ],
+      "418": [
+        590730.165,
+        392789.395
+      ],
+      "419": [
+        590734.742,
+        392787.686
+      ],
+      "420": [
+        590752.223,
+        392781.176
+      ],
+      "421": [
+        590785.16,
+        392767.729
+      ],
+      "422": [
+        590806.973,
+        392758.823
+      ],
+      "423": [
+        590823.211,
+        392751.663
+      ],
+      "424": [
+        590827.739,
+        392749.776
+      ],
+      "425": [
+        590838.145,
+        392745.353
+      ],
+      "426": [
+        590839.822,
+        392744.64
+      ],
+      "427": [
+        590850.099,
+        392739.698
+      ],
+      "428": [
+        590853.058,
+        392738.275
+      ],
+      "429": [
+        590856.017,
+        392736.852
+      ],
+      "603": [
+        590869.607,
+        392772.112
+      ],
+      "604": [
+        590883.196,
+        392765.758
+      ],
+      "605": [
+        590896.785,
+        392759.405
+      ],
+      "433": [
+        590883.196,
+        392724.145
+      ],
+      "434": [
+        590894.217,
+        392719.045
+      ],
+      "435": [
+        590898.155,
+        392717.223
+      ],
+      "436": [
+        590909.949,
+        392711.766
+      ],
+      "606": [
+        590928.141,
+        392704.57
+      ],
+      "438": [
+        590997.69,
+        392901.66
+      ],
+      "455": [
+        590996.653,
+        392902.02
+      ],
+      "439": [
+        591012.903,
+        392953.077
+      ],
+      "440": [
+        591055.293,
+        392938.526
+      ],
+      "441": [
+        591071.538,
+        392982.499
+      ],
+      "442": [
+        591069.484,
+        392983.194
+      ],
+      "443": [
+        591086.941,
+        393027.122
+      ],
+      "444": [
+        591095.639,
+        393049.466
+      ],
+      "445": [
+        591111.131,
+        393093.697
+      ],
+      "446": [
+        591035.46,
+        393119.212
+      ]
+    },
+    "laturi_declarate_m": {
+      "447": 15.013,
+      "448": 15.014,
+      "449": 15.013,
+      "450": 15.014,
+      "451": 15.014,
+      "452": 12.011,
+      "453": 30.054,
+      "454": 32.787,
+      "410": 2.367,
+      "411": 44.413,
+      "600": 23.892,
+      "601": 47.128,
+      "414": 2.209,
+      "415": 0.082,
+      "602": 46.701,
+      "416": 62.309,
+      "417": 183.724,
+      "418": 4.886,
+      "419": 18.654,
+      "420": 35.576,
+      "421": 23.561,
+      "422": 17.746,
+      "423": 4.905,
+      "424": 11.307,
+      "425": 1.822,
+      "426": 11.404,
+      "427": 3.283,
+      "428": 3.283,
+      "433": 12.144,
+      "434": 4.339,
+      "435": 12.995,
+      "436": 19.564,
+      "606": 209.001,
+      "438": 1.098,
+      "455": 53.581,
+      "439": 44.818,
+      "440": 46.878,
+      "441": 2.168,
+      "442": 47.27,
+      "443": 23.977,
+      "444": 46.866,
+      "445": 79.857,
+      "446": 15.014
+    },
+    "ordine": [
+      "447",
+      "448",
+      "449",
+      "450",
+      "451",
+      "452",
+      "453",
+      "454",
+      "410",
+      "411",
+      "600",
+      "601",
+      "414",
+      "415",
+      "602",
+      "416",
+      "417",
+      "418",
+      "419",
+      "420",
+      "421",
+      "422",
+      "423",
+      "424",
+      "425",
+      "426",
+      "427",
+      "428",
+      "429",
+      "433",
+      "434",
+      "435",
+      "436",
+      "606",
+      "438",
+      "455",
+      "439",
+      "440",
+      "441",
+      "442",
+      "443",
+      "444",
+      "445",
+      "446"
+    ],
+    "nota": "Tabelul trece punctul 600 de două ori (latura 0,000); e păstrat o dată. Între 429 și 433 inventarul ocolește o adâncitură de 30,0 × 37,8 m (punctele 603, 604, 605): parcelele nr. cad. 293821 și 293822, de 565 mp fiecare. Ele sunt în Art. 1 și în tabelul parcelelor studiate, iar limita zonei reglementate desenată pe planșă și loturile propuse trec peste ele, fără adâncitură. Inventarul închide 92.703,8 mp; suprafața declarată, 93.834 mp (bilanțul teritorial, hotărârea și totalul tabelului de parcele), e mai mare cu 1.130 mp, exact cât au cele două parcele. De aceea limita publicată închide adâncitura cu latura 429-433 (30,003 m) și are 93.834,8 mp: 603-605 rămân în `puncte`, dar nu și în `ordine`, iar laturile lor și latura 429 nu intră în verificare; celelalte 43 de laturi ies la 1 cm. Planșa mai are linii negre subțiri cu cruciulițe (limite cadastrale) și cote (244,79 m sus, 44,82 m pe treaptă, 215,38 m jos, între colțurile 445-410, 440-439 și 606-418) trase în afara limitei; potrivirea s-a făcut pe linia roșie. Linia e groasă de ~1 m, iar fâșia de cedare n-are contur, de aceea reziduurile sunt de 0,3-0,8 m."
+  },
+  "gcp_px": {
+    "445": [
+      274,
+      3065
+    ],
+    "410": [
+      2098,
+      2424
+    ],
+    "414": [
+      2418,
+      3291
+    ],
+    "439": [
+      1071,
+      4167
+    ],
+    "606": [
+      1757,
+      6121
+    ],
+    "418": [
+      3308,
+      5440
+    ]
+  },
+  "verificare_px": {
+    "440": [
+      729,
+      4282
+    ],
+    "415": [
+      2435,
+      3289
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      2975,
+      2335,
+      4612,
+      3545,
+      90
+    ],
+    [
+      3008,
+      1070,
+      3064,
+      1480,
+      90
+    ],
+    [
+      3085,
+      808,
+      4000,
+      1480,
+      90
+    ],
+    [
+      3093,
+      100,
+      3720,
+      793,
+      90
+    ],
+    [
+      3720,
+      100,
+      3800,
+      793,
+      90
+    ],
+    [
+      3800,
+      330,
+      3884,
+      793,
+      90
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Liu¹",
+      "denumire": "Locuințe cu regim redus de înălțime pe parcelar de tip urban: locuințe individuale (unifamiliale) și semicolective (familiale), cel mult două unități locative pe parcelă; regim deschis; parcele de cel puțin 450 mp (113 parcele)",
+      "pot_max": "35%",
+      "cut_max": "0,9",
+      "h_max": "8 m la cornișă sau la aticul ultimului nivel neretras, 12 m la coamă sau la aticul nivelului retras; trei niveluri supraterane: (S)+P+1+M, (S)+P+1+R, D+P+M, D+P+R; ultimul nivel retras cu cel puțin 1,8 m spre stradă"
+    },
+    {
+      "cod": "S_Is¹",
+      "denumire": "Subzonă de instituții și servicii publice și de interes public în zonă rezidențială: învățământ și cercetare, grădiniță și creșă; regim izolat; parcela de la str. Odobești, transferată în domeniul public",
+      "pot_max": "60%",
+      "cut_max": "2,2",
+      "h_max": "15 m; trei niveluri supraterane: (1-2)S+P+E+R, (1-2)S+D+P+R(M); ultimul nivel retras cu cel puțin 1,8 m"
+    },
+    {
+      "cod": "S_Et¹",
+      "denumire": "Subzonă de activități economice cu caracter terțiar în zonă rezidențială: birouri, sedii de companii, financiar-bancare, comerț, alimentație publică, servicii, cazare turistică, cercetare, cultură, sănătate; regim deschis",
+      "pot_max": "50%",
+      "cut_max": "1,8",
+      "h_max": "15 m; trei niveluri supraterane: (1-2)S+P+E+R, (1-2)S+D+P+R(M); ultimul nivel retras cu cel puțin 1,8 m"
+    },
+    {
+      "cod": "S_ED¹",
+      "denumire": "Subzonă de infrastructură edilitară: stații de transformare, de pompare, rezervoare, stații de reglare gaz etc.; acces numai pentru personal autorizat",
+      "pot_max": "60%",
+      "cut_max": "1,2",
+      "h_max": "12 m; trei niveluri supraterane"
+    },
+    {
+      "cod": "S_Va¹",
+      "denumire": "Spații verzi cu acces public nelimitat: parc, grădină, scuar, loc de joacă; transferate în domeniul public",
+      "pot_max": "5%",
+      "cut_max": "0,1",
+      "h_max": "4 m la cornișă (parter)"
+    },
+    {
+      "cod": "S_Vpr¹",
+      "denumire": "Spațiu verde de protecție față de linia electrică de medie tensiune (LEA 20 kV): plantații, alei, trotuare și străzi; fără clădiri",
+      "pot_max": "0%",
+      "cut_max": "0",
+      "h_max": "nu e cazul"
+    }
+  ],
+  "valabilitate": {
+    "ani": 7,
+    "pana_la": "2033-11-06",
+    "verificat": "2026-11-28: Art. 2, șapte ani de la aprobare; nicio prelungire sau modificare în indexul hotărârilor P.U.Z. (actualizat 2026-11-28)."
+  },
+  "prelungiri": [],
+  "modifica": [],
+  "modificat_de": [],
+  "diferente_fata_de_plansa": [
+    "Inventarul de coordonate de pe planșă ocolește parcelele nr. cad. 293821 și 293822 (o adâncitură de 30 × 37,8 m în latura dinspre str. Odobești) și închide 92.704 mp; hotărârea (Art. 1) le cuprinde în P.U.Z., iar limita desenată, loturile și suprafața de 93.834 mp le includ. Harta urmează hotărârea (vezi nota coordonatelor).",
+    "Pentru Liu¹ planșa dă doar H max. 12 m la coamă/atic și „3 niveluri supraterane”; hotărârea (Art. 1) adaugă 8 m la cornișă sau la aticul ultimului nivel neretras, configurațiile admise ((S)+P+1+M, (S)+P+1+R, D+P+M, D+P+R) și retragerea ultimului nivel cu cel puțin 1,8 m."
+  ],
+  "conditii": [
+    "Investițiile se fac în două etape (avizul Serviciului Siguranța circulației nr. 431200/446/2026). În prima etapă se pot construi numai clădirile pentru instituții și servicii de interes public și cele pentru funcțiuni terțiare.",
+    "Tot în prima etapă, înainte de autorizația de construire a primei clădiri din ansamblu, se proiectează și se execută: rețeaua stradală a P.U.Z.-ului asfaltată, str. Odobești în dreptul P.U.Z.-ului și tronsonul ei dintre limita P.U.Z. și zona asfaltată, semnalizarea rutieră orizontală și verticală (cu avizul Poliției rutiere), rețeaua pluvială și celelalte rețele edilitare, iluminatul public și alveola pentru stația de transport în comun (Legea 101/2020, NP 051/2012).",
+    "Din parcele se dezmembrează și se înscriu în CF ca „drum” suprafețele pentru lărgirea str. Odobești conform P.U.G. și pentru alveola stației de transport în comun; rețeaua stradală propusă are acces public nelimitat.",
+    "Restul construcțiilor (a doua etapă) se pot face numai după anul 2026 sau numai după începerea lucrărilor la pasajul din intersecția str. Oașului – Bd. Muncii.",
+    "Terenul pentru regularizarea str. Odobești (inclusiv alveola) se dezmembrează și se înscrie în CF ca „drum” înainte de autorizațiile de construire pe parcele, se amenajează și se transferă în domeniul public până la recepția investiției de pe parcela S_Et¹.",
+    "Străzile propuse se înscriu în CF ca „drum” înainte de autorizațiile de construire pentru echiparea lor edilitară și amenajare.",
+    "Spațiul verde S_Va¹ de lângă S_Et¹ se amenajează pe bază de proiect (plantații, mobilier urban) înainte de recepția investiției de pe parcela S_Et¹; spațiul verde de lângă str. „J”, înainte de recepția locuințelor cu front la str. „J”.",
+    "Parcela S_Is¹ de la str. Odobești, spațiile verzi S_Va¹ și rețeaua stradală se transferă gratuit în domeniul public (planșa U.08); transferul se poate face pe rând, dar nu mai târziu de recepția locuințelor.",
+    "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiar."
+  ],
+  "hotarare_text": "documente/2026-670/hotarare.txt"
+}

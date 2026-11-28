@@ -1,5 +1,269 @@
 [
  {
+  "id": "2026-670",
+  "localitate": "cluj",
+  "hcl": "670/2026",
+  "data": "2026-11-06",
+  "titlu": "P.U.Z. – de urbanizare, strada Odobești – est",
+  "pagina": "https://primariaclujnapoca.ro/consiliu-local/hotarare-de-consiliu/hotararea-670-din-2026/",
+  "pdf": "https://files.primariaclujnapoca.ro/hotarare_consiliu/2026/11/06/HCL-670.pdf",
+  "utr": [
+   {
+    "cod": "Liu¹",
+    "denumire": "Locuințe cu regim redus de înălțime pe parcelar de tip urban: locuințe individuale (unifamiliale) și semicolective (familiale), cel mult două unități locative pe parcelă; regim deschis; parcele de cel puțin 450 mp (113 parcele)",
+    "pot_max": "35%",
+    "cut_max": "0,9",
+    "h_max": "8 m la cornișă sau la aticul ultimului nivel neretras, 12 m la coamă sau la aticul nivelului retras; trei niveluri supraterane: (S)+P+1+M, (S)+P+1+R, D+P+M, D+P+R; ultimul nivel retras cu cel puțin 1,8 m spre stradă"
+   },
+   {
+    "cod": "S_Is¹",
+    "denumire": "Subzonă de instituții și servicii publice și de interes public în zonă rezidențială: învățământ și cercetare, grădiniță și creșă; regim izolat; parcela de la str. Odobești, transferată în domeniul public",
+    "pot_max": "60%",
+    "cut_max": "2,2",
+    "h_max": "15 m; trei niveluri supraterane: (1-2)S+P+E+R, (1-2)S+D+P+R(M); ultimul nivel retras cu cel puțin 1,8 m"
+   },
+   {
+    "cod": "S_Et¹",
+    "denumire": "Subzonă de activități economice cu caracter terțiar în zonă rezidențială: birouri, sedii de companii, financiar-bancare, comerț, alimentație publică, servicii, cazare turistică, cercetare, cultură, sănătate; regim deschis",
+    "pot_max": "50%",
+    "cut_max": "1,8",
+    "h_max": "15 m; trei niveluri supraterane: (1-2)S+P+E+R, (1-2)S+D+P+R(M); ultimul nivel retras cu cel puțin 1,8 m"
+   },
+   {
+    "cod": "S_ED¹",
+    "denumire": "Subzonă de infrastructură edilitară: stații de transformare, de pompare, rezervoare, stații de reglare gaz etc.; acces numai pentru personal autorizat",
+    "pot_max": "60%",
+    "cut_max": "1,2",
+    "h_max": "12 m; trei niveluri supraterane"
+   },
+   {
+    "cod": "S_Va¹",
+    "denumire": "Spații verzi cu acces public nelimitat: parc, grădină, scuar, loc de joacă; transferate în domeniul public",
+    "pot_max": "5%",
+    "cut_max": "0,1",
+    "h_max": "4 m la cornișă (parter)"
+   },
+   {
+    "cod": "S_Vpr¹",
+    "denumire": "Spațiu verde de protecție față de linia electrică de medie tensiune (LEA 20 kV): plantații, alei, trotuare și străzi; fără clădiri",
+    "pot_max": "0%",
+    "cut_max": "0",
+    "h_max": "nu e cazul"
+   }
+  ],
+  "suprafata_m2": 93835,
+  "imagine": "puz/2026-670/plansa.webp",
+  "bounds": {
+   "west": 23.5922817,
+   "south": 46.807508,
+   "east": 23.5985452,
+   "north": 46.8110455
+  },
+  "limita": [
+   [
+    23.5978241,
+    46.8102116
+   ],
+   [
+    23.5978903,
+    46.8100844
+   ],
+   [
+    23.5979564,
+    46.8099572
+   ],
+   [
+    23.5980226,
+    46.80983
+   ],
+   [
+    23.5980887,
+    46.8097028
+   ],
+   [
+    23.5981549,
+    46.8095756
+   ],
+   [
+    23.5982078,
+    46.8094738
+   ],
+   [
+    23.5983402,
+    46.8092192
+   ],
+   [
+    23.5984847,
+    46.8089414
+   ],
+   [
+    23.5984556,
+    46.8089341
+   ],
+   [
+    23.5979092,
+    46.8087966
+   ],
+   [
+    23.5976227,
+    46.8087099
+   ],
+   [
+    23.5970417,
+    46.8085662
+   ],
+   [
+    23.5970513,
+    46.8085475
+   ],
+   [
+    23.5970519,
+    46.8085469
+   ],
+   [
+    23.5964944,
+    46.8083736
+   ],
+   [
+    23.595738,
+    46.8081626
+   ],
+   [
+    23.593508,
+    46.80754
+   ],
+   [
+    23.5934846,
+    46.8075809
+   ],
+   [
+    23.5933952,
+    46.8077371
+   ],
+   [
+    23.5932114,
+    46.8080312
+   ],
+   [
+    23.5930896,
+    46.808226
+   ],
+   [
+    23.592992,
+    46.8083709
+   ],
+   [
+    23.5929662,
+    46.8084113
+   ],
+   [
+    23.5929059,
+    46.8085042
+   ],
+   [
+    23.5928961,
+    46.8085192
+   ],
+   [
+    23.592829,
+    46.8086108
+   ],
+   [
+    23.5928096,
+    46.8086372
+   ],
+   [
+    23.5927903,
+    46.8086636
+   ],
+   [
+    23.5926175,
+    46.8089061
+   ],
+   [
+    23.5925481,
+    46.8090044
+   ],
+   [
+    23.5925233,
+    46.8090395
+   ],
+   [
+    23.5924491,
+    46.8091447
+   ],
+   [
+    23.5923506,
+    46.8093072
+   ],
+   [
+    23.5949165,
+    46.8099643
+   ],
+   [
+    23.5949215,
+    46.8099551
+   ],
+   [
+    23.5955866,
+    46.8101094
+   ],
+   [
+    23.5953861,
+    46.8104884
+   ],
+   [
+    23.5959584,
+    46.8106415
+   ],
+   [
+    23.595968,
+    46.8106232
+   ],
+   [
+    23.5965395,
+    46.8107872
+   ],
+   [
+    23.5968302,
+    46.810869
+   ],
+   [
+    23.5974061,
+    46.8110154
+   ],
+   [
+    23.597758,
+    46.8103388
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "inventar de coordonate Stereo70",
+   "puncte": 6,
+   "rms_m": 0.57
+  },
+  "legenda": "puz/2026-670/legenda.webp",
+  "valabilitate": {
+   "ani": 7,
+   "pana_la": "2033-11-06"
+  },
+  "diferente_fata_de_plansa": [
+   "Inventarul de coordonate de pe planșă ocolește parcelele nr. cad. 293821 și 293822 (o adâncitură de 30 × 37,8 m în latura dinspre str. Odobești) și închide 92.704 mp; hotărârea (Art. 1) le cuprinde în P.U.Z., iar limita desenată, loturile și suprafața de 93.834 mp le includ. Harta urmează hotărârea (vezi nota coordonatelor).",
+   "Pentru Liu¹ planșa dă doar H max. 12 m la coamă/atic și „3 niveluri supraterane”; hotărârea (Art. 1) adaugă 8 m la cornișă sau la aticul ultimului nivel neretras, configurațiile admise ((S)+P+1+M, (S)+P+1+R, D+P+M, D+P+R) și retragerea ultimului nivel cu cel puțin 1,8 m."
+  ],
+  "conditii": [
+   "Investițiile se fac în două etape (avizul Serviciului Siguranța circulației nr. 431200/446/2026). În prima etapă se pot construi numai clădirile pentru instituții și servicii de interes public și cele pentru funcțiuni terțiare.",
+   "Tot în prima etapă, înainte de autorizația de construire a primei clădiri din ansamblu, se proiectează și se execută: rețeaua stradală a P.U.Z.-ului asfaltată, str. Odobești în dreptul P.U.Z.-ului și tronsonul ei dintre limita P.U.Z. și zona asfaltată, semnalizarea rutieră orizontală și verticală (cu avizul Poliției rutiere), rețeaua pluvială și celelalte rețele edilitare, iluminatul public și alveola pentru stația de transport în comun (Legea 101/2020, NP 051/2012).",
+   "Din parcele se dezmembrează și se înscriu în CF ca „drum” suprafețele pentru lărgirea str. Odobești conform P.U.G. și pentru alveola stației de transport în comun; rețeaua stradală propusă are acces public nelimitat.",
+   "Restul construcțiilor (a doua etapă) se pot face numai după anul 2026 sau numai după începerea lucrărilor la pasajul din intersecția str. Oașului – Bd. Muncii.",
+   "Terenul pentru regularizarea str. Odobești (inclusiv alveola) se dezmembrează și se înscrie în CF ca „drum” înainte de autorizațiile de construire pe parcele, se amenajează și se transferă în domeniul public până la recepția investiției de pe parcela S_Et¹.",
+   "Străzile propuse se înscriu în CF ca „drum” înainte de autorizațiile de construire pentru echiparea lor edilitară și amenajare.",
+   "Spațiul verde S_Va¹ de lângă S_Et¹ se amenajează pe bază de proiect (plantații, mobilier urban) înainte de recepția investiției de pe parcela S_Et¹; spațiul verde de lângă str. „J”, înainte de recepția locuințelor cu front la str. „J”.",
+   "Parcela S_Is¹ de la str. Odobești, spațiile verzi S_Va¹ și rețeaua stradală se transferă gratuit în domeniul public (planșa U.08); transferul se poate face pe rând, dar nu mai târziu de recepția locuințelor.",
+   "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiar."
+  ]
+ },
+ {
   "id": "2026-628",
   "localitate": "cluj",
   "hcl": "628/2026",
