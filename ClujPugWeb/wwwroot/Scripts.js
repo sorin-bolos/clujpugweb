@@ -516,6 +516,9 @@ function SlideControl(controlDiv) {
     slideBar.addEventListener('input', function () {
         setOverlayOpacity(this.value / 100);
     });
+    slideBar.addEventListener('change', function () {
+        analyticsHook('opacityChanged', Number(this.value));
+    });
 }
 
 function setOverlayOpacity(opacity) {
@@ -548,6 +551,7 @@ var MONTHS = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iul
 
 function setPlanMode(mode) {
     planMode = mode === 'puz' ? 'puz' : 'pug';
+    analyticsHook('planChanged', planMode);
     if (document.body) {
         document.body.classList.toggle('mode-puz', planMode === 'puz');
     }
@@ -597,6 +601,7 @@ function syncPuzImages() {
     var wanted = puzOverlays.filter(function (item) {
         return showPlates && viewport.intersects(toLatLngBounds(item.puz.bounds));
     });
+    analyticsHook('puzPlatesChanged', wanted.map(function (item) { return item.puz.id; }));
     var changed = puzOverlays.some(function (item) {
         var onMap = !!(item.image && item.image.getMap());
         return onMap !== (wanted.indexOf(item) >= 0);
@@ -623,7 +628,7 @@ function ensurePuzImage(item) {
         opacity: overlayOpacity,
         clickable: true
     });
-    item.image.addListener('click', function (event) { openPuzInfo(item.puz, event.latLng); });
+    item.image.addListener('click', function (event) { openPuzInfo(item.puz, event.latLng, 'map'); });
 }
 
 // puz.json is only fetched the first time PUZ mode is switched on, so visitors who
@@ -642,7 +647,7 @@ function loadPuz() {
             puzOverlays = list.map(createPuzOverlay);
             setPlanMode(planMode);
             if (requestedPuz) {
-                showPuz(requestedPuz);
+                showPuz(requestedPuz, 'link');
             }
         });
 }
@@ -679,13 +684,15 @@ function createPuzOverlay(puz, index, list) {
         fillOpacity: 0.06,
         zIndex: 2 + (list ? list.length - index : 0)
     });
-    outline.addListener('click', function (event) { openPuzInfo(puz, event.latLng); });
+    outline.addListener('click', function (event) { openPuzInfo(puz, event.latLng, 'map'); });
     return { puz: puz, outline: outline, image: null };
 }
 
-function openPuzInfo(puz, position) {
+// from: what opened it, for the statistics - 'map', 'legend' or 'link' (?puz=<id>).
+function openPuzInfo(puz, position, from) {
     if (!puzInfoWindow) {
         puzInfoWindow = new google.maps.InfoWindow({ maxWidth: 360 });
+        puzInfoWindow.addListener('close', function () { analyticsHook('puzClosed'); });
     }
     puzInfoWindow.setContent(
         '<div class="puz-info">' +
@@ -698,6 +705,7 @@ function openPuzInfo(puz, position) {
         '</div>');
     puzInfoWindow.setPosition(position);
     puzInfoWindow.open(theMap);
+    analyticsHook('puzOpened', puz.id, from);
 }
 
 // What the decision's text says beyond the plate: how long the PUZ is valid, which
@@ -816,6 +824,7 @@ function updatePuzLegend() {
     } else if (query.length) {
         shown = puzList.filter(function (puz) { return matchesSearch(puz, query); });
         detailed = false;
+        analyticsHook('puzSearched', puzSearch, shown.length);
         note.textContent = shown.length
             ? capitalize(puzCount(shown.length)) + (shown.length === 1 ? ' găsit' : ' găsite') +
               ' printre toate cele ' + puzCount(puzList.length) + ', oriunde pe hartă.'
@@ -950,12 +959,12 @@ function puzCardHtml(puz) {
 }
 
 // Zooms to a PUZ and opens its details, from a legend card or a ?puz=<id> link.
-function showPuz(id) {
+function showPuz(id, from) {
     var puz = puzList.filter(function (p) { return p.id === id; })[0];
     if (puz && theMap) {
         var bounds = toLatLngBounds(puz.bounds);
         theMap.fitBounds(bounds);
-        openPuzInfo(puz, bounds.getCenter());
+        openPuzInfo(puz, bounds.getCenter(), from);
     }
 }
 
@@ -975,7 +984,7 @@ function initPlanToggle() {
     document.addEventListener('click', function (event) {
         var link = event.target.closest && event.target.closest('[data-puz-zoom]');
         if (link) {
-            showPuz(link.dataset.puzZoom);
+            showPuz(link.dataset.puzZoom, 'legend');
         }
     });
     initPuzSearch();
@@ -1002,11 +1011,15 @@ function followVisibleLocalities(map) {
         if (!viewport) {
             return;
         }
-        showTabsFor(localities.filter(function (locality) {
+        var inView = localities.filter(function (locality) {
             return locality.layers.some(function (layer) {
                 return viewport.intersects(toLatLngBounds(layer.bounds));
             });
-        }));
+        });
+        showTabsFor(inView);
+        var center = map.getCenter();
+        analyticsHook('mapViewChanged', center.lat(), center.lng(), map.getZoom(),
+            inView.map(function (locality) { return locality.id; }));
     });
 }
 
@@ -1057,6 +1070,20 @@ function initLocalityTabs() {
 
 function eachElement(selector, callback) {
     Array.prototype.forEach.call(document.querySelectorAll(selector), callback);
+}
+
+// Tells Analytics/analytics.js what only this file knows. The statistics never get in
+// the way of the map: without that file, or if it fails, everything works the same.
+function analyticsHook(name) {
+    var analytics = window.cpugAnalytics;
+    if (!analytics || !analytics[name]) {
+        return;
+    }
+    try {
+        analytics[name].apply(analytics, Array.prototype.slice.call(arguments, 1));
+    } catch (error) {
+        console.warn('analytics', name, error);
+    }
 }
 
 document.addEventListener('DOMContentLoaded', initLocalityTabs);
