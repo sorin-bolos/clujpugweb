@@ -1,5 +1,178 @@
 [
  {
+  "id": "propunere-oasului-298",
+  "localitate": "cluj",
+  "propunere": {
+   "etapa": "aprobare",
+   "publicat": "2026-12-03",
+   "consultare_de_la": "2026-12-03",
+   "consultare_pana_la": "2026-12-14",
+   "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-instituire-subzona-de-institutii-si-servicii-publice-in-zona-cu-caracter-rezidential-str-oasului-nr-298/",
+   "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/anexe-o-3.pdf",
+   "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/12/03/hotarare-o-2.pdf",
+   "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "data": "2026-12-03",
+  "titlu": "P.U.Z. – instituire subzonă de instituții și servicii publice în zonă cu caracter rezidențial, str. Oașului nr. 298",
+  "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-instituire-subzona-de-institutii-si-servicii-publice-in-zona-cu-caracter-rezidential-str-oasului-nr-298/",
+  "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/anexe-o-3.pdf",
+  "utr": [
+   {
+    "cod": "S_Is*",
+    "denumire": "Subzona de instituții și servicii publice și de interes public constituite în ansambluri independente – funcțiuni de sănătate și asistență socială (pe planșă: centru rezidențial de îngrijire și asistență pentru persoane fără adăpost); regim de construire deschis",
+    "pot_max": "60%",
+    "cut_max": "2,2",
+    "h_max": "15 m la cornișă, 18 m maxim; (S)+P+3E+R"
+   }
+  ],
+  "suprafata_m2": 5424,
+  "imagine": "puz/propunere-oasului-298/plansa.webp",
+  "bounds": {
+   "west": 23.603303,
+   "south": 46.8124566,
+   "east": 23.6046132,
+   "north": 46.8134161
+  },
+  "limita": [
+   [
+    23.6033355,
+    46.8131202
+   ],
+   [
+    23.6034091,
+    46.8131513
+   ],
+   [
+    23.603618,
+    46.8132183
+   ],
+   [
+    23.603785,
+    46.8132717
+   ],
+   [
+    23.6040185,
+    46.8133469
+   ],
+   [
+    23.6040687,
+    46.8133682
+   ],
+   [
+    23.6041401,
+    46.8133924
+   ],
+   [
+    23.6041729,
+    46.8133381
+   ],
+   [
+    23.6042178,
+    46.8132658
+   ],
+   [
+    23.6042472,
+    46.8132301
+   ],
+   [
+    23.6043025,
+    46.8131511
+   ],
+   [
+    23.6043184,
+    46.8131217
+   ],
+   [
+    23.6043636,
+    46.8130513
+   ],
+   [
+    23.6044455,
+    46.8129414
+   ],
+   [
+    23.6044769,
+    46.8128924
+   ],
+   [
+    23.6045203,
+    46.8128264
+   ],
+   [
+    23.6045798,
+    46.8127392
+   ],
+   [
+    23.604389,
+    46.812676
+   ],
+   [
+    23.6042003,
+    46.8126202
+   ],
+   [
+    23.6041545,
+    46.8126016
+   ],
+   [
+    23.6039447,
+    46.8125365
+   ],
+   [
+    23.6038423,
+    46.8124997
+   ],
+   [
+    23.6037726,
+    46.8124794
+   ],
+   [
+    23.6037535,
+    46.8124995
+   ],
+   [
+    23.6037197,
+    46.8125479
+   ],
+   [
+    23.6036582,
+    46.8126411
+   ],
+   [
+    23.603618,
+    46.8126994
+   ],
+   [
+    23.6035586,
+    46.8127796
+   ],
+   [
+    23.6035185,
+    46.8128442
+   ],
+   [
+    23.6034141,
+    46.8130075
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "inventar de coordonate Stereo70",
+   "puncte": 10,
+   "rms_m": 0.32
+  },
+  "legenda": "puz/propunere-oasului-298/legenda.webp",
+  "diferente_fata_de_plansa": [
+   "Planșa numește U.T.R. S_Is* „subzonă de instituții și servicii publice și de interes public constituite în clădiri dedicate situate în afara zonei centrale”; proiectul de hotărâre (Art. 1) și regulamentul (Anexa 1) o numesc „subzona de instituții și servicii publice și de interes public constituite în ansambluri independente”.",
+   "Locurile de parcare: planșa cere minim 8 locuri pentru personal și 4 pentru aparținători, „din care” minim unul pentru persoane cu dizabilități; proiectul de hotărâre (Art. 1) enumeră locul pentru persoane cu dizabilități separat („și minim 1 loc”)."
+  ],
+  "conditii": [
+   "Clădirile se amplasează în regim deschis, retrase cu cel puțin 4,5 m de la aliniament și de la limita posterioară, iar de la limitele laterale cu cel puțin jumătate din înălțimea clădirii, dar nu mai puțin de 4,5 m.",
+   "Accesul auto și pietonal se face din str. Oașului; pentru căile pietonale și carosabile din interiorul parcelei se recomandă învelitori permeabile.",
+   "Parcarea se organizează în interiorul parcelei, la sol: cel puțin 4 locuri pentru aparținători, 8 pentru personal și unul pentru persoane cu dizabilități.",
+   "Toate clădirile se racordează la rețelele publice; apele meteorice nu se scurg spre domeniul public sau spre vecini, firidele de branșament și contorizare se integrează în împrejmuiri sau în clădiri, cablurile nu se montează aerian, iar în interiorul parcelei se amenajează un spațiu pentru colectarea selectivă a deșeurilor pe 5 fracții, accesibil din spațiul public."
+  ]
+ },
+ {
   "id": "2026-670",
   "localitate": "cluj",
   "hcl": "670/2026",

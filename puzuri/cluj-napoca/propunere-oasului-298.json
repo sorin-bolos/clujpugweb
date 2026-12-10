@@ -1,0 +1,364 @@
+{
+  "id": "propunere-oasului-298",
+  "localitate": "cluj",
+  "propunere": {
+    "etapa": "aprobare",
+    "publicat": "2026-12-03",
+    "consultare_de_la": "2026-12-03",
+    "consultare_pana_la": "2026-12-14",
+    "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-instituire-subzona-de-institutii-si-servicii-publice-in-zona-cu-caracter-rezidential-str-oasului-nr-298/",
+    "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/anexe-o-3.pdf",
+    "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/12/03/hotarare-o-2.pdf",
+    "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "titlu": "P.U.Z. – instituire subzonă de instituții și servicii publice în zonă cu caracter rezidențial, str. Oașului nr. 298",
+  "plansa": {
+    "pagina_pdf": 7,
+    "dpi": 300,
+    "denumire": "A.06 – Plan reglementări urbanistice – unități teritoriale de referință",
+    "scara": "1:1000",
+    "nota": "PDF-ul „Anexe” are 7 pagini A4 scanate la 300 ppi: p. 1-6 sunt Regulamentul local de urbanism (Anexa 1), iar p. 7 e singura planșă, A.06 „Plan reglementări urbanistice – unități teritoriale de referință” (Anexa 2; 1:1000, proiect nr. 60/2025, noiembrie 2025): o planșă A3 micșorată pe A4 și așezată culcat, cu nordul spre stânga paginii. Legenda cuprinde cheia de simboluri (în două casete, ca să rămână afară semnăturile digitale de lângă ultimul ei rând), blocul U.T.R. S_Is* cu P.O.T. și C.U.T. și nota despre locurile de parcare; inventarul de coordonate, profilul transversal al str. Oașului (1:300), bilanțurile teritoriale, cartușul și ștampilele sunt lăsate afară. Pe loturi sunt scrise doar numere cadastrale, așa că nu s-a acoperit niciun nume. Planșa marchează și zone cu risc de alunecări de teren (risc mediu/mare și risc mare/foarte mare)."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Inventar de coordonate pe planșa A.06 (30 de puncte, N/E/Z, fără lungimile laturilor); suprafața declarată, 5427 mp, e cea din bilanțul teritorial și din Art. 1 al proiectului de hotărâre (teren de 5427 mp, nr. cad. 353288). Terenul e un patrulater cu colțurile 1, 7, 17 și 23; celelalte puncte stau pe laturi aproape drepte. Potrivire: cele patru colțuri, pe mijlocul benzii gri a limitei (intersecțiile liniilor de mijloc ale laturilor, măsurate pe planșă), plus șase cruci ale caroiajului Stereo 70 desenat la 20 m. Crucile n-au etichete: au fost etichetate cu `caroiaj` (pas 20 m, nordul la 270°, ancora colțul 7 din inventar; crucile cad la 0,3-0,7 m de nodurile rețelei). Verificare: alte patru cruci. Numai din cele patru colțuri, crucile ies la 0,35-1,42 m (extrapolare până la ~70 m în afara terenului); cu crucile în potrivire, colțurile rămân la 0,3-0,6 m, iar banda limitei cade pe toate cele patru laturi la aceeași distanță de limita din inventar (~0,25 m spre interior).",
+    "suprafata_declarata_m2": 5427,
+    "puncte": {
+      "1": [
+        591337.034,
+        393550.25
+      ],
+      "2": [
+        591340.391,
+        393555.926
+      ],
+      "3": [
+        591347.563,
+        393571.997
+      ],
+      "4": [
+        591353.268,
+        393584.848
+      ],
+      "5": [
+        591361.315,
+        393602.807
+      ],
+      "6": [
+        591363.618,
+        393606.682
+      ],
+      "7": [
+        591366.203,
+        393612.175
+      ],
+      "8": [
+        591360.124,
+        393614.571
+      ],
+      "9": [
+        591352.033,
+        393617.857
+      ],
+      "10": [
+        591348.02,
+        393620.03
+      ],
+      "11": [
+        591339.17,
+        393624.09
+      ],
+      "12": [
+        591335.88,
+        393625.25
+      ],
+      "13": [
+        591328.0,
+        393628.56
+      ],
+      "14": [
+        591315.672,
+        393634.591
+      ],
+      "15": [
+        591310.19,
+        393636.891
+      ],
+      "16": [
+        591302.797,
+        393640.071
+      ],
+      "17": [
+        591293.023,
+        393644.44
+      ],
+      "18": [
+        591286.252,
+        393629.764
+      ],
+      "19": [
+        591280.305,
+        393615.254
+      ],
+      "20": [
+        591278.296,
+        393611.72
+      ],
+      "21": [
+        591271.346,
+        393595.591
+      ],
+      "22": [
+        591267.402,
+        393587.705
+      ],
+      "23": [
+        591265.23,
+        393582.342
+      ],
+      "24": [
+        591267.49,
+        393580.927
+      ],
+      "25": [
+        591272.919,
+        393578.444
+      ],
+      "26": [
+        591283.359,
+        393573.933
+      ],
+      "27": [
+        591289.893,
+        393570.982
+      ],
+      "28": [
+        591298.888,
+        393566.603
+      ],
+      "29": [
+        591306.114,
+        393563.673
+      ],
+      "30": [
+        591324.406,
+        393556.025
+      ]
+    },
+    "nota": "Tabelul e mic și granulat în scanare. Cifrele au fost citite rând cu rând; unde o cifră era îndoielnică (punctele 1, 6, 14, 17, 28), s-a ales singura variantă care ține punctul pe latura desenată (abaterile punctelor intermediare față de coarda laturii sunt sub 0,7 m). Suprafața coordonatelor: 5424,3 mp (-0,05%). Zecimile și miimile pot avea erori de citire, fără efect vizibil pe hartă."
+  },
+  "gcp_px": {
+    "1": [
+      998,
+      2531
+    ],
+    "7": [
+      770,
+      2041
+    ],
+    "17": [
+      1357,
+      1781
+    ],
+    "23": [
+      1572,
+      2279
+    ],
+    "C393680_591380": [
+      658,
+      1497
+    ],
+    "C393680_591260": [
+      1617,
+      1496
+    ],
+    "C393520_591380": [
+      658,
+      2774
+    ],
+    "C393520_591240": [
+      1779,
+      2771
+    ],
+    "C393500_591360": [
+      817,
+      2934
+    ],
+    "C393580_591260": [
+      1617,
+      2295
+    ]
+  },
+  "verificare_px": {
+    "C393600_591380": [
+      657,
+      2135
+    ],
+    "C393540_591260": [
+      1617,
+      2613
+    ],
+    "C393520_591300": [
+      1297,
+      2772
+    ],
+    "C393620_591240": [
+      1779,
+      1975
+    ]
+  },
+  "caroiaj": {
+    "pas_m": 20,
+    "nord": 270,
+    "px_per_m": 7.97,
+    "ancora": {
+      "px": [
+        770,
+        2041
+      ],
+      "en": [
+        393612.175,
+        591366.203
+      ],
+      "sursa": "colțul 7 al limitei (vârful 7 din inventarul de coordonate al planșei)"
+    },
+    "cruci_px": {
+      "a": [
+        658,
+        1497
+      ],
+      "b": [
+        1617,
+        1496
+      ],
+      "c": [
+        657,
+        2135
+      ],
+      "d": [
+        658,
+        2774
+      ],
+      "e": [
+        1779,
+        2771
+      ],
+      "f": [
+        1617,
+        2613
+      ],
+      "g": [
+        1297,
+        2772
+      ],
+      "h": [
+        1779,
+        1975
+      ],
+      "i": [
+        817,
+        2934
+      ],
+      "j": [
+        1617,
+        2295
+      ]
+    }
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      102,
+      372,
+      752,
+      831,
+      90
+    ],
+    [
+      752,
+      596,
+      850,
+      831,
+      90
+    ],
+    [
+      1290,
+      126,
+      1420,
+      831,
+      90
+    ],
+    [
+      1603,
+      126,
+      1646,
+      831,
+      90
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "S_Is*",
+      "denumire": "Subzona de instituții și servicii publice și de interes public constituite în ansambluri independente – funcțiuni de sănătate și asistență socială (pe planșă: centru rezidențial de îngrijire și asistență pentru persoane fără adăpost); regim de construire deschis",
+      "pot_max": "60%",
+      "cut_max": "2,2",
+      "h_max": "15 m la cornișă, 18 m maxim; (S)+P+3E+R"
+    }
+  ],
+  "modifica": [],
+  "diferente_fata_de_plansa": [
+    "Planșa numește U.T.R. S_Is* „subzonă de instituții și servicii publice și de interes public constituite în clădiri dedicate situate în afara zonei centrale”; proiectul de hotărâre (Art. 1) și regulamentul (Anexa 1) o numesc „subzona de instituții și servicii publice și de interes public constituite în ansambluri independente”.",
+    "Locurile de parcare: planșa cere minim 8 locuri pentru personal și 4 pentru aparținători, „din care” minim unul pentru persoane cu dizabilități; proiectul de hotărâre (Art. 1) enumeră locul pentru persoane cu dizabilități separat („și minim 1 loc”)."
+  ],
+  "conditii": [
+    "Clădirile se amplasează în regim deschis, retrase cu cel puțin 4,5 m de la aliniament și de la limita posterioară, iar de la limitele laterale cu cel puțin jumătate din înălțimea clădirii, dar nu mai puțin de 4,5 m.",
+    "Accesul auto și pietonal se face din str. Oașului; pentru căile pietonale și carosabile din interiorul parcelei se recomandă învelitori permeabile.",
+    "Parcarea se organizează în interiorul parcelei, la sol: cel puțin 4 locuri pentru aparținători, 8 pentru personal și unul pentru persoane cu dizabilități.",
+    "Toate clădirile se racordează la rețelele publice; apele meteorice nu se scurg spre domeniul public sau spre vecini, firidele de branșament și contorizare se integrează în împrejmuiri sau în clădiri, cablurile nu se montează aerian, iar în interiorul parcelei se amenajează un spațiu pentru colectarea selectivă a deșeurilor pe 5 fracții, accesibil din spațiul public."
+  ],
+  "repere": {
+    "C393680_591380": [
+      591380.0,
+      393680.0
+    ],
+    "C393680_591260": [
+      591260.0,
+      393680.0
+    ],
+    "C393600_591380": [
+      591380.0,
+      393600.0
+    ],
+    "C393520_591380": [
+      591380.0,
+      393520.0
+    ],
+    "C393520_591240": [
+      591240.0,
+      393520.0
+    ],
+    "C393540_591260": [
+      591260.0,
+      393540.0
+    ],
+    "C393520_591300": [
+      591300.0,
+      393520.0
+    ],
+    "C393620_591240": [
+      591240.0,
+      393620.0
+    ],
+    "C393500_591360": [
+      591360.0,
+      393500.0
+    ],
+    "C393580_591260": [
+      591260.0,
+      393580.0
+    ]
+  }
+}
