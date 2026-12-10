@@ -1,0 +1,382 @@
+{
+  "id": "propunere-liviu-rusu-18-20",
+  "localitate": "cluj",
+  "propunere": {
+    "etapa": "aprobare",
+    "publicat": "2026-12-03",
+    "consultare_de_la": "2026-12-03",
+    "consultare_pana_la": "2026-12-14",
+    "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-de-urbanizare-str-liviu-rusu-nr-18-20/",
+    "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/anexe-l-4.pdf",
+    "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/12/03/hotarare-l-2.pdf",
+    "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "titlu": "P.U.Z. de urbanizare – str. Liviu Rusu nr. 18-20",
+  "plansa": {
+    "pagina_pdf": 9,
+    "dpi": 300,
+    "denumire": "U.3 – Plan reglementări urbanistice – zonificare funcțională",
+    "scara": "1:750",
+    "nota": "PDF-ul „Anexe” are 10 pagini A4 scanate la 300 ppi: p. 1-8 sunt Regulamentul local de urbanism (Anexa 1), p. 9 e planșa U.3 „Plan reglementări urbanistice – zonificare funcțională” (Anexa 2; 1:750, proiect nr. 1212/2024, revizia V01_REV02 din 22.09.2026), iar p. 10 e planșa U.4 „Plan circulația juridică a terenurilor și obiectivele de utilitate publică” (Anexa 3), pe același fond. U.3 e micșorată pe A4 și așezată culcat, cu nordul spre stânga paginii (~9,4 px/m la 300 ppi). Legenda cuprinde cheia de simboluri și cele patru casete cu P.O.T. și C.U.T. maxime ale U.T.R. Lid_B* și Va_B*; inventarele de coordonate, bilanțul teritorial – zonificare (unde sunt și denumirile U.T.R.), tabelul de parcaje, profilul străzii, cartușul, ștampilele și semnăturile digitale sunt lăsate afară. Pe loturi scrie doar „Parcela 1-13” cu suprafața, iar vecinii sunt notați cu numere cadastrale, așa că nu s-a acoperit niciun nume; numele beneficiarei apare doar în cartuș și într-o casetă de lângă str. Liviu Rusu, amândouă în afara suprafeței publicate. Pe parcela 12 e desenată o clădire existentă, fără limită construibilă."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Patru inventare de coordonate pe planșa U.3 („Inventar de coordonate”, Nord(X) / Est(Y), Stereo 70, cu lungimile laturilor), câte unul pentru fiecare imobil din Art. 1 al proiectului de hotărâre: nr. cad. 257326 (10-21, S = 6350 mp), 331147 (12, 22-41, S = 1188 mp), 331682 (22, 42-48, 23, S = 1250 mp) și 331169 (42, 11, 49-58, 44, 43, S = 4000 mp). Ariile din coordonate ies 6351,9, 1188,0, 1250,1 și 4000,2 mp, iar toate cele 56 de laturi tipărite se potrivesc la centimetru. Limita P.U.Z.-ului e conturul exterior al celor patru imobile alăturate (46 de vârfuri; 22, 42 și 43 stau doar pe limitele dintre imobile și nu sunt desenate): 12.790,3 mp, față de 12.788 mp în Art. 1 și în bilanțul planșei. Puncte de control: colțurile 10 (NE al imobilului 257326, la str. Liviu Rusu), 11 (colțul interior al conturului), 49 (NE, la str. Mărgineanu) și 52 (SE), fiecare la intersecția dreptelor potrivite pe mijlocul benzii „Limita zonei reglementate” pe cele două laturi alăturate (86-622 de profile transversale pe latură, abatere rms 0,3-0,4 px). Reziduuri 0,05-0,07 m. Verificare: colțul 18 (NV), găsit la fel, iese la 0,77 m; acolo limita trece pe lângă parcela 13 (fâșia de 12,85 mp pentru lărgirea str. Liviu Rusu) și e dublată de liniile străzii, așa că latura 18-19 desenată e nesigură. Celelalte vârfuri stau pe laturi aproape drepte sau pe colțul rotunjit de sud-vest (30-31), fără marcă pe linie, iar planșa n-are caroiaj Stereo 70. Verificare informală: cu potrivirea finală, banda limitei cade la cel mult 0,3 m de laturile inventarului pe tot conturul (0,0-0,1 m la est și sud, 0,2-0,3 m spre exterior la vest, 0,1-0,3 m spre interior la nord, unde e dublată de alte linii).",
+    "nota": "Tabelele sunt tipărite de două ori, pe U.3 (p. 9, scanare granulată) și pe U.4 (p. 10, mai clară); s-au citit pe amândouă, iar unde diferă s-a ales cifra care închide laturile tipărite: 15 E 391536,992, 16 N 580614,942, 17 580632,536 / 391539,706 (pe U.4 pare 580632,530 / 391538,706, dar laturile 16-17 de 17,65 m și 17-18 de 22,23 m le cer pe acestea), 19 E 391561,164, 20 E 391577,787, 21 N 580655,690 (pe U.4 pare 580655,890), 29 E 391547,867, 30 N 580517,533, 31 N 580522,064, 35 N 580535,898, 40 N 580559,982, 41 N 580565,991, 43 N 580526,577, 45 N 580515,563 (pe U.4 pare 580515,583), 51 N 580531,067, 54 580512,165 / 391615,953, 55 N 580512,889. Rămân nesigure la milimetri-centimetri, fără efect pe hartă: 13 N (580568,445 sau ,448), 54 N (,165 sau ,188), 58 N (580514,906 sau ,966); toate țin laturile în toleranța de 1 cm. Antetul primului tabel se citește N.C. 257326, ca în Art. 1.",
+    "suprafata_declarata_m2": 12788,
+    "puncte": {
+      "10": [
+        580658.933,
+        391610.154
+      ],
+      "11": [
+        580569.001,
+        391613.383
+      ],
+      "49": [
+        580570.946,
+        391661.21
+      ],
+      "50": [
+        580537.031,
+        391658.988
+      ],
+      "51": [
+        580531.067,
+        391658.303
+      ],
+      "52": [
+        580505.98,
+        391655.42
+      ],
+      "53": [
+        580510.391,
+        391624.181
+      ],
+      "54": [
+        580512.165,
+        391615.953
+      ],
+      "55": [
+        580512.889,
+        391611.883
+      ],
+      "56": [
+        580514.019,
+        391604.266
+      ],
+      "57": [
+        580514.942,
+        391597.294
+      ],
+      "58": [
+        580514.906,
+        391591.567
+      ],
+      "44": [
+        580515.097,
+        391589.906
+      ],
+      "45": [
+        580515.563,
+        391586.08
+      ],
+      "46": [
+        580515.997,
+        391579.946
+      ],
+      "47": [
+        580516.513,
+        391571.221
+      ],
+      "48": [
+        580516.816,
+        391567.393
+      ],
+      "23": [
+        580516.591,
+        391566.526
+      ],
+      "24": [
+        580515.66,
+        391562.964
+      ],
+      "25": [
+        580515.773,
+        391560.515
+      ],
+      "26": [
+        580516.04,
+        391557.808
+      ],
+      "27": [
+        580516.43,
+        391552.991
+      ],
+      "28": [
+        580516.566,
+        391549.951
+      ],
+      "29": [
+        580516.632,
+        391547.867
+      ],
+      "30": [
+        580517.533,
+        391546.26
+      ],
+      "31": [
+        580522.064,
+        391544.087
+      ],
+      "32": [
+        580523.202,
+        391544.013
+      ],
+      "33": [
+        580527.481,
+        391543.739
+      ],
+      "34": [
+        580528.268,
+        391543.715
+      ],
+      "35": [
+        580535.898,
+        391544.41
+      ],
+      "36": [
+        580536.295,
+        391544.472
+      ],
+      "37": [
+        580538.279,
+        391544.356
+      ],
+      "38": [
+        580546.353,
+        391542.798
+      ],
+      "39": [
+        580549.12,
+        391542.287
+      ],
+      "40": [
+        580559.982,
+        391540.244
+      ],
+      "41": [
+        580565.991,
+        391539.371
+      ],
+      "12": [
+        580566.002,
+        391539.647
+      ],
+      "13": [
+        580568.445,
+        391539.264
+      ],
+      "14": [
+        580595.113,
+        391537.234
+      ],
+      "15": [
+        580599.608,
+        391536.992
+      ],
+      "16": [
+        580614.942,
+        391538.267
+      ],
+      "17": [
+        580632.536,
+        391539.706
+      ],
+      "18": [
+        580654.672,
+        391541.761
+      ],
+      "19": [
+        580652.454,
+        391561.164
+      ],
+      "20": [
+        580653.289,
+        391577.787
+      ],
+      "21": [
+        580655.69,
+        391594.039
+      ]
+    },
+    "ordine": [
+      "10",
+      "11",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "laturi_declarate_m": {
+      "10": 89.99,
+      "11": 47.87,
+      "49": 33.99,
+      "50": 6.0,
+      "51": 25.25,
+      "52": 31.55,
+      "53": 8.42,
+      "54": 4.13,
+      "55": 7.7,
+      "56": 7.03,
+      "57": 5.73,
+      "58": 1.67,
+      "44": 3.85,
+      "45": 6.15,
+      "46": 8.74,
+      "47": 3.84,
+      "48": 0.9,
+      "23": 3.68,
+      "24": 2.45,
+      "25": 2.72,
+      "26": 4.83,
+      "27": 3.04,
+      "28": 2.09,
+      "29": 1.84,
+      "30": 5.03,
+      "31": 1.14,
+      "32": 4.29,
+      "33": 0.79,
+      "34": 7.66,
+      "35": 0.4,
+      "36": 1.99,
+      "37": 8.22,
+      "38": 2.81,
+      "39": 11.05,
+      "40": 6.07,
+      "41": 0.28,
+      "12": 2.47,
+      "13": 26.74,
+      "14": 4.5,
+      "15": 15.39,
+      "16": 17.65,
+      "17": 22.23,
+      "18": 19.53,
+      "19": 16.64,
+      "20": 16.43,
+      "21": 16.44
+    }
+  },
+  "gcp_px": {
+    "10": [
+      413.7,
+      1194.0
+    ],
+    "11": [
+      1261.9,
+      1189.9
+    ],
+    "49": [
+      1258.1,
+      741.8
+    ],
+    "52": [
+      1869.6,
+      816.3
+    ]
+  },
+  "verificare_px": {
+    "18": [
+      425.6,
+      1834.3
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      162,
+      2170,
+      786,
+      2700,
+      90
+    ],
+    [
+      2006,
+      1040,
+      2178,
+      1539,
+      90
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Lid_B*",
+      "denumire": "Zonă de locuințe individuale cu regim redus de înălțime, de mică densitate – locuințe unifamiliale în regim izolat (parcelele 1-9 și 12; parcelele 11 și 13 sunt drum)",
+      "pot_max": "20%",
+      "cut_max": "0,4",
+      "h_max": "8 m la cornișă sau atic, 12 m la coamă sau la aticul nivelului retras; două niveluri supraterane: (S)+P+M, (S)+P+E sau D+P"
+    },
+    {
+      "cod": "Va_B*",
+      "denumire": "Subzonă verde cu acces public nelimitat (parcela 10)",
+      "pot_max": "5%",
+      "cut_max": "0,1",
+      "h_max": "4 m, P"
+    }
+  ],
+  "modifica": [],
+  "diferente_fata_de_plansa": [],
+  "conditii": [
+    "În U.T.R. Lid_B* clădirile se retrag cel puțin 6 m de la aliniament (4,5 m în dreptul zonei de întoarcere; garajele tot 6 m), de la limitele laterale cel puțin jumătate din înălțime, dar nu mai puțin de 4,5 m (garajele se pot alipi limitelor laterale cu calcan de cel mult 2,80 m), iar de la limita posterioară cel puțin înălțimea clădirii, dar nu mai puțin de 12 m.",
+    "Accesul pe parcelele de locuit se face din strada nouă propusă prin P.U.Z. (ampriză de 9 m, cu loc de întoarcere), care se desprinde din str. Liviu Rusu; parcela 12 își păstrează accesul din str. prof. Nicolae Mărgineanu. Pe o parcelă, un singur acces pietonal și un singur acces carosabil, de cel mult 5 m lățime.",
+    "Parcarea se organizează în interiorul parcelei (art. 9 din regulament); pe spațiul verde parcarea e interzisă.",
+    "Construcțiile se autorizează numai după echiparea edilitară completă și realizarea drumurilor. Toate se racordează la rețele; apele meteorice nu se scurg spre domeniul public sau spre vecini, iar fiecare parcelă are bazine subterane de retenție pentru irigat; zona nu are canalizare, așa că fiecare parcelă are bazine subterane vidanjabile pentru apele uzate. Cablurile nu se montează aerian, firidele se integrează în împrejmuire, iar deșeurile se colectează selectiv, pe 5 fracții.",
+    "În U.T.R. Va_B* construcțiile se retrag cel puțin 3 m de la aliniament și de la limitele laterale și posterioară; accesul se face din str. Liviu Rusu și din strada nouă; se prevăd iluminat public, puncte de apă și spații pentru deșeuri și compost.",
+    "Înainte de autorizațiile de construire pe parcele: parcela 13 (pentru regularizarea str. Liviu Rusu) se dezmembrează și se înscrie în CF ca „drum”, parcela 10 se dezmembrează și se înscrie ca „alei și spații verzi”, iar strada nouă (parcela 11) se înscrie în CF ca „drum”, echipată edilitar (inclusiv rețea pluvială și iluminat public) și adusă la strat de uzură, pe bază de proiect autorizat, cu avizul Poliției rutiere pentru semnalizare. La faza D.T.A.C. se obține avizul de gospodărire a apelor cerut de avizul A.N. Apele Române nr. 46-CJ din 22.05.2025.",
+    "Înainte de recepția construcțiilor: se amenajează spațiul verde (Va_B*) pe bază de proiect autorizat, iar strada nouă (parcela 11), fâșia pentru str. Liviu Rusu (parcela 13) și spațiul verde (parcela 10) trec gratuit în domeniul public.",
+    "Tot înainte de recepție, conform avizului Siguranța Circulației nr. 531518/446 din 08.06.2026: se realizează și se asfaltează str. Liviu Rusu între str. Făgetului și P.U.Z., la 9 m între str. Făgetului și parcela cu nr. cad. 260330, 7,5 m între aceasta și str. Sfânta Maria, 5-7,5 m între str. Sfânta Maria și P.U.Z. și 9 m pe tot frontul P.U.Z.-ului. Toate investițiile sunt suportate de beneficiar."
+  ]
+}

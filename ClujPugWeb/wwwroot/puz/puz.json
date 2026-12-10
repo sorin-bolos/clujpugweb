@@ -173,6 +173,250 @@
   ]
  },
  {
+  "id": "propunere-liviu-rusu-18-20",
+  "localitate": "cluj",
+  "propunere": {
+   "etapa": "aprobare",
+   "publicat": "2026-12-03",
+   "consultare_de_la": "2026-12-03",
+   "consultare_pana_la": "2026-12-14",
+   "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-de-urbanizare-str-liviu-rusu-nr-18-20/",
+   "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/anexe-l-4.pdf",
+   "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/12/03/hotarare-l-2.pdf",
+   "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "data": "2026-12-03",
+  "titlu": "P.U.Z. de urbanizare – str. Liviu Rusu nr. 18-20",
+  "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-de-urbanizare-str-liviu-rusu-nr-18-20/",
+  "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/anexe-l-4.pdf",
+  "utr": [
+   {
+    "cod": "Lid_B*",
+    "denumire": "Zonă de locuințe individuale cu regim redus de înălțime, de mică densitate – locuințe unifamiliale în regim izolat (parcelele 1-9 și 12; parcelele 11 și 13 sunt drum)",
+    "pot_max": "20%",
+    "cut_max": "0,4",
+    "h_max": "8 m la cornișă sau atic, 12 m la coamă sau la aticul nivelului retras; două niveluri supraterane: (S)+P+M, (S)+P+E sau D+P"
+   },
+   {
+    "cod": "Va_B*",
+    "denumire": "Subzonă verde cu acces public nelimitat (parcela 10)",
+    "pot_max": "5%",
+    "cut_max": "0,1",
+    "h_max": "4 m, P"
+   }
+  ],
+  "suprafata_m2": 12790,
+  "imagine": "puz/propunere-liviu-rusu-18-20/plansa.webp",
+  "bounds": {
+   "west": 23.5794492,
+   "south": 46.7153531,
+   "east": 23.5811521,
+   "north": 46.7167816
+  },
+  "limita": [
+   [
+    23.5804261,
+    46.7167568
+   ],
+   [
+    23.5804895,
+    46.7159483
+   ],
+   [
+    23.5811145,
+    46.7159735
+   ],
+   [
+    23.5810934,
+    46.7156681
+   ],
+   [
+    23.5810859,
+    46.7156143
+   ],
+   [
+    23.581054,
+    46.7153882
+   ],
+   [
+    23.5806444,
+    46.7154228
+   ],
+   [
+    23.5805364,
+    46.7154375
+   ],
+   [
+    23.580483,
+    46.7154433
+   ],
+   [
+    23.5803831,
+    46.7154523
+   ],
+   [
+    23.5802917,
+    46.7154594
+   ],
+   [
+    23.5802168,
+    46.7154582
+   ],
+   [
+    23.5801951,
+    46.7154596
+   ],
+   [
+    23.5801449,
+    46.7154632
+   ],
+   [
+    23.5800646,
+    46.7154661
+   ],
+   [
+    23.5799504,
+    46.7154694
+   ],
+   [
+    23.5799002,
+    46.7154715
+   ],
+   [
+    23.5798889,
+    46.7154693
+   ],
+   [
+    23.5798426,
+    46.7154604
+   ],
+   [
+    23.5798105,
+    46.715461
+   ],
+   [
+    23.579775,
+    46.7154629
+   ],
+   [
+    23.5797119,
+    46.7154657
+   ],
+   [
+    23.5796722,
+    46.7154664
+   ],
+   [
+    23.5796449,
+    46.7154667
+   ],
+   [
+    23.5796237,
+    46.7154745
+   ],
+   [
+    23.5795942,
+    46.7155149
+   ],
+   [
+    23.5795929,
+    46.7155251
+   ],
+   [
+    23.5795884,
+    46.7155636
+   ],
+   [
+    23.5795879,
+    46.7155707
+   ],
+   [
+    23.5795952,
+    46.7156394
+   ],
+   [
+    23.5795959,
+    46.715643
+   ],
+   [
+    23.5795939,
+    46.7156608
+   ],
+   [
+    23.5795716,
+    46.7157332
+   ],
+   [
+    23.5795643,
+    46.715758
+   ],
+   [
+    23.579535,
+    46.7158554
+   ],
+   [
+    23.5795222,
+    46.7159093
+   ],
+   [
+    23.5795258,
+    46.7159094
+   ],
+   [
+    23.5795202,
+    46.7159313
+   ],
+   [
+    23.5794874,
+    46.7161709
+   ],
+   [
+    23.5794832,
+    46.7162113
+   ],
+   [
+    23.5794963,
+    46.7163494
+   ],
+   [
+    23.5795109,
+    46.7165079
+   ],
+   [
+    23.5795326,
+    46.7167074
+   ],
+   [
+    23.5797869,
+    46.7166906
+   ],
+   [
+    23.5800041,
+    46.7167008
+   ],
+   [
+    23.5802161,
+    46.716725
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "inventar de coordonate Stereo70",
+   "puncte": 4,
+   "rms_m": 0.06
+  },
+  "legenda": "puz/propunere-liviu-rusu-18-20/legenda.webp",
+  "conditii": [
+   "În U.T.R. Lid_B* clădirile se retrag cel puțin 6 m de la aliniament (4,5 m în dreptul zonei de întoarcere; garajele tot 6 m), de la limitele laterale cel puțin jumătate din înălțime, dar nu mai puțin de 4,5 m (garajele se pot alipi limitelor laterale cu calcan de cel mult 2,80 m), iar de la limita posterioară cel puțin înălțimea clădirii, dar nu mai puțin de 12 m.",
+   "Accesul pe parcelele de locuit se face din strada nouă propusă prin P.U.Z. (ampriză de 9 m, cu loc de întoarcere), care se desprinde din str. Liviu Rusu; parcela 12 își păstrează accesul din str. prof. Nicolae Mărgineanu. Pe o parcelă, un singur acces pietonal și un singur acces carosabil, de cel mult 5 m lățime.",
+   "Parcarea se organizează în interiorul parcelei (art. 9 din regulament); pe spațiul verde parcarea e interzisă.",
+   "Construcțiile se autorizează numai după echiparea edilitară completă și realizarea drumurilor. Toate se racordează la rețele; apele meteorice nu se scurg spre domeniul public sau spre vecini, iar fiecare parcelă are bazine subterane de retenție pentru irigat; zona nu are canalizare, așa că fiecare parcelă are bazine subterane vidanjabile pentru apele uzate. Cablurile nu se montează aerian, firidele se integrează în împrejmuire, iar deșeurile se colectează selectiv, pe 5 fracții.",
+   "În U.T.R. Va_B* construcțiile se retrag cel puțin 3 m de la aliniament și de la limitele laterale și posterioară; accesul se face din str. Liviu Rusu și din strada nouă; se prevăd iluminat public, puncte de apă și spații pentru deșeuri și compost.",
+   "Înainte de autorizațiile de construire pe parcele: parcela 13 (pentru regularizarea str. Liviu Rusu) se dezmembrează și se înscrie în CF ca „drum”, parcela 10 se dezmembrează și se înscrie ca „alei și spații verzi”, iar strada nouă (parcela 11) se înscrie în CF ca „drum”, echipată edilitar (inclusiv rețea pluvială și iluminat public) și adusă la strat de uzură, pe bază de proiect autorizat, cu avizul Poliției rutiere pentru semnalizare. La faza D.T.A.C. se obține avizul de gospodărire a apelor cerut de avizul A.N. Apele Române nr. 46-CJ din 22.05.2025.",
+   "Înainte de recepția construcțiilor: se amenajează spațiul verde (Va_B*) pe bază de proiect autorizat, iar strada nouă (parcela 11), fâșia pentru str. Liviu Rusu (parcela 13) și spațiul verde (parcela 10) trec gratuit în domeniul public.",
+   "Tot înainte de recepție, conform avizului Siguranța Circulației nr. 531518/446 din 08.06.2026: se realizează și se asfaltează str. Liviu Rusu între str. Făgetului și P.U.Z., la 9 m între str. Făgetului și parcela cu nr. cad. 260330, 7,5 m între aceasta și str. Sfânta Maria, 5-7,5 m între str. Sfânta Maria și P.U.Z. și 9 m pe tot frontul P.U.Z.-ului. Toate investițiile sunt suportate de beneficiar."
+  ]
+ },
+ {
   "id": "2026-670",
   "localitate": "cluj",
   "hcl": "670/2026",
