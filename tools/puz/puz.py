@@ -28,6 +28,8 @@ is derived from it and can be rebuilt at any time:
     tools/puz/puz.sh sync-docs                                   # fill this machine's documents backup
     tools/puz/puz.sh merge-index BASE OURS THEIRS                # git merge driver for puz.json
     tools/puz/puz.sh retire-expired [--write]                    # take expired PUZ-uri off the map
+    tools/puz/puz.sh new-propunere oasului-298 --etapa aprobare ...  # recipe for a PUZ in public debate
+    tools/puz/puz.sh retire-proposals [--write]                  # take ended debates off the map
 
 puz.sh runs this file with `py -3.13` on the Windows laptop and `python3` elsewhere
 (Claude Code cloud sessions); setup.sh installs the dependencies on Linux.
@@ -40,6 +42,11 @@ ClujPugWeb/wwwroot/puz/<id>/ and an entry in ClujPugWeb/wwwroot/puz/puz.json.
 
 Coordinates in recipes are written the way Romanian plates print them:
 [Nord (x), Est (Y)] in Stereo 70 (EPSG:3844).
+
+PUZ-uri still in public debate, not approved, have recipes too: propunere-<slug>.json,
+next to the others, with a `propunere` block in place of `hcl` (see cmd_new_proposal).
+They are built the same way and shown on the map apart, until approved or until the
+debate is over (cmd_retire_proposals).
 """
 
 import argparse
@@ -104,6 +111,16 @@ def dump_recipe(r, path):
         f.write(s + "\n")
 
 
+def is_proposal(r):
+    """A PUZ in public debate, not approved: `propunere` instead of `hcl`."""
+    return "propunere" in r and "hcl" not in r
+
+
+def source(r):
+    """Where the PUZ's documents come from: the decision, or the debate's page."""
+    return r["propunere"] if is_proposal(r) else r["hcl"]
+
+
 def cache_dir(r):
     d = os.path.join(CACHE, r["id"])
     os.makedirs(d, exist_ok=True)
@@ -123,7 +140,7 @@ def doc_name(url):
 def plate_pdf_url(r):
     """The PDF the plate comes from: the decision's own, unless an amending decision
     replaced the plate (`plansa.pdf`, with `plansa.sursa_hcl`)."""
-    return (r.get("plansa") or {}).get("pdf") or r["hcl"]["pdf"]
+    return (r.get("plansa") or {}).get("pdf") or source(r)["pdf"]
 
 
 def pdf_path(r):
@@ -836,10 +853,13 @@ def decision_documents(r):
     PDF of an amending decision whose plate replaced the original. Some decision pages
     link no PDF at all (5/2020, 123/2021): the recipe's `pdf` is then null."""
     urls = []
-    for u in (r["hcl"]["pdf"], plate_pdf_url(r)):
+    extra = [source(r).get("proiect_hotarare")] if is_proposal(r) else []
+    for u in [source(r)["pdf"], plate_pdf_url(r)] + extra:
         if u and u not in urls:
             urls.append(u)
-    page = r["hcl"].get("pagina")
+    # A debate's page can be the city's whole consultation page, with every PUZ's
+    # documents: a proposal keeps to the ones its recipe names.
+    page = None if is_proposal(r) else r["hcl"].get("pagina")
     if page:
         try:
             html = urllib.request.urlopen(urllib.request.Request(page, headers=UA), timeout=60).read().decode("utf-8", "replace")
@@ -905,11 +925,14 @@ def download_documents(r, verbose=True):
 
 def cmd_fetch(r, args):
     paths = download_documents(r)
-    try:
-        paths.append(save_decision_text(r))
-        print("decision text:", text_path(r))
-    except Exception as e:
-        print("decision text not saved (%s)" % e)
+    if is_proposal(r):
+        print("proposal: no decision yet; the draft and the plates are among the documents above")
+    else:
+        try:
+            paths.append(save_decision_text(r))
+            print("decision text:", text_path(r))
+        except Exception as e:
+            print("decision text not saved (%s)" % e)
     record_checksums(r, paths)
     dst = pdf_path(r)
     info = subprocess.run(["pdfinfo", "-f", "1", "-l", "999", dst], capture_output=True, text=True).stdout
@@ -1387,14 +1410,16 @@ def publish(r, overlay, legend, bounds, boundary, area, rms):
     d = os.path.join(WWW, "puz", r["id"])
     os.makedirs(d, exist_ok=True)
     overlay.save(os.path.join(d, "plansa.webp"), quality=82, method=6)
-    entry = {
-        "id": r["id"],
-        "localitate": r.get("localitate", "cluj"),
-        "hcl": "%d/%d" % (r["hcl"]["nr"], r["hcl"]["an"]),
-        "data": r["hcl"].get("data_sedinta"),
+    entry = {"id": r["id"], "localitate": r.get("localitate", "cluj")}
+    if is_proposal(r):
+        p = r["propunere"]
+        entry.update({"propunere": {k: p[k] for k in PROPOSAL_PUBLISHED if p.get(k)}, "data": p["publicat"]})
+    else:
+        entry.update({"hcl": "%d/%d" % (r["hcl"]["nr"], r["hcl"]["an"]), "data": r["hcl"].get("data_sedinta")})
+    entry.update({
         "titlu": clean_title(r["titlu"]),
-        "pagina": r["hcl"].get("pagina"),
-        "pdf": r["hcl"]["pdf"],
+        "pagina": source(r).get("pagina"),
+        "pdf": source(r)["pdf"],
         "utr": r.get("utr", []),
         "suprafata_m2": round(area),
         "imagine": "puz/%s/plansa.webp" % r["id"],
@@ -1405,7 +1430,7 @@ def publish(r, overlay, legend, bounds, boundary, area, rms):
                        else "caroiaj Stereo70, limită trasată pe planșă" if boundary_digitized(r)
                        else "inventar de coordonate Stereo70"),
             "puncte": len(r["gcp_px"]), "rms_m": round(rms, 2)},
-    }
+    })
     if osm_method(r):
         # OSM's own error comes on top of the fit's: never claim better than 3 m.
         entry["georeferentiere"].update({"aproximativ": True, "precizie_m": int(round(max(3.0, 2 * rms)))})
@@ -1477,13 +1502,103 @@ def cmd_retire_expired(args):
         ": scoase de pe hartă" if args.write else "; --write le scoate") if gone else ""))
 
 
+# --- PUZ-uri in public debate --------------------------------------------------------
+# Two stages are public before a vote. In the elaboration stage the designer's proposal
+# is put out for comments (primariaclujnapoca.ro/strategii-urbane/informarea-si-
+# consultarea-publicului-pud-si-puz/, section 2): it can still change a lot. In the
+# approval stage the draft decision is in public debate (.../cetateni/dezbateri-publice/),
+# with the plates that will be annexed to it. On the map, an elaboration-stage proposal
+# is shown while its comment period is open; an approval-stage one until the council
+# votes. The site hides an ended elaboration-stage debate by itself, on the day after;
+# retire-proposals takes it out of puz.json.
+
+# What of the recipe's `propunere` the site gets.
+PROPOSAL_PUBLISHED = ("etapa", "publicat", "consultare_de_la", "consultare_pana_la", "pagina", "pdf",
+                      "proiect_hotarare", "email")
+# A proposal's end: approved (`aprobat_prin`: the decision, "nr/an"), rejected or
+# withdrawn by the council, or, in the elaboration stage, its comment period over.
+PROPOSAL_ENDED = ("aprobat", "respins", "retras", "incheiat")
+PROPOSAL_EMAIL = {"aprobare": "consultarepublica@primariaclujnapoca.ro",
+                  "elaborare": "registratura@primariaclujnapoca.ro"}
+
+
+def cmd_new_proposal(args):
+    """Recipe skeleton for a PUZ in public debate. The facts come from the debate's
+    page, by hand: its layout is not regular enough to parse (the consultation page is
+    one long page of tabs, with every year's PUZ-uri)."""
+    pid = "propunere-" + args.slug
+    out = os.path.join(ROOT, "puzuri", args.folder, pid + ".json")
+    if os.path.exists(out):
+        sys.exit("already exists: " + out)
+    for d in (args.publicat, args.de_la, args.pana_la):
+        if d and not re.match(r"\d{4}-\d\d-\d\d$", d):
+            sys.exit("dates as YYYY-MM-DD: " + d)
+    if args.etapa == "aprobare" and not args.proiect_hotarare:
+        sys.exit("an approval-stage debate has a draft decision: --proiect-hotarare URL")
+    propunere = {"etapa": args.etapa, "publicat": args.publicat, "consultare_de_la": args.de_la or args.publicat,
+                 "consultare_pana_la": args.pana_la, "pagina": args.pagina, "pdf": args.pdf}
+    if args.proiect_hotarare:
+        propunere["proiect_hotarare"] = args.proiect_hotarare
+    propunere["email"] = args.email or PROPOSAL_EMAIL[args.etapa]
+    recipe = {
+        "id": pid,
+        "localitate": args.localitate,
+        "propunere": propunere,
+        "titlu": clean_title(args.titlu),
+        "plansa": {"pagina_pdf": None, "dpi": 200, "denumire": "", "scara": ""},
+        "coordonate": {"crs": "EPSG:3844", "sursa": "Inventar de coordonate, Nord(x) / Est(Y)",
+                       "suprafata_declarata_m2": None, "puncte": {}},
+        "gcp_px": {},
+        "verificare_px": {},
+        "decupaj": {"buffer_m": 1.5, "exclude_px": []},
+        "legenda_px": [],
+        "utr": [],
+        "modifica": [], "diferente_fata_de_plansa": [], "conditii": [],
+    }
+    dump_recipe(recipe, out)
+    print("recipe:", out)
+    print("  ", recipe["titlu"]); print("   %s stage, comments until %s | pdf %s" % (args.etapa, args.pana_la, args.pdf))
+
+
+def cmd_retire_proposals(args):
+    """Takes off the map the proposals whose debate is over: approved, rejected or
+    withdrawn (`stare` set by hand, or by the add-puz run of the approved PUZ), and
+    elaboration-stage ones whose comment period has ended (marked "incheiat" here).
+    The recipe stays, with its work, for the approved PUZ's run. Lists only, unless
+    --write."""
+    import shutil
+    today, index, gone = today_iso(), load_index(), []
+    for e in index:
+        if "propunere" not in e:
+            continue
+        p = os.path.join(ROOT, "puzuri", args.folder, e["id"] + ".json")
+        r = load(p) if os.path.exists(p) else {"propunere": e["propunere"]}
+        stare, end = r.get("stare"), r["propunere"].get("consultare_pana_la")
+        if stare not in PROPOSAL_ENDED:
+            if r["propunere"].get("etapa") != "elaborare" or not end or end >= today:
+                continue
+            stare = "incheiat"
+        print("%-28s %-9s %s" % (e["id"], stare, e.get("titlu", "")[:70]))
+        if args.write:
+            if os.path.exists(p) and r.get("stare") != stare:
+                r.update({"stare": stare, "motiv": "Consultarea din etapa de elaborare s-a încheiat la %s; "
+                          "scos de pe hartă la %s." % (end, today)})
+                dump_recipe(r, p)
+            shutil.rmtree(os.path.join(WWW, "puz", e["id"]), ignore_errors=True)
+        gone.append(e["id"])
+    if args.write and gone:
+        save_index([e for e in index if e["id"] not in gone])
+    print("%d propuneri încheiate%s" % (len(gone), (
+        ": scoase de pe hartă" if args.write else "; --write le scoate") if gone else ""))
+
+
 def cmd_build(r, args):
     # `stare`: absent while being worked on; "oprit" when it cannot be done (with
     # `motiv`), "integrat" when it is an amendment folded into its base PUZ
     # (`integrat_in`), "expirat" when its validity ended before it was published
     # (since 2026-11-11 expired PUZ-uri are not put on the map). None has a map entry.
     stare = r.get("stare")
-    if stare in ("oprit", "integrat", "expirat") and not args.force:
+    if stare in ("oprit", "integrat", "expirat") + PROPOSAL_ENDED and not args.force:
         sys.exit("recipe is '%s' (%s) - nothing to build" % (
             stare, r.get("motiv") or ("integrat în " + str(r.get("integrat_in")))))
     end = validity_end(r)
@@ -1496,7 +1611,7 @@ def cmd_build(r, args):
         if not os.path.exists(pdf_path(r)):
             cmd_fetch(r, args)
         cmd_render(r, args)
-    if not (r.get("valabilitate") or {}).get("pana_la"):
+    if not is_proposal(r) and not (r.get("valabilitate") or {}).get("pana_la"):
         print("WARNING: no validity in the recipe - run `hcl` and set `valabilitate`")
     if not r.get("gcp_px"):
         # Right after transcribing an inventory, before any point is picked: the
@@ -1593,6 +1708,11 @@ def recipe_paths(folder):
     return sorted(os.path.join(d, f) for f in os.listdir(d) if re.match(r"\d{4}-\d+\.json$", f))
 
 
+def proposal_paths(folder):
+    d = os.path.join(ROOT, "puzuri", folder)
+    return sorted(os.path.join(d, f) for f in os.listdir(d) if re.match(r"propunere-[\w-]+\.json$", f))
+
+
 def batch_candidates(folder):
     """Decisions that approve a PUZ or amend one. Extensions are not here: the base
     PUZ's agent finds them with `related`. Neither are street names, land transfers,
@@ -1664,7 +1784,15 @@ NOT_A_NAME = {normalize_ro(w) for w in (
 
 def decision_text(r):
     """The decision's text, from hotarare.txt or else the decision's page; None when
-    there is none."""
+    there is none. For a proposal in the approval stage, the draft decision's text."""
+    if is_proposal(r):
+        url = source(r).get("proiect_hotarare")
+        path = url and os.path.join(docs_dir(r), doc_name(url))
+        if not path or not os.path.exists(path):
+            return None
+        text = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, text=True,
+                              encoding="utf-8", errors="replace").stdout
+        return text if len(text) >= 400 else None
     try:
         with open(text_path(r), encoding="utf-8") as f:
             text = f.read()
@@ -1719,7 +1847,11 @@ def cmd_audit(r, args):
     entry = next((e for e in load_index() if e["id"] == pid), None)
     stare = r.get("stare")
     pub_dir = "ClujPugWeb/wwwroot/puz/%s/" % pid
-    if stare == "oprit":
+    if stare in PROPOSAL_ENDED:
+        checks.append("propunere %s" % stare)
+        if entry or os.path.isdir(os.path.join(ROOT, pub_dir)):
+            problems.append("propunere %s, dar publicată (puz.json sau %s)" % (stare, pub_dir))
+    elif stare == "oprit":
         checks.append("oprit: %s" % r.get("motiv"))
         if not r.get("motiv"):
             problems.append("oprit fără `motiv`")
@@ -1785,11 +1917,17 @@ def cmd_audit(r, args):
         with open(p, encoding="utf-8") as f:
             if json.load(f).get("integrat_in") == pid:
                 related.add(os.path.basename(p)[:-5])
+    # The proposal this decision approved, closed in the same commit.
+    if not is_proposal(r):
+        hcl = "%d/%d" % (r["hcl"]["nr"], r["hcl"]["an"])
+        for p in proposal_paths(os.path.basename(folder)):
+            if load(p).get("aprobat_prin") == hcl:
+                related.add(os.path.basename(p)[:-5])
     allowed = {"%s/documente/SHA256SUMS" % folder, "ClujPugWeb/wwwroot/puz/puz.json"}
     allowed |= {"%s/%s.json" % (folder, x) for x in related if x}
     outside = [f for f in files if f not in allowed
                and not any(f.startswith("ClujPugWeb/wwwroot/puz/%s/" % x) for x in related if x)]
-    ref = "HCL %d/%d" % (r["hcl"]["nr"], r["hcl"]["an"])
+    ref = r["titlu"] if is_proposal(r) else "HCL %d/%d" % (r["hcl"]["nr"], r["hcl"]["an"])
     checks.append("commit %s: %d fișiere" % (git("rev-parse", "--short", commit).strip(), len(files)))
     if not msg.startswith("PUZ "):
         problems.append("ultimul commit nu e al unui PUZ: %s" % (msg.splitlines() or [""])[0])
@@ -1818,7 +1956,9 @@ def cmd_audit(r, args):
     published_text = normalize_ro(re.sub(r"\S+@\S+|https?://\S+", " ", raw))
     to_check = []
     if text is None:
-        notes.append("textul hotărârii nu e disponibil: numele beneficiarilor nu au putut fi verificate")
+        notes.append(("propunere în etapa de elaborare: fără proiect de hotărâre, numele beneficiarilor "
+                      "(dacă apar în parte scrisă) se verifică de mână" if is_proposal(r) else
+                      "textul hotărârii nu e disponibil: numele beneficiarilor nu au putut fi verificate"))
     else:
         words, unread = beneficiary_words(text)
         checks.append("nume de beneficiari căutate: %d cuvinte" % len(words))
@@ -2009,6 +2149,20 @@ def main():
     s.add_argument("--pbf", help="an already downloaded romania-latest.osm.pbf")
     s = sub.add_parser("retire-expired", help="take expired PUZ-uri off the map (lists only, unless --write)")
     s.add_argument("--folder", default="cluj-napoca"); s.add_argument("--write", action="store_true")
+    s = sub.add_parser("new-propunere", help="recipe skeleton for a PUZ in public debate (not approved)")
+    s.add_argument("slug", help="short place name, e.g. oasului-298: the id is propunere-<slug>")
+    s.add_argument("--etapa", choices=("aprobare", "elaborare"), required=True,
+                   help="aprobare: draft decision in public debate; elaborare: proposal put out for comments")
+    s.add_argument("--titlu", required=True); s.add_argument("--publicat", required=True, help="YYYY-MM-DD")
+    s.add_argument("--de-la", help="comments from, YYYY-MM-DD (default: --publicat)")
+    s.add_argument("--pana-la", required=True, help="comments until, YYYY-MM-DD")
+    s.add_argument("--pagina", required=True, help="the debate's page")
+    s.add_argument("--pdf", required=True, help="the PDF with the regulations plate")
+    s.add_argument("--proiect-hotarare", help="the draft decision's PDF (approval stage)")
+    s.add_argument("--email", help="where comments go (default: the city's address for the stage)")
+    s.add_argument("--folder", default="cluj-napoca"); s.add_argument("--localitate", default="cluj")
+    s = sub.add_parser("retire-proposals", help="take ended debates off the map (lists only, unless --write)")
+    s.add_argument("--folder", default="cluj-napoca"); s.add_argument("--write", action="store_true")
     s = sub.add_parser("merge-index", help="git merge driver for puz.json (set up by the batch skill)")
     s.add_argument("base"); s.add_argument("ours"); s.add_argument("theirs")
     s = sub.add_parser("caroiaj", help="label the crosses of an unlabelled Stereo70 grid")
@@ -2016,10 +2170,12 @@ def main():
     args = ap.parse_args()
     if args.cmd == "new":
         return cmd_new(args)
-    if args.cmd in ("geocode", "next", "sync-docs", "doctor", "osm-extract", "merge-index", "retire-expired"):
+    if args.cmd in ("geocode", "next", "sync-docs", "doctor", "osm-extract", "merge-index", "retire-expired",
+                    "new-propunere", "retire-proposals"):
         return {"geocode": cmd_geocode, "next": cmd_next, "sync-docs": cmd_sync_docs, "doctor": cmd_doctor,
                 "osm-extract": cmd_osm_extract, "merge-index": cmd_merge_index,
-                "retire-expired": cmd_retire_expired}[args.cmd](args)
+                "retire-expired": cmd_retire_expired, "new-propunere": cmd_new_proposal,
+                "retire-proposals": cmd_retire_proposals}[args.cmd](args)
     r = load(args.recipe)
     {"fetch": cmd_fetch, "render": cmd_render, "grid": cmd_grid, "predict": cmd_predict,
      "vertices": cmd_vertices, "overlay": cmd_overlay, "hcl": cmd_hcl, "related": cmd_related,

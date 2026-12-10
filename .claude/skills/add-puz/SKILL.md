@@ -5,7 +5,8 @@ description: Add one approved PUZ (Plan Urbanistic Zonal) of Cluj-Napoca to the 
 
 # Add a PUZ to the map
 
-Input: the decision's year and number, e.g. `2021 24` for HCL 24/2021.
+Input: the decision's year and number, e.g. `2021 24` for HCL 24/2021. For a PUZ
+still in public debate, not approved: see "PUZ-uri in public debate" below.
 
 You work alone. Do every step yourself, check your own work, and either commit a
 PUZ that passes every check or stop and report why it cannot be done. Never publish
@@ -262,6 +263,68 @@ its own.
    `puz.json` and `SHA256SUMS`. Message: `PUZ HCL <base nr>/<an> – <place> (cu
    modificarea HCL <nr>/<an>)`, or `… – actualizat cu modificarea HCL …` when the
    base was already published.
+
+## PUZ-uri in public debate (proposals)
+
+PUZ-uri not yet approved are shown apart on the map, with a dashed orange outline,
+while they are in public debate. Their recipes are `puzuri/cluj-napoca/propunere-<slug>.json`,
+with a `propunere` block instead of `hcl`. There are two stages:
+
+- **`aprobare`**: the draft decision is in public debate
+  (`primariaclujnapoca.ro/cetateni/dezbateri-publice/`). Its "Anexe" PDF holds the
+  plates that will be annexed to the decision, and "Proiect de hotărâre" is the
+  draft. It stays on the map until the council votes.
+- **`elaborare`**: the designer's proposal is out for comments (section 2 of
+  `.../strategii-urbane/informarea-si-consultarea-publicului-pud-si-puz/`). The
+  plates are in "parte desenată". It can still change a lot, and stays on the map
+  only while comments are taken.
+
+Input: the recipe skeleton, made with `new-propunere` (often by whoever runs you),
+or the debate's facts to make it:
+
+```
+tools/puz/puz.sh new-propunere <slug> --etapa aprobare|elaborare --titlu "<title from the page>" \
+    --publicat YYYY-MM-DD [--de-la YYYY-MM-DD] --pana-la YYYY-MM-DD --pagina <debate page> \
+    --pdf <PDF with the plates> [--proiect-hotarare <draft decision PDF>]
+```
+
+Then the steps above, with these differences:
+
+- **Step 1**: no validity and no `related`: a proposal has neither yet.
+- **Step 2**: `fetch` downloads the plates' PDF and the draft decision.
+  - The plates are often the designer's vector export: large pages, no images in
+    `pdfimages -list`. Choose `plansa.dpi` so the plate renders at about 150-200
+    ppi of paper. `render` takes it from there.
+  - A vector PDF usually has a text layer. `pdftotext -layout -f N -l N <pdf> -`
+    may print the coordinate inventory exactly. Still check it against the plate
+    and the area: the text layer can hold an older version of a table.
+- **Step 7**: no `hcl`. For the approval stage, read the draft decision
+  (`pdftotext -layout`, in `documente/<id>/`) and the plate's legend. For the
+  elaboration stage, read the plate's legend and, if it is short, the regulation
+  in "parte scrisă". Fill `utr`, `modifica` (a PUZ that amends an approved one) and
+  `conditii` (only clear obligations, worded as proposed). No `valabilitate`.
+- **Owners' names**: the draft decision names the beneficiaries. They stay out,
+  as for approved PUZ-uri. `audit` reads the draft for them. In the elaboration
+  stage there is no draft, so check "parte scrisă" yourself.
+- **Commit**: the recipe, `SHA256SUMS`, `ClujPugWeb/wwwroot/puz/propunere-<slug>/`
+  and `puz.json`. Message: `PUZ propus – <place> (<etapa>, dezbatere până la <dd.mm.yyyy>)`,
+  then the usual body.
+- **Stop**: as for approved PUZ-uri, `stare: oprit` with `motiv`. Commit message
+  `PUZ propus – <place> – oprit: <motiv scurt>`.
+
+**When the approved PUZ comes.** When you add an approved PUZ, first look for its
+proposal: `ls puzuri/cluj-napoca/propunere-*.json`, matching the place and the
+purpose in the title.
+- If the plate is the same, reuse its transcription and points. Check them, don't
+  trust them.
+- In the proposal's recipe, set `"stare": "aprobat"` and `"aprobat_prin": "<nr>/<an>"`.
+- Run `retire-proposals --write`, and commit the proposal's changes with the
+  approved PUZ. `audit` accepts them in that commit.
+
+A rejected or withdrawn draft gets `"stare": "respins"` or `"retras"`, then
+`retire-proposals --write`. The same command marks ended elaboration-stage
+debates `"incheiat"` and takes them off the map. The site hides those by itself,
+the day after the comment period ends.
 
 ## Unlabelled grids
 

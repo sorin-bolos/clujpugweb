@@ -539,10 +539,13 @@ function setOverlayOpacity(opacity) {
 // bounds lines up exactly; its boundary comes from the plate's coordinate inventory.
 
 var puzList = [];
-var puzOverlays = [];   // { puz, outline: Polygon, image: GroundOverlay, created when first needed }
+var puzOverlays = [];   // { puz, outline: Polygon, dash: Polyline (proposals), image: GroundOverlay, created when first needed }
 var puzInfoWindow = null;
 var puzState = 'none';  // 'none' -> 'loading' -> 'ready'
 var PUZ_COLOR = '#d6007e';
+// PUZ-uri in public debate, not approved (puz.json entries with `propunere` instead of
+// `hcl`): another colour and a dashed outline, so they never pass for approved ones.
+var PROPOSAL_COLOR = '#f07800';
 // Plates are only fetched for PUZ-uri in view from this zoom on; below it a plate
 // is a few pixels wide and the outline says as much. Outlines are always drawn.
 var PUZ_IMAGE_MIN_ZOOM = 15;
@@ -576,6 +579,9 @@ function setPlanMode(mode) {
     }
     puzOverlays.forEach(function (item) {
         item.outline.setMap(planMode === 'puz' ? theMap : null);
+        if (item.dash) {
+            item.dash.setMap(planMode === 'puz' ? theMap : null);
+        }
     });
     syncPuzImages();
     if (puzInfoWindow) {
@@ -591,7 +597,7 @@ function setPlanMode(mode) {
 // Where two PUZ-uri overlap, the later one is what applies, so it must be drawn on
 // top. Ground overlays stack in the order they are added and puz.json lists the
 // newest first; so whenever the set in view changes, the plates in view are re-added
-// oldest first.
+// oldest first. A proposal would change what is there, so it goes on top of all.
 function syncPuzImages() {
     if (!theMap) {
         return;
@@ -614,10 +620,13 @@ function syncPuzImages() {
             item.image.setMap(null);
         }
     });
-    wanted.slice().reverse().forEach(function (item) {
-        ensurePuzImage(item);
-        item.image.setMap(theMap);
-    });
+    var oldestFirst = wanted.slice().reverse();
+    oldestFirst.filter(function (item) { return !isProposal(item.puz); })
+        .concat(oldestFirst.filter(function (item) { return isProposal(item.puz); }))
+        .forEach(function (item) {
+            ensurePuzImage(item);
+            item.image.setMap(theMap);
+        });
 }
 
 function ensurePuzImage(item) {
@@ -643,8 +652,10 @@ function loadPuz() {
         .catch(function () { return []; })
         .then(function (list) {
             puzState = 'ready';
-            puzList = list;
-            puzOverlays = list.map(createPuzOverlay);
+            // An elaboration-stage debate leaves the map the day after its comment
+            // period, whether or not puz.json has been updated since.
+            puzList = list.filter(function (puz) { return !isProposal(puz) || proposalShown(puz); });
+            puzOverlays = puzList.map(createPuzOverlay);
             setPlanMode(planMode);
             if (requestedPuz) {
                 showPuz(requestedPuz, 'link');
@@ -660,8 +671,14 @@ function watchPuz(map) {
     // A PUZ is a few hundred metres at most, so at city zoom its outline would be a
     // speck; a thicker stroke keeps it findable until the plate itself is legible.
     map.addListener('zoom_changed', function () {
-        var weight = map.getZoom() < 16 ? 6 : 2;
-        puzOverlays.forEach(function (item) { item.outline.setOptions({ strokeWeight: weight }); });
+        var weight = outlineWeight();
+        puzOverlays.forEach(function (item) {
+            if (item.dash) {
+                item.dash.setOptions({ icons: dashIcons(weight) });
+            } else {
+                item.outline.setOptions({ strokeWeight: weight });
+            }
+        });
     });
     // A click on the map outside every PUZ closes the details. Clicks on an outline or
     // a plate are theirs alone (both are clickable), so they never reach the map.
@@ -672,20 +689,45 @@ function watchPuz(map) {
     });
 }
 
+function outlineWeight() {
+    return theMap && theMap.getZoom() >= 16 ? 2 : 6;
+}
+
+// Polygons have no dashed stroke; a proposal's outline is a polyline of short dashes
+// drawn over its polygon, which keeps the fill and the clicks.
+function dashIcons(weight) {
+    return [{
+        icon: { path: 'M 0,-1 0,1', strokeColor: PROPOSAL_COLOR, strokeOpacity: 0.95, scale: weight },
+        offset: '0',
+        repeat: (weight * 4) + 'px'
+    }];
+}
+
 // The list is newest first; later PUZ-uri get higher outlines, so a click where two
-// overlap opens the one that applies.
+// overlap opens the one that applies. Proposals sit above every approved PUZ.
 function createPuzOverlay(puz, index, list) {
+    var proposal = isProposal(puz);
+    var color = proposal ? PROPOSAL_COLOR : PUZ_COLOR;
+    var path = puz.limita.map(function (p) { return { lat: p[1], lng: p[0] }; });
+    var zIndex = (proposal ? 100000 : 2) + (list ? list.length - index : 0);
     var outline = new google.maps.Polygon({
-        paths: puz.limita.map(function (p) { return { lat: p[1], lng: p[0] }; }),
-        strokeColor: PUZ_COLOR,
-        strokeOpacity: 0.9,
-        strokeWeight: theMap && theMap.getZoom() >= 16 ? 2 : 6,
-        fillColor: PUZ_COLOR,
-        fillOpacity: 0.06,
-        zIndex: 2 + (list ? list.length - index : 0)
+        paths: path,
+        strokeColor: color,
+        strokeOpacity: proposal ? 0 : 0.9,
+        strokeWeight: proposal ? 0 : outlineWeight(),
+        fillColor: color,
+        fillOpacity: proposal ? 0.12 : 0.06,
+        zIndex: zIndex
     });
     outline.addListener('click', function (event) { openPuzInfo(puz, event.latLng, 'map'); });
-    return { puz: puz, outline: outline, image: null };
+    var dash = proposal ? new google.maps.Polyline({
+        path: path.concat([path[0]]),
+        strokeOpacity: 0,
+        icons: dashIcons(outlineWeight()),
+        clickable: false,
+        zIndex: zIndex + 1
+    }) : null;
+    return { puz: puz, outline: outline, dash: dash, image: null };
 }
 
 // from: what opened it, for the statistics - 'map', 'legend' or 'link' (?puz=<id>).
@@ -694,7 +736,7 @@ function openPuzInfo(puz, position, from) {
         puzInfoWindow = new google.maps.InfoWindow({ maxWidth: 360 });
         puzInfoWindow.addListener('close', function () { analyticsHook('puzClosed'); });
     }
-    puzInfoWindow.setContent(
+    puzInfoWindow.setContent(isProposal(puz) ? proposalInfoHtml(puz) :
         '<div class="puz-info">' +
         '<strong>HCL ' + escapeHtml(puz.hcl) + '</strong> &middot; ' + escapeHtml(formatDate(puz.data)) + '<br>' +
         escapeHtml(puz.titlu) + '<br>' +
@@ -706,6 +748,116 @@ function openPuzInfo(puz, position, from) {
     puzInfoWindow.setPosition(position);
     puzInfoWindow.open(theMap);
     analyticsHook('puzOpened', puz.id, from);
+}
+
+// --- PUZ-uri in public debate ---------------------------------------------------------
+// `propunere`: {etapa, publicat, consultare_de_la, consultare_pana_la, pagina, pdf,
+// proiect_hotarare, email}. Stage 'aprobare': the draft decision is in public debate,
+// with the plates to be annexed to it; it stays on the map until the council votes.
+// Stage 'elaborare': the designer's proposal is out for comments, and can still
+// change; it stays only while comments are taken.
+
+function isProposal(puz) {
+    return !!puz.propunere;
+}
+
+function proposalOpen(puz) {
+    return !!puz.propunere.consultare_pana_la && todayIso() <= puz.propunere.consultare_pana_la;
+}
+
+function proposalShown(puz) {
+    return puz.propunere.etapa === 'aprobare' || proposalOpen(puz);
+}
+
+function proposalStatusHtml(puz) {
+    var p = puz.propunere;
+    var until = escapeHtml(formatDate(p.consultare_pana_la));
+    var text;
+    if (p.etapa === 'aprobare') {
+        text = proposalOpen(puz)
+            ? 'Proiectul de hotărâre e în dezbatere publică până la <strong>' + until + '</strong>; urmează votul în Consiliul Local.'
+            : 'Dezbaterea publică s-a încheiat la ' + until + '; proiectul așteaptă votul în Consiliul Local.';
+    } else {
+        text = 'În consultare publică până la <strong>' + until + '</strong>, în etapa de elaborare: ' +
+            'propunerea se poate schimba până la aprobare.';
+    }
+    var email = p.email && proposalOpen(puz)
+        ? '<br>Propuneri și observații: <a href="mailto:' + escapeHtml(p.email) + '">' + escapeHtml(p.email) + '</a>'
+        : '';
+    return '<div class="puz-proposal-status">' + text + email + '</div>';
+}
+
+function proposalLinksHtml(puz) {
+    var p = puz.propunere;
+    var links = ['<a href="' + escapeHtml(puz.pdf) + '" target="_blank" rel="noopener">' +
+        (p.etapa === 'aprobare' ? 'Anexele proiectului (PDF)' : 'Partea desenată (PDF)') + '</a>'];
+    if (p.proiect_hotarare) {
+        links.push('<a href="' + escapeHtml(p.proiect_hotarare) + '" target="_blank" rel="noopener">Proiectul de hotărâre (PDF)</a>');
+    }
+    if (puz.pagina) {
+        links.push('<a href="' + escapeHtml(puz.pagina) + '" target="_blank" rel="noopener">' +
+            (p.etapa === 'aprobare' ? 'Pagina dezbaterii' : 'Pagina consultării') + '</a>');
+    }
+    return links.join(' &middot; ');
+}
+
+function proposalBadgeHtml() {
+    return '<span class="puz-badge">Propunere, neaprobată</span>';
+}
+
+function proposalInfoHtml(puz) {
+    return '<div class="puz-info">' + proposalBadgeHtml() + '<br>' +
+        '<strong>' + escapeHtml(puz.titlu) + '</strong><br>' +
+        proposalStatusHtml(puz) +
+        utrSummaryHtml(puz) +
+        'Suprafață reglementată: ' + puz.suprafata_m2.toLocaleString('ro-RO') + ' m&sup2;' +
+        approximateHtml(puz) + amendmentsHtml(puz) + differencesHtml(puz) + conditionsHtml(puz, 'Condiții din proiect') +
+        proposalLinksHtml(puz) +
+        '</div>';
+}
+
+// The debates come first in the Legenda section, all of them wherever the map is:
+// there are few, and they are what one can still have a say on. Their legends follow
+// the same rule as the approved ones: only in view and close enough.
+function proposalCardHtml(puz, withLegend) {
+    return '<div class="puz-card puz-proposal-card">' + proposalBadgeHtml() +
+        '<h3 class="puz-card-title">' + escapeHtml(puz.titlu) + '</h3>' +
+        proposalStatusHtml(puz) +
+        '<p class="puz-card-utr">' + utrSummaryHtml(puz) + '</p>' +
+        (withLegend && puz.legenda
+            ? '<a href="' + escapeHtml(puz.legenda) + '" target="_blank" rel="noopener" title="Deschide legenda separat, ca s-o poți mări">' +
+              '<img class="puz-legend-image" loading="lazy" src="' + escapeHtml(puz.legenda) +
+              '" alt="Legenda planșei de reglementări propuse, ' + escapeHtml(puz.titlu) + '" /></a>'
+            : '') +
+        '<p class="puz-card-links"><a href="#map" data-puz-zoom="' + escapeHtml(puz.id) + '">Arată pe hartă</a> &middot; ' +
+        proposalLinksHtml(puz) + '</p></div>';
+}
+
+// Debates still open first, the soonest to close at the top; then those waiting for the vote.
+function proposalOrder(a, b) {
+    var openA = proposalOpen(a), openB = proposalOpen(b);
+    if (openA !== openB) {
+        return openA ? -1 : 1;
+    }
+    var endA = a.propunere.consultare_pana_la || '', endB = b.propunere.consultare_pana_la || '';
+    return openA ? (endA < endB ? -1 : endA > endB ? 1 : 0) : (endA > endB ? -1 : endA < endB ? 1 : 0);
+}
+
+function updateProposalList(viewport, detailed) {
+    var section = document.getElementById('puz-proposals');
+    var list = document.getElementById('puz-proposals-list');
+    if (!section || !list) {
+        return;
+    }
+    var proposals = puzList.filter(isProposal).sort(proposalOrder);
+    section.hidden = puzState !== 'ready' || proposals.length === 0;
+    var html = proposals.map(function (puz) {
+        return proposalCardHtml(puz, detailed && viewport && viewport.intersects(toLatLngBounds(puz.bounds)));
+    }).join('');
+    if (list.dataset.html !== html) {
+        list.dataset.html = html;
+        list.innerHTML = html;
+    }
 }
 
 // What the decision's text says beyond the plate: how long the PUZ is valid, which
@@ -767,10 +919,10 @@ function differencesHtml(puz) {
         : '';
 }
 
-function conditionsHtml(puz) {
+function conditionsHtml(puz, title) {
     var items = puz.conditii || [];
     return items.length
-        ? '<details class="puz-cond"><summary>Condiții și obligații din hotărâre (' + items.length + ')</summary>' +
+        ? '<details class="puz-cond"><summary>' + (title || 'Condiții și obligații din hotărâre') + ' (' + items.length + ')</summary>' +
           itemsHtml(items) + '</details>'
         : '';
 }
@@ -810,29 +962,31 @@ function updatePuzLegend() {
     }
     var query = searchTokens(puzSearch);
     var viewport = theMap && theMap.getBounds();
-    var visible = puzList.filter(function (puz) {
-        return viewport && viewport.intersects(toLatLngBounds(puz.bounds));
-    });
     // Legend images follow the plates: only for PUZ-uri in view, and only once the
     // map is close enough to show their plates. Otherwise a short list to pick from.
     var detailed = theMap && theMap.getZoom() >= PUZ_IMAGE_MIN_ZOOM;
+    updateProposalList(viewport, detailed);
+    var approved = puzList.filter(function (puz) { return !isProposal(puz); });
+    var visible = approved.filter(function (puz) {
+        return viewport && viewport.intersects(toLatLngBounds(puz.bounds));
+    });
     var shown = visible;
     if (puzState !== 'ready') {
         note.textContent = 'Se încarcă PUZ-urile…';
-    } else if (puzList.length === 0) {
+    } else if (approved.length === 0) {
         note.textContent = 'Nu a fost adăugat încă niciun PUZ.';
     } else if (query.length) {
-        shown = puzList.filter(function (puz) { return matchesSearch(puz, query); });
+        shown = approved.filter(function (puz) { return matchesSearch(puz, query); });
         detailed = false;
         analyticsHook('puzSearched', puzSearch, shown.length);
         note.textContent = shown.length
             ? capitalize(puzCount(shown.length)) + (shown.length === 1 ? ' găsit' : ' găsite') +
-              ' printre toate cele ' + puzCount(puzList.length) + ', oriunde pe hartă.'
+              ' printre toate cele ' + puzCount(approved.length) + ', oriunde pe hartă.'
             : 'Niciun PUZ nu se potrivește căutării.';
     } else if (visible.length === 0) {
-        note.textContent = 'Niciun PUZ în zona vizibilă a hărții. Mai jos, toate cele ' + puzCount(puzList.length)
+        note.textContent = 'Niciun PUZ aprobat în zona vizibilă a hărții. Mai jos, toate cele ' + puzCount(approved.length)
             + ' adăugate până acum.';
-        shown = puzList;
+        shown = approved;
         detailed = false;
     } else {
         note.textContent = capitalize(puzCount(visible.length)) + ' în zona vizibilă a hărții.'
