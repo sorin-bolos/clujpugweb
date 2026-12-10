@@ -539,7 +539,7 @@ function setOverlayOpacity(opacity) {
 // bounds lines up exactly; its boundary comes from the plate's coordinate inventory.
 
 var puzList = [];
-var puzOverlays = [];   // { puz, outline: Polygon, dash: Polyline (proposals), image: GroundOverlay, created when first needed }
+var puzOverlays = [];   // { puz, outline: Polygon, dash: Polyline and marker: Marker (proposals), image: GroundOverlay, created when first needed }
 var puzInfoWindow = null;
 var puzState = 'none';  // 'none' -> 'loading' -> 'ready'
 var PUZ_COLOR = '#d6007e';
@@ -583,6 +583,7 @@ function setPlanMode(mode) {
             item.dash.setMap(planMode === 'puz' ? theMap : null);
         }
     });
+    syncProposalMarkers();
     syncPuzImages();
     if (puzInfoWindow) {
         puzInfoWindow.close();
@@ -679,6 +680,7 @@ function watchPuz(map) {
                 item.outline.setOptions({ strokeWeight: weight });
             }
         });
+        syncProposalMarkers();
     });
     // A click on the map outside every PUZ closes the details. Clicks on an outline or
     // a plate are theirs alone (both are clickable), so they never reach the map.
@@ -727,7 +729,38 @@ function createPuzOverlay(puz, index, list) {
         clickable: false,
         zIndex: zIndex + 1
     }) : null;
-    return { puz: puz, outline: outline, dash: dash, image: null };
+    var marker = proposal ? proposalMarker(puz) : null;
+    return { puz: puz, outline: outline, dash: dash, marker: marker, image: null };
+}
+
+// At city zoom a proposal's outline is a speck among a hundred approved ones; a dot
+// marks it until its plate shows.
+function proposalMarker(puz) {
+    var center = toLatLngBounds(puz.bounds).getCenter();
+    var marker = new google.maps.Marker({
+        position: center,
+        title: 'În dezbatere: ' + puz.titlu,
+        icon: {
+            path: google.maps.SymbolPath.CIRCLE,
+            scale: 8,
+            fillColor: PROPOSAL_COLOR,
+            fillOpacity: 1,
+            strokeColor: '#ffffff',
+            strokeWeight: 2
+        },
+        zIndex: google.maps.Marker.MAX_ZINDEX
+    });
+    marker.addListener('click', function () { openPuzInfo(puz, center, 'map'); });
+    return marker;
+}
+
+function syncProposalMarkers() {
+    var show = planMode === 'puz' && theMap && theMap.getZoom() < PUZ_IMAGE_MIN_ZOOM;
+    puzOverlays.forEach(function (item) {
+        if (item.marker && (item.marker.getMap() === theMap) !== !!show) {
+            item.marker.setMap(show ? theMap : null);
+        }
+    });
 }
 
 // from: what opened it, for the statistics - 'map', 'legend' or 'link' (?puz=<id>).
@@ -843,6 +876,8 @@ function proposalOrder(a, b) {
     return openA ? (endA < endB ? -1 : endA > endB ? 1 : 0) : (endA > endB ? -1 : endA < endB ? 1 : 0);
 }
 
+var proposalListHtml = null;
+
 function updateProposalList(viewport, detailed) {
     var section = document.getElementById('puz-proposals');
     var list = document.getElementById('puz-proposals-list');
@@ -854,8 +889,8 @@ function updateProposalList(viewport, detailed) {
     var html = proposals.map(function (puz) {
         return proposalCardHtml(puz, detailed && viewport && viewport.intersects(toLatLngBounds(puz.bounds)));
     }).join('');
-    if (list.dataset.html !== html) {
-        list.dataset.html = html;
+    if (proposalListHtml !== html) {
+        proposalListHtml = html;
         list.innerHTML = html;
     }
 }
@@ -915,7 +950,8 @@ function amendmentsHtml(puz) {
 function differencesHtml(puz) {
     var items = puz.diferente_fata_de_plansa || [];
     return items.length
-        ? '<div class="puz-diff"><strong>Textul hotărârii diferă de planșă:</strong>' + itemsHtml(items) + '</div>'
+        ? '<div class="puz-diff"><strong>' + (isProposal(puz) ? 'Textul proiectului de hotărâre' : 'Textul hotărârii') +
+          ' diferă de planșă:</strong>' + itemsHtml(items) + '</div>'
         : '';
 }
 
