@@ -1,0 +1,263 @@
+{
+  "id": "propunere-colonia-faget-2c",
+  "localitate": "cluj",
+  "propunere": {
+    "etapa": "aprobare",
+    "publicat": "2026-12-03",
+    "consultare_de_la": "2026-12-03",
+    "consultare_pana_la": "2026-12-14",
+    "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-construire-locuinta-individuala-str-colonia-faget-nr-2c/",
+    "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/anexe-f-3.pdf",
+    "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/12/03/hotarare-f-5.pdf",
+    "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "titlu": "P.U.Z. – construire locuință individuală, str. Colonia Făget nr. 2C",
+  "plansa": {
+    "pagina_pdf": 10,
+    "dpi": 300,
+    "denumire": "A.05 – Reglementări urbanistice",
+    "scara": "1:500",
+    "nota": "PDF-ul „Anexe” are 10 pagini A4 scanate la 300 ppi: p. 1-9 sunt Regulamentul local de urbanism (Anexa 1), iar p. 10 e singura planșă, A.05 „Reglementări urbanistice” (Anexa 2; 1:500, proiect nr. 2023.104-01, 02.10.2025): o planșă A3 micșorată pe A4 și așezată culcat, cu nordul spre stânga paginii (~15,6 px/m la 300 ppi). Legenda cuprinde cheia de simboluri și blocul U.T.R. Lid* (P.O.T., C.U.T., înălțimi, spații plantate); blocul cu categoria de importanță și zona seismică, profilul străzii IV.2, inventarul de coordonate, cartușul, ștampilele și semnăturile sunt lăsate afară. Limita P.U.Z.-ului (3865 mp, notată „S PUZ”) e linia gri cu cruciulițe („Zona studiată” în legendă). Pe lângă parcela nr. cad. 261928 (2412 mp, U.T.R. Lid*), ea cuprinde o fâșie la nord, cu un vârf spre nord, notată ULid (pe ea scrie nr. top. 22376 parțial, 1164 mp propuși pentru P.U.Z.), și, la nord-est, o parte din nr. top. 22373 (pășune, 256 mp propuși pentru P.U.Z.), pe unde se ajunge în str. Făgetului. Pe loturi sunt scrise doar numere cadastrale și topografice, așa că nu s-a acoperit niciun nume; numele beneficiarilor apar doar în cartuș, în afara suprafeței publicate."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Inventar de coordonate pe planșa A.05 („Outline points coord.”, X/Y Stereo 70, cu lungimile laturilor L(i,i+1)): 31 de puncte, 200-231 fără 212, în ordinea limitei; aria din coordonate 3865,0 mp, cât „A(T)=3865.00mp” din tabel și „S PUZ = 3865 mp” de pe planșă; toate cele 31 de laturi se potrivesc la 1 mm, iar perimetrul, 324,001 m, e cel din tabel. Puncte de control: vârful de nord 206 (unde se întâlnesc laturile 205-206 și 206-207) și colțurile 201 (NV), 229 (SV) și 215 (E, la ieșirea spre str. Făgetului), citite pe mijlocul liniei gri a limitei, nu pe cruciulițele de lângă ea. Verificare: colțurile 200 (treapta de pe latura de vest), 210 (NE) și 220 (SE). Cu potrivirea finală, limita din inventar urmează linia desenată pe tot conturul, la cel mult ~5 px (0,3 m). Planșa n-are caroiaj Stereo 70 etichetat.",
+    "suprafata_declarata_m2": 3865,
+    "puncte": {
+      "200": [
+        581967.95,
+        392008.645
+      ],
+      "201": [
+        581983.307,
+        392008.264
+      ],
+      "202": [
+        581983.672,
+        392027.219
+      ],
+      "203": [
+        581985.794,
+        392048.421
+      ],
+      "204": [
+        581985.941,
+        392049.08
+      ],
+      "205": [
+        581991.769,
+        392047.779
+      ],
+      "206": [
+        582025.674,
+        392039.01
+      ],
+      "207": [
+        581993.779,
+        392064.867
+      ],
+      "208": [
+        581985.466,
+        392067.59
+      ],
+      "209": [
+        581980.632,
+        392073.705
+      ],
+      "210": [
+        581965.058,
+        392086.585
+      ],
+      "211": [
+        581961.93,
+        392086.25
+      ],
+      "213": [
+        581958.35,
+        392087.55
+      ],
+      "214": [
+        581960.273,
+        392092.879
+      ],
+      "215": [
+        581955.894,
+        392092.879
+      ],
+      "216": [
+        581951.692,
+        392080.68
+      ],
+      "217": [
+        581949.459,
+        392076.178
+      ],
+      "218": [
+        581947.802,
+        392072.58
+      ],
+      "219": [
+        581946.521,
+        392073.014
+      ],
+      "220": [
+        581942.941,
+        392074.05
+      ],
+      "221": [
+        581942.08,
+        392068.674
+      ],
+      "222": [
+        581941.018,
+        392062.845
+      ],
+      "223": [
+        581939.844,
+        392056.028
+      ],
+      "224": [
+        581938.388,
+        392047.549
+      ],
+      "225": [
+        581936.943,
+        392039.049
+      ],
+      "226": [
+        581935.663,
+        392031.678
+      ],
+      "227": [
+        581934.415,
+        392024.361
+      ],
+      "228": [
+        581932.755,
+        392014.472
+      ],
+      "229": [
+        581932.456,
+        392010.263
+      ],
+      "230": [
+        581966.435,
+        392003.61
+      ],
+      "231": [
+        581966.833,
+        392003.532
+      ]
+    },
+    "laturi_declarate_m": {
+      "200": 15.362,
+      "201": 18.959,
+      "202": 21.308,
+      "203": 0.675,
+      "204": 5.971,
+      "205": 35.021,
+      "206": 41.059,
+      "207": 8.748,
+      "208": 7.795,
+      "209": 20.21,
+      "210": 3.146,
+      "211": 3.809,
+      "213": 5.665,
+      "214": 4.379,
+      "215": 12.902,
+      "216": 5.025,
+      "217": 3.961,
+      "218": 1.353,
+      "219": 3.727,
+      "220": 5.445,
+      "221": 5.925,
+      "222": 6.917,
+      "223": 8.603,
+      "224": 8.622,
+      "225": 7.481,
+      "226": 7.423,
+      "227": 10.027,
+      "228": 4.22,
+      "229": 34.624,
+      "230": 0.406,
+      "231": 5.234
+    },
+    "perimetru_declarat_m": 324.001
+  },
+  "gcp_px": {
+    "206": [
+      300,
+      2335
+    ],
+    "201": [
+      958,
+      2802
+    ],
+    "229": [
+      1747,
+      2777
+    ],
+    "215": [
+      1396,
+      1505
+    ]
+  },
+  "verificare_px": {
+    "200": [
+      1199,
+      2799
+    ],
+    "210": [
+      1250,
+      1602
+    ],
+    "220": [
+      1591,
+      1798
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      178,
+      724,
+      592,
+      1237,
+      90
+    ],
+    [
+      904,
+      724,
+      1126,
+      1237,
+      90
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Lid*",
+      "denumire": "Zonă de locuințe cu regim redus de înălțime, de mică densitate – locuințe individuale (unifamiliale) izolate și anexele lor (garaje, filigorii, împrejmuiri, platforme, amenajări exterioare, piscine); parcela nr. cad. 261928, trecută din U.T.R. ULid",
+      "pot_max": "20%",
+      "cut_max": "0,4",
+      "h_max": "8 m la cornișă, 10 m maxim; două niveluri supraterane: (S)+P+M, (S)+P+E sau D+P"
+    },
+    {
+      "cod": "Ve",
+      "denumire": "Zonă verde de protecție a apelor sau cu rol de culoar ecologic (pârâul Plopii); se mențin prevederile R.L.U. al P.U.G."
+    }
+  ],
+  "modifica": [],
+  "diferente_fata_de_plansa": [
+    "Retragerea față de limita posterioară: proiectul de hotărâre (Art. 1) și regulamentul (art. 3.4) cer cel puțin înălțimea clădirii, dar nu mai puțin de 12 m (și 12 m pentru garaje); pe planșă, zona construibilă e retrasă doar 4,5 m de limita de vest a parcelei, opusă accesului din str. Făgetului (regulamentul, art. 3.1: la est strada Făgetului, la vest teren al beneficiarilor)."
+  ],
+  "conditii": [
+    "Clădirile se amplasează izolat, retrase cel puțin 4,5 m de la aliniament, de la limitele laterale cel puțin jumătate din înălțime, dar nu mai puțin de 4,5 m (garajele se pot alipi limitelor laterale cu calcan de cel mult 2,8 m), iar de la limita posterioară cel puțin înălțimea clădirii, dar nu mai puțin de 12 m (garajele tot 12 m).",
+    "Accesul se face din str. Făgetului, pe un drum existent al municipiului, reglementat ca circulație publică prin P.U.D. aprobat cu H.C.L. nr. 719/2006; pe parcelă, un singur acces pietonal și un singur acces auto; pentru căile din interiorul parcelei se recomandă învelitori permeabile.",
+    "Parcarea se organizează în interiorul parcelei: cel puțin un loc pentru o clădire cu aria utilă sub 100 mp și două peste 100 mp. Spațiile verzi amenajate ocupă cel puțin 60% din parcelă (regulamentul, art. 3.10, și planșa).",
+    "Toate construcțiile se racordează la rețelele publice; apele meteorice nu se scurg spre domeniul public sau spre vecini, firidele de branșament și contorizare se integrează în împrejmuire, cablurile nu se montează aerian, iar parcela are o platformă sau un spațiu pentru colectarea selectivă a deșeurilor pe 5 fracții, accesibil din spațiul public.",
+    "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ]
+}
