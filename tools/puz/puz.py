@@ -1956,7 +1956,9 @@ def cmd_audit(r, args):
     published_text = normalize_ro(re.sub(r"\S+@\S+|https?://\S+", " ", raw))
     to_check = []
     if text is None:
-        notes.append(("propunere în etapa de elaborare: fără proiect de hotărâre, numele beneficiarilor "
+        notes.append(("proiectul de hotărâre e scanat, fără text: numele beneficiarilor se verifică de mână"
+                      if is_proposal(r) and source(r).get("proiect_hotarare") else
+                      "propunere în etapa de elaborare: fără proiect de hotărâre, numele beneficiarilor "
                       "(dacă apar în parte scrisă) se verifică de mână" if is_proposal(r) else
                       "textul hotărârii nu e disponibil: numele beneficiarilor nu au putut fi verificate"))
     else:
