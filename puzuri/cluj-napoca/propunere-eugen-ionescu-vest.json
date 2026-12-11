@@ -15,12 +15,13 @@
   "plansa": {
     "pagina_pdf": 14,
     "dpi": 300,
-    "denumire": "",
-    "scara": ""
+    "denumire": "U.03 – Plan reglementări urbanistice – zonificare",
+    "scara": "1:500",
+    "nota": "PDF-ul „Anexe” are 14 pagini A4 scanate la 300 ppi: p. 1-13 sunt Regulamentul local de urbanism (Anexa 1), iar p. 14 e singura planșă, U.03 „Plan reglementări urbanistice – zonificare” (Anexa 2; 1:500), micșorată pe A4 (~8 px/m la 300 ppi, adică ~1:1500), cu nordul în sus. Art. 1 al proiectului de hotărâre numește planșa din Anexa 2 „U2 Reglementări Urbanistice”; pe cartuș scrie U.03, iar regulamentul și proiectul de hotărâre trimit, la retrageri, tot la „planșa U.03”. Legenda cuprinde cheia de simboluri cu lista U.T.R. și casetele cu indicatorii U.T.R. Li/c_a*, S_Is* și S_Va* (P.O.T., C.U.T., înălțimi, regim de înălțime, suprafața minimă a parcelei, retrageri, spații verzi, arbori); titlurile casetelor, albe pe gri, se citesc greu în scanare, iar denumirile U.T.R. sunt în proiectul de hotărâre. Bilanțurile teritoriale, tabelul proprietarilor terenului, nota de calcul și numărul parcajelor, profilele stradale, cartușul, ștampilele și semnăturile sunt lăsate afară. Pe loturi scrie doar „Parcela 1”-„Parcela 40”, cu cote, iar vecinii sunt notați cu numere cadastrale, așa că nu s-a acoperit niciun nume; numele beneficiarilor apar doar în tabelul proprietarilor și în cartuș, în afara suprafeței publicate. Parcela 1 e U.T.R. S_Is*, parcela 40 e S_Va*, iar strada „A” și cele trei alei înfundate (hașurate) sunt Tr."
   },
   "coordonate": {
     "crs": "EPSG:3844",
-    "sursa": "Inventar de coordonate, Nord(x) / Est(Y)",
+    "sursa": "Planșa nu are inventar de coordonate. Georeferențiere pe caroiajul Stereo 70 al ridicării topografice: cruci la 50 m (~402 px), fără etichete, etichetate cu `caroiaj` (pas 50 m, 8,04 px/m, nordul în sus, planșa rotită cu ~0,7°). Ancora: nodul OSM în care strada fără nume 1461774633 se desprinde spre sud din str. Luminii (calea 957451264), pus pe întâlnirea axelor celor două drumuri existente de la est de sensul giratoriu propus; crucile cad la 2,4-2,9 m de nodurile rețelei, mult sub jumătatea de pas, deci etichetele sunt sigure. Control: 21 de cruci pe trei coloane (E 391 900, 391 950, 392 000) și opt rânduri (N 583 250-583 600), pe toată lungimea P.U.Z.-ului, fiecare citită pe decupaje mărite; verificare: crucile C391950_583400 și C391900_583250 (C391950_583450 e acoperită de desen). Cu potrivirea, clădirile existente din OSM de la est de P.U.Z. și de la capătul lui de sud cad peste cele desenate la 1-3 m, iar str. Luminii peste drumul desenat: o eroare de un pas ar fi mutat planșa cu 50 m. Limita e trasată (`limita_px`) pe limita terenului care a generat P.U.Z.-ul: la vest banda întunecată groasă (spre sud, alături de linia cu pătrate negre a limitei U.T.R. din P.U.G., care rămâne pe dinafară), la nord-est și la est linia cu pătrate, iar la sud linia care trece prin sensul giratoriu propus și ocolește parcela 1 (S_Is*). Aria trasată: 23 211,6 mp, față de 23 192 mp în bilanțul planșei (teritoriul studiat = zona reglementată = terenul beneficiarilor, nr. cad. 341034 și 341094; +0,1%).",
     "suprafata_declarata_m2": 23192,
     "puncte": {}
   },
@@ -248,10 +249,49 @@
       1481
     ]
   ],
-  "utr": [],
+  "utr": [
+    {
+      "cod": "Li/c_a*",
+      "denumire": "Zonă de locuințe cu regim redus de înălțime (individuale și/sau semicolective) – locuințe individuale (unifamiliale) și semicolective (familiale), cu cel mult două unități locative pe parcelă, și anexele lor; regim de construire izolat; parcelele 2-35",
+      "pot_max": "35%",
+      "cut_max": "0,9",
+      "h_max": "8 m la cornișă sau atic, 12 m maxim; două niveluri supraterane plus mansardă sau nivel retras: (S)+P+1+M/R sau D+P+M/R"
+    },
+    {
+      "cod": "S_Is*",
+      "denumire": "Subzonă de instituții și servicii publice și de interes public constituită în clădiri dedicate – funcțiuni de sănătate; regim de construire izolat; parcela 1, la sud de sensul giratoriu de la str. Luminii",
+      "pot_max": "60%",
+      "cut_max": "2,2",
+      "h_max": "8 m la cornișă, 12 m maxim; (S)+P+E, plus un etaj tehnic de cel mult 20% din aria construită a ultimului nivel"
+    },
+    {
+      "cod": "S_Va*",
+      "denumire": "Subzonă verde cu acces public nelimitat – spații verzi plantate, alei pietonale și velo, mobilier urban, amenajări pentru joacă, odihnă și sport în aer liber; parcela 40",
+      "pot_max": "5%",
+      "cut_max": "0,1",
+      "h_max": "4 m la cornișă; parter"
+    },
+    {
+      "cod": "Tr",
+      "denumire": "Zonă de circulație rutieră și amenajări aferente – strada „A” (profil de 9 m), cele trei alei înfundate și sensul giratoriu de la str. Luminii; fără indicatori"
+    }
+  ],
   "modifica": [],
-  "diferente_fata_de_plansa": [],
-  "conditii": [],
+  "diferente_fata_de_plansa": [
+    "Retragerea față de limita posterioară în U.T.R. Li/c_a*: proiectul de hotărâre (Art. 1) și regulamentul (Anexa 1, art. 6) cer cel puțin înălțimea clădirii, dar nu mai puțin de 6 m; caseta U.T.R. de pe planșă dă H/2, minim 6 m.",
+    "Înălțimea în U.T.R. S_Va*: proiectul de hotărâre (Art. 1) și regulamentul (art. 10) limitează la 4 m înălțimea la cornișă, cu regim parter; caseta de pe planșă dă 4 m ca înălțime maximă."
+  ],
+  "conditii": [
+    "U.T.R. Li/c_a*: parcele de cel puțin 450 mp, cu frontul la stradă de cel puțin 12 m (4 m la capătul aleilor înfundate) (regulamentul, art. 4, și planșa). Clădirile se retrag cel puțin 3 m de la aliniament (la parcelele de colț, de la ambele; garajele 6 m) și stau în fâșia de 25 m de la aliniament, în afară de edicule pentru grădină de cel mult 15 mp în total; de la limitele laterale cel puțin 3 m (garajele se pot alipi, cu calcan de cel mult 2,80 m), iar de la limita posterioară cel puțin înălțimea clădirii, dar nu mai puțin de 6 m (garajele tot 6 m).",
+    "U.T.R. S_Is* și S_Va*: clădirile se retrag cel puțin 3 m de la aliniament și de la limitele laterale și cel puțin 6 m de la limita posterioară.",
+    "Accesul se face din strada „A” propusă; pe o parcelă de locuințe, un singur acces pietonal și un singur acces carosabil, de cel mult 3 m lățime, pentru fiecare unitate locativă. Strada „A” (6 m carosabil și trotuare de 1,5 m) devine circulație cu acces public, cu trei alei înfundate cu ampriza de 6 m și loc de întoarcere, cu raze de viraj de 9 m la intersecțiile cu strada „A”; intersecția ei cu str. Luminii se amenajează ca sens giratoriu.",
+    "Parcarea se face în interiorul parcelelor: la locuințe individuale un loc sub 100 mp arie utilă și două peste, la locuințe semicolective un loc pentru fiecare unitate locativă, la serviciile aferente locuirii două locuri, iar în S_Is* după Anexa 2 a R.L.U. al P.U.G.; în plus, cel puțin 8 locuri pentru vizitatori și 2 pentru persoane cu dizabilități (avizul Serviciului Siguranța Circulației nr. 666840/446/2025). În S_Va* parcarea e interzisă, în afară de vehiculele de întreținere.",
+    "Înainte de autorizațiile de construire pe parcele: terenul pentru strada „A” și pentru cele trei alei se dezmembrează din parcelele inițiale și se înscrie în C.F. ca „drum”; strada „A” se echipează edilitar (apă-canal, electricitate, canalizare pluvială, iluminat) pe baza unui proiect de specialitate, cu respectarea NP 24/2022 și NP 051/2012, iar partea ei carosabilă, cu sensul giratoriu de la str. Luminii, se aduce la stratul de uzură.",
+    "Înainte de recepția construcțiilor: se realizează trotuarele străzii „A”, cele trei alei se echipează edilitar și se aduc la stratul de uzură, iar subzona verde S_Va* se amenajează (plantații înalte, medii și joase, mobilier urban), toate pe baza unor proiecte autorizate.",
+    "Toate clădirile se racordează la rețelele publice; apele meteorice nu se scurg spre domeniul public sau spre vecini, firidele de branșament și contorizare se integrează în împrejmuiri sau clădiri, cablurile nu se montează aerian, iar fiecare imobil are un spațiu pentru colectarea deșeurilor pe 5 fracții, accesibil din spațiul public. În S_Va* se prevăd iluminat public, puncte de alimentare cu apă și un spațiu pentru deșeuri și resturi vegetale (compost).",
+    "Spații verzi: cel puțin 40% din fiecare parcelă de locuințe, pe sol natural, cu cel puțin 3 arbori de talie mare pe parcelă (regulamentul, art. 13, și planșa); pe planșă, cel puțin 20% și 3 arbori de talie mare în S_Is*, cel puțin 60% și 32 de arbori în S_Va*.",
+    "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ],
   "repere": {
     "C391900_583600": [
       583600.0,
