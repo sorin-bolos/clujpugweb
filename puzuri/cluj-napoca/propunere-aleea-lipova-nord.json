@@ -1,0 +1,463 @@
+{
+  "id": "propunere-aleea-lipova-nord",
+  "localitate": "cluj",
+  "propunere": {
+    "etapa": "aprobare",
+    "publicat": "2026-11-04",
+    "consultare_de_la": "2026-11-04",
+    "consultare_pana_la": "2026-11-18",
+    "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-construire-locuinte-familiale-aleea-lipova-nord/",
+    "pdf": "https://files.primariaclujnapoca.ro/2026/11/04/anexe-lipova-nord.pdf",
+    "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/11/04/proiect-de-hotarare-lipova-nord.pdf",
+    "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "titlu": "P.U.Z. – construire locuințe familiale, aleea Lipova – nord",
+  "plansa": {
+    "pagina_pdf": 9,
+    "dpi": 300,
+    "denumire": "ARH-PUZ.03 – Plan reglementări urbanistice",
+    "scara": "1:500",
+    "nota": "PDF-ul „Anexe” are 9 pagini A4 scanate la 300 ppi: p. 1-8 sunt Regulamentul local de urbanism (Anexa 1), iar p. 9 e singura planșă, ARH-PUZ.03 „Plan reglementări urbanistice” (Anexa 2; 1:500, profilele 1:300, proiect nr. 1400/2020), pe care proiectul de hotărâre o numește „planșa U.03 Reglementări Urbanistice”: o planșă mare micșorată pe A4 (~11,25 px/m la 300 ppi, adică ~1:1100) și așezată culcat, cu nordul spre stânga paginii. Legenda cuprinde cheia de simboluri (scanată slab, dar lizibilă cam ca în PDF) și, din lista de indicatori de lângă bilanț, rândurile cu P.O.T., C.U.T., regimul de înălțime și înălțimile maxime, în trei casete, ca să rămână afară ștampila verificatorului, suprafețele, numărul de locuințe și pe cel de parcaje. Bilanțul teritorial, celelalte rânduri ale listei, lista parcelelor, profilele stradale, „Detaliul 1”, imaginea de încadrare, cartușul, ștampilele și semnăturile sunt lăsate afară. Pe loturi scriu doar suprafețe, numere cadastrale și topografice, așa că nu s-a acoperit niciun nume; numele beneficiarului apare doar în cartuș și într-un colț al planșei, departe de suprafața publicată. Zona reglementată (9330 mp) nu e compactă: un grup de parcele la est și unul la vest, legate prin Aleea Lipova; cele șase parcele dintre ele, „studiate dar nereglementate” pentru că au deja clădiri, rămân pe dinafară."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Planșa nu are inventar de coordonate. Georeferențiere pe caroiajul Stereo 70 al ridicării topografice: cruci la 50 m (~562 px), fără etichete, etichetate cu `caroiaj` (pas 50 m, 11,25 px/m, nordul spre stânga paginii, la 270°; planșa e rotită cu ~0,15° față de caroiaj). Ancora: capătul de sud al Aleii Lipova din OSM, unde începe str. Ciucea (E 395140,4, N 589593,5, din `geocode`), pus pe planșă în locul în care str. Clujana se întoarce în Aleea Lipova; crucile cad la 2,8-3,6 m de nodurile rețelei, mult sub jumătatea de pas, deci etichetele sunt sigure. Control: opt cruci pe trei coloane (N 589600, 589650 și 589700) și cinci rânduri (E 395050-395250), citite pe decupaje mărite; verificare: crucile C395200_589600 și C395100_589700. Limita e trasată (`limita_px`) pe linia groasă a parcelelor reglementate și pe marginea de sud a Aleii Lipova: grupul de parcele de la est, aleea pe toată lungimea P.U.Z.-ului (tăiată în gura drumului care coboară spre str. Ciucea) și grupul de la vest, ocolind cele șase parcele nereglementate dintre ele. Aria trasată: 9318,9 mp, față de 9330 mp în bilanțul planșei (−0,1%), adică 7505 mp de loturi (opt parcele, nr. cad. 280151 cu 975 mp măsurați) și 1825 mp de drumuri (1009 mp din nr. cad. 345876 și nr. cad. 316885, 292624, 291502 și 292760).",
+    "suprafata_declarata_m2": 9330,
+    "puncte": {}
+  },
+  "gcp_px": {
+    "C395250_589600": [
+      1409.0,
+      888.0
+    ],
+    "C395150_589600": [
+      1406.0,
+      2010.0
+    ],
+    "C395100_589600": [
+      1403.0,
+      2571.5
+    ],
+    "C395050_589600": [
+      1402.0,
+      3133.0
+    ],
+    "C395250_589700": [
+      278.0,
+      884.5
+    ],
+    "C395150_589700": [
+      273.0,
+      2010.0
+    ],
+    "C395050_589700": [
+      274.0,
+      3132.0
+    ],
+    "C395150_589650": [
+      839.0,
+      2010.0
+    ]
+  },
+  "verificare_px": {
+    "C395200_589600": [
+      1407.5,
+      1450.0
+    ],
+    "C395100_589700": [
+      274.5,
+      2570.5
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      322,
+      100,
+      1005,
+      436,
+      90
+    ],
+    [
+      1777,
+      645,
+      1895,
+      896,
+      90
+    ],
+    [
+      1895,
+      488,
+      1952,
+      896,
+      90
+    ],
+    [
+      2133,
+      588,
+      2252,
+      896,
+      90
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Li/c_a*",
+      "denumire": "Locuințe cu regim redus de înălțime – locuințe individuale (unifamiliale) izolate și semicolective (familiale), cu cel mult două unități locative pe parcelă; regim de construire izolat; cele opt parcele de locuințe",
+      "pot_max": "35%",
+      "cut_max": "0,9",
+      "h_max": "8 m la cornișa superioară sau la aticul ultimului nivel neretras, 12 m la coamă sau la aticul nivelului retras; două niveluri supraterane plus mansardă sau nivel retras: (S)+P+1+M, (S)+P+1+R, D+P+M sau D+P+R"
+    },
+    {
+      "cod": "S_Va*",
+      "denumire": "Subzonă verde – scuaruri, grădini, parcuri cu acces public nelimitat: plantații înalte, medii și joase, mobilier urban, accese auto și pietonale; cele două parcele de spațiu verde, fâșii de-a lungul Aleii Lipova",
+      "pot_max": "5%",
+      "cut_max": "0,1",
+      "h_max": "nu e cazul"
+    }
+  ],
+  "modifica": [],
+  "diferente_fata_de_plansa": [
+    "Înălțimea în U.T.R. Li/c_a*: proiectul de hotărâre (Art. 1) limitează la 8 m înălțimea la cornișa superioară sau la aticul ultimului nivel neretras și la 12 m pe cea la coamă sau la aticul nivelului retras; lista de indicatori de pe planșă dă doar „înălțimea maximă la atic” și „înălțimea maximă a construcției”, amândouă +12,00 m față de CTA.",
+    "Retragerea față de limita posterioară în U.T.R. Li/c_a*: proiectul de hotărâre (Art. 1) cere cel puțin înălțimea clădirii, dar nu mai puțin de 6 m; pe planșă zona construibilă e retrasă 6 m („retragere limită posterioară 6 m”).",
+    "Proiectul de hotărâre (Art. 1) menține prevederile P.U.G. pentru „suprafața de teren încadrată în U.T.R. A”; planșa nu delimitează și nu are în legendă o asemenea zonă."
+  ],
+  "conditii": [
+    "U.T.R. Li/c_a*: alinierea clădirilor e obligatorie, retrase cel puțin 3 m de la aliniament, iar garajele cel puțin 6 m, ca să se poată parca un autoturism în față; de la limitele laterale cel puțin 3 m (garajele, și cele din corpul clădirii, se pot alipi limitelor laterale cu calcan de cel mult 2,80 m), iar de la limita posterioară cel puțin înălțimea clădirii, dar nu mai puțin de 6 m (garajele tot 6 m).",
+    "Accesul se face din Aleea Lipova, la parcelele de locuințe și la spațiul verde; de regulă, pe o parcelă un singur acces pietonal și un singur acces carosabil, de cel mult 3 m lățime.",
+    "Parcarea se face în interiorul parcelei, la cel puțin 5 m de locuințe și de limitele parcelelor vecine, fără locuri cu acces direct din spațiul public peste trotuar: la locuințe un loc sub 100 mp arie utilă și două peste, la serviciile de proximitate două locuri, la alte activități după Anexa 2 a R.L.U. al P.U.G. În S_Va* parcarea e interzisă, în afară de vehiculele de întreținere.",
+    "Echiparea tehnico-edilitară e completă; în S_Va* toate clădirile se racordează la rețelele publice.",
+    "Înainte de autorizațiile de construire pe parcele: terenul necesar lărgirii și modernizării Aleii Lipova (nr. cad. 345876) și al prelungirii ei spre est (nr. cad. 292624) se dezmembrează din parcelele inițiale și se înscrie în C.F. ca „drum”; aleea și prelungirea se echipează edilitar, pe bază de proiecte de specialitate, și se aduc la piatră spartă cilindrată pe tronsonul de lângă P.U.Z.; prelungirea (nr. cad. 292624) va avea acces public nelimitat.",
+    "Înainte de recepția construcțiilor: Aleea Lipova și prelungirea ei se aduc la strat de uzură pe tronsonul de lângă P.U.Z., cu iluminat stradal, coșuri de gunoi și bănci, pe bază de proiect autorizat; subzona verde S_Va* se amenajează (plantații înalte, medii și joase, mobilier urban), tot pe bază de proiect autorizat; terenul dezmembrat ca „drum” de lângă Aleea Lipova trece gratuit în domeniul public.",
+    "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ],
+  "caroiaj": {
+    "pas_m": 50,
+    "px_per_m": 11.2,
+    "nord": 270,
+    "cruci_px": {
+      "X1": [
+        1409.0,
+        888.0
+      ],
+      "X2": [
+        1407.5,
+        1450.0
+      ],
+      "X3": [
+        1406.0,
+        2010.0
+      ],
+      "X4": [
+        1403.0,
+        2571.5
+      ],
+      "X5": [
+        1402.0,
+        3133.0
+      ],
+      "Y1": [
+        278.0,
+        884.5
+      ],
+      "Y3": [
+        273.0,
+        2010.0
+      ],
+      "Y4": [
+        274.5,
+        2570.5
+      ],
+      "Y5": [
+        274.0,
+        3132.0
+      ],
+      "Z3": [
+        839.0,
+        2010.0
+      ]
+    },
+    "ancora": {
+      "px": [
+        1505,
+        2100
+      ],
+      "en": [
+        395140.4,
+        589593.5
+      ],
+      "sursa": "OSM: capătul de sud al Aleii Lipova, unde începe str. Ciucea (geocode); pe planșă, locul în care str. Clujana se întoarce în Aleea Lipova coborâtoare"
+    }
+  },
+  "limita_px": [
+    [
+      193.0,
+      642.0
+    ],
+    [
+      560.0,
+      667.0
+    ],
+    [
+      860.0,
+      688.0
+    ],
+    [
+      933.0,
+      693.0
+    ],
+    [
+      934.0,
+      960.0
+    ],
+    [
+      940.0,
+      1380.0
+    ],
+    [
+      947.0,
+      1480.0
+    ],
+    [
+      954.0,
+      1640.0
+    ],
+    [
+      962.0,
+      1760.0
+    ],
+    [
+      966.0,
+      1900.0
+    ],
+    [
+      990.0,
+      1980.0
+    ],
+    [
+      1000.0,
+      2040.0
+    ],
+    [
+      982.0,
+      2120.0
+    ],
+    [
+      963.0,
+      2200.0
+    ],
+    [
+      944.0,
+      2280.0
+    ],
+    [
+      926.0,
+      2360.0
+    ],
+    [
+      908.0,
+      2440.0
+    ],
+    [
+      896.0,
+      2500.0
+    ],
+    [
+      891.0,
+      2540.0
+    ],
+    [
+      896.0,
+      2600.0
+    ],
+    [
+      904.0,
+      2700.0
+    ],
+    [
+      912.0,
+      2800.0
+    ],
+    [
+      917.0,
+      2900.0
+    ],
+    [
+      929.0,
+      3000.0
+    ],
+    [
+      939.0,
+      3080.0
+    ],
+    [
+      947.0,
+      3140.0
+    ],
+    [
+      870.0,
+      3137.0
+    ],
+    [
+      710.0,
+      3146.0
+    ],
+    [
+      590.0,
+      3156.0
+    ],
+    [
+      464.0,
+      3163.0
+    ],
+    [
+      460.0,
+      3100.0
+    ],
+    [
+      448.0,
+      2920.0
+    ],
+    [
+      368.0,
+      2800.0
+    ],
+    [
+      367.0,
+      2760.0
+    ],
+    [
+      354.0,
+      2680.0
+    ],
+    [
+      341.0,
+      2600.0
+    ],
+    [
+      330.0,
+      2520.0
+    ],
+    [
+      318.0,
+      2480.0
+    ],
+    [
+      304.0,
+      2440.0
+    ],
+    [
+      292.0,
+      2400.0
+    ],
+    [
+      282.0,
+      2361.0
+    ],
+    [
+      420.0,
+      2366.0
+    ],
+    [
+      620.0,
+      2381.0
+    ],
+    [
+      740.0,
+      2390.0
+    ],
+    [
+      800.0,
+      2399.0
+    ],
+    [
+      820.0,
+      2150.0
+    ],
+    [
+      867.0,
+      2000.0
+    ],
+    [
+      893.0,
+      1960.0
+    ],
+    [
+      893.0,
+      1632.0
+    ],
+    [
+      755.0,
+      1620.0
+    ],
+    [
+      519.0,
+      1595.0
+    ],
+    [
+      296.0,
+      1575.0
+    ],
+    [
+      200.0,
+      1566.0
+    ],
+    [
+      199.0,
+      1280.0
+    ],
+    [
+      196.0,
+      1040.0
+    ],
+    [
+      194.0,
+      800.0
+    ]
+  ],
+  "repere": {
+    "C395250_589600": [
+      589600.0,
+      395250.0
+    ],
+    "C395200_589600": [
+      589600.0,
+      395200.0
+    ],
+    "C395150_589600": [
+      589600.0,
+      395150.0
+    ],
+    "C395100_589600": [
+      589600.0,
+      395100.0
+    ],
+    "C395050_589600": [
+      589600.0,
+      395050.0
+    ],
+    "C395250_589700": [
+      589700.0,
+      395250.0
+    ],
+    "C395150_589700": [
+      589700.0,
+      395150.0
+    ],
+    "C395100_589700": [
+      589700.0,
+      395100.0
+    ],
+    "C395050_589700": [
+      589700.0,
+      395050.0
+    ],
+    "C395150_589650": [
+      589650.0,
+      395150.0
+    ]
+  }
+}

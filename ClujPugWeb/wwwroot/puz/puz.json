@@ -2109,6 +2109,294 @@
   ]
  },
  {
+  "id": "propunere-aleea-lipova-nord",
+  "localitate": "cluj",
+  "propunere": {
+   "etapa": "aprobare",
+   "publicat": "2026-11-04",
+   "consultare_de_la": "2026-11-04",
+   "consultare_pana_la": "2026-11-18",
+   "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-construire-locuinte-familiale-aleea-lipova-nord/",
+   "pdf": "https://files.primariaclujnapoca.ro/2026/11/04/anexe-lipova-nord.pdf",
+   "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/11/04/proiect-de-hotarare-lipova-nord.pdf",
+   "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "data": "2026-11-04",
+  "titlu": "P.U.Z. – construire locuințe familiale, aleea Lipova – nord",
+  "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-construire-locuinte-familiale-aleea-lipova-nord/",
+  "pdf": "https://files.primariaclujnapoca.ro/2026/11/04/anexe-lipova-nord.pdf",
+  "utr": [
+   {
+    "cod": "Li/c_a*",
+    "denumire": "Locuințe cu regim redus de înălțime – locuințe individuale (unifamiliale) izolate și semicolective (familiale), cu cel mult două unități locative pe parcelă; regim de construire izolat; cele opt parcele de locuințe",
+    "pot_max": "35%",
+    "cut_max": "0,9",
+    "h_max": "8 m la cornișa superioară sau la aticul ultimului nivel neretras, 12 m la coamă sau la aticul nivelului retras; două niveluri supraterane plus mansardă sau nivel retras: (S)+P+1+M, (S)+P+1+R, D+P+M sau D+P+R"
+   },
+   {
+    "cod": "S_Va*",
+    "denumire": "Subzonă verde – scuaruri, grădini, parcuri cu acces public nelimitat: plantații înalte, medii și joase, mobilier urban, accese auto și pietonale; cele două parcele de spațiu verde, fâșii de-a lungul Aleii Lipova",
+    "pot_max": "5%",
+    "cut_max": "0,1",
+    "h_max": "nu e cazul"
+   }
+  ],
+  "suprafata_m2": 9319,
+  "imagine": "puz/propunere-aleea-lipova-nord/plansa.webp",
+  "bounds": {
+   "west": 23.6233003,
+   "south": 46.7980395,
+   "east": 23.6262999,
+   "north": 46.7987475
+  },
+  "limita": [
+   [
+    23.6262613,
+    46.7987337
+   ],
+   [
+    23.62624,
+    46.7984412
+   ],
+   [
+    23.626222,
+    46.7982022
+   ],
+   [
+    23.6262177,
+    46.798144
+   ],
+   [
+    23.6259064,
+    46.7981389
+   ],
+   [
+    23.6254167,
+    46.7981275
+   ],
+   [
+    23.6253002,
+    46.7981203
+   ],
+   [
+    23.6251137,
+    46.7981122
+   ],
+   [
+    23.624974,
+    46.7981039
+   ],
+   [
+    23.6248108,
+    46.7980985
+   ],
+   [
+    23.624718,
+    46.7980781
+   ],
+   [
+    23.6246482,
+    46.7980692
+   ],
+   [
+    23.6245545,
+    46.7980823
+   ],
+   [
+    23.6244608,
+    46.7980961
+   ],
+   [
+    23.6243671,
+    46.7981099
+   ],
+   [
+    23.6242734,
+    46.798123
+   ],
+   [
+    23.6241797,
+    46.798136
+   ],
+   [
+    23.6241095,
+    46.7981446
+   ],
+   [
+    23.6240628,
+    46.798148
+   ],
+   [
+    23.6239929,
+    46.798143
+   ],
+   [
+    23.6238764,
+    46.7981351
+   ],
+   [
+    23.62376,
+    46.7981271
+   ],
+   [
+    23.6236435,
+    46.7981215
+   ],
+   [
+    23.6235271,
+    46.7981104
+   ],
+   [
+    23.623434,
+    46.7981012
+   ],
+   [
+    23.6233642,
+    46.7980938
+   ],
+   [
+    23.623366,
+    46.7981552
+   ],
+   [
+    23.6233521,
+    46.7982823
+   ],
+   [
+    23.6233378,
+    46.7983777
+   ],
+   [
+    23.623327,
+    46.7984778
+   ],
+   [
+    23.6234003,
+    46.798482
+   ],
+   [
+    23.62361,
+    46.7984944
+   ],
+   [
+    23.6237482,
+    46.79856
+   ],
+   [
+    23.6237949,
+    46.7985614
+   ],
+   [
+    23.6238879,
+    46.798573
+   ],
+   [
+    23.6239809,
+    46.7985847
+   ],
+   [
+    23.624074,
+    46.7985947
+   ],
+   [
+    23.6241204,
+    46.7986049
+   ],
+   [
+    23.6241667,
+    46.7986167
+   ],
+   [
+    23.6242131,
+    46.7986269
+   ],
+   [
+    23.6242584,
+    46.7986354
+   ],
+   [
+    23.6242555,
+    46.7985255
+   ],
+   [
+    23.6242423,
+    46.7983662
+   ],
+   [
+    23.6242344,
+    46.7982705
+   ],
+   [
+    23.6242252,
+    46.7982226
+   ],
+   [
+    23.6245161,
+    46.7982107
+   ],
+   [
+    23.624692,
+    46.7981757
+   ],
+   [
+    23.6247392,
+    46.7981556
+   ],
+   [
+    23.6251218,
+    46.7981609
+   ],
+   [
+    23.6251328,
+    46.7982709
+   ],
+   [
+    23.6251568,
+    46.7984591
+   ],
+   [
+    23.6251754,
+    46.7986368
+   ],
+   [
+    23.6251838,
+    46.7987134
+   ],
+   [
+    23.6255173,
+    46.7987187
+   ],
+   [
+    23.6257972,
+    46.7987249
+   ],
+   [
+    23.626077,
+    46.7987303
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "caroiaj Stereo70, limită trasată pe planșă",
+   "puncte": 8,
+   "rms_m": 0.12
+  },
+  "legenda": "puz/propunere-aleea-lipova-nord/legenda.webp",
+  "diferente_fata_de_plansa": [
+   "Înălțimea în U.T.R. Li/c_a*: proiectul de hotărâre (Art. 1) limitează la 8 m înălțimea la cornișa superioară sau la aticul ultimului nivel neretras și la 12 m pe cea la coamă sau la aticul nivelului retras; lista de indicatori de pe planșă dă doar „înălțimea maximă la atic” și „înălțimea maximă a construcției”, amândouă +12,00 m față de CTA.",
+   "Retragerea față de limita posterioară în U.T.R. Li/c_a*: proiectul de hotărâre (Art. 1) cere cel puțin înălțimea clădirii, dar nu mai puțin de 6 m; pe planșă zona construibilă e retrasă 6 m („retragere limită posterioară 6 m”).",
+   "Proiectul de hotărâre (Art. 1) menține prevederile P.U.G. pentru „suprafața de teren încadrată în U.T.R. A”; planșa nu delimitează și nu are în legendă o asemenea zonă."
+  ],
+  "conditii": [
+   "U.T.R. Li/c_a*: alinierea clădirilor e obligatorie, retrase cel puțin 3 m de la aliniament, iar garajele cel puțin 6 m, ca să se poată parca un autoturism în față; de la limitele laterale cel puțin 3 m (garajele, și cele din corpul clădirii, se pot alipi limitelor laterale cu calcan de cel mult 2,80 m), iar de la limita posterioară cel puțin înălțimea clădirii, dar nu mai puțin de 6 m (garajele tot 6 m).",
+   "Accesul se face din Aleea Lipova, la parcelele de locuințe și la spațiul verde; de regulă, pe o parcelă un singur acces pietonal și un singur acces carosabil, de cel mult 3 m lățime.",
+   "Parcarea se face în interiorul parcelei, la cel puțin 5 m de locuințe și de limitele parcelelor vecine, fără locuri cu acces direct din spațiul public peste trotuar: la locuințe un loc sub 100 mp arie utilă și două peste, la serviciile de proximitate două locuri, la alte activități după Anexa 2 a R.L.U. al P.U.G. În S_Va* parcarea e interzisă, în afară de vehiculele de întreținere.",
+   "Echiparea tehnico-edilitară e completă; în S_Va* toate clădirile se racordează la rețelele publice.",
+   "Înainte de autorizațiile de construire pe parcele: terenul necesar lărgirii și modernizării Aleii Lipova (nr. cad. 345876) și al prelungirii ei spre est (nr. cad. 292624) se dezmembrează din parcelele inițiale și se înscrie în C.F. ca „drum”; aleea și prelungirea se echipează edilitar, pe bază de proiecte de specialitate, și se aduc la piatră spartă cilindrată pe tronsonul de lângă P.U.Z.; prelungirea (nr. cad. 292624) va avea acces public nelimitat.",
+   "Înainte de recepția construcțiilor: Aleea Lipova și prelungirea ei se aduc la strat de uzură pe tronsonul de lângă P.U.Z., cu iluminat stradal, coșuri de gunoi și bănci, pe bază de proiect autorizat; subzona verde S_Va* se amenajează (plantații înalte, medii și joase, mobilier urban), tot pe bază de proiect autorizat; terenul dezmembrat ca „drum” de lângă Aleea Lipova trece gratuit în domeniul public.",
+   "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ]
+ },
+ {
   "id": "2026-628",
   "localitate": "cluj",
   "hcl": "628/2026",
