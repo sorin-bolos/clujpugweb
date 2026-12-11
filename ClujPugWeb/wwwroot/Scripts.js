@@ -739,7 +739,7 @@ function proposalMarker(puz) {
     var center = toLatLngBounds(puz.bounds).getCenter();
     var marker = new google.maps.Marker({
         position: center,
-        title: 'În dezbatere: ' + puz.titlu,
+        title: proposalLabel(puz) + ': ' + puz.titlu,
         icon: {
             path: google.maps.SymbolPath.CIRCLE,
             scale: 8,
@@ -834,12 +834,18 @@ function proposalLinksHtml(puz) {
     return links.join(' &middot; ');
 }
 
-function proposalBadgeHtml() {
-    return '<span class="puz-badge">Propunere, neaprobată</span>';
+// Two labels only. A draft decision stays "În dezbatere publică" after its debate ends,
+// until the council votes on it.
+function proposalLabel(puz) {
+    return puz.propunere.etapa === 'aprobare' ? 'În dezbatere publică' : 'În consultare';
+}
+
+function proposalBadgeHtml(puz) {
+    return '<span class="puz-badge">' + proposalLabel(puz) + '</span>';
 }
 
 function proposalInfoHtml(puz) {
-    return '<div class="puz-info">' + proposalBadgeHtml() + '<br>' +
+    return '<div class="puz-info">' + proposalBadgeHtml(puz) + '<br>' +
         '<strong>' + escapeHtml(puz.titlu) + '</strong><br>' +
         proposalStatusHtml(puz) +
         utrSummaryHtml(puz) +
@@ -849,15 +855,14 @@ function proposalInfoHtml(puz) {
         '</div>';
 }
 
-// The debates come first in the Legenda section, all of them wherever the map is:
-// there are few, and they are what one can still have a say on. Their legends follow
-// the same rule as the approved ones: only in view and close enough.
-function proposalCardHtml(puz, withLegend) {
-    return '<div class="puz-card puz-proposal-card">' + proposalBadgeHtml() +
+// In the Legenda section proposals follow the approved PUZ-uri: in the "Propuse" tab of
+// the list, and among the approved cards once the map is close enough, with their label.
+function proposalCardHtml(puz) {
+    return '<div class="puz-card puz-proposal-card">' + proposalBadgeHtml(puz) +
         '<h3 class="puz-card-title">' + escapeHtml(puz.titlu) + '</h3>' +
         proposalStatusHtml(puz) +
         '<p class="puz-card-utr">' + utrSummaryHtml(puz) + '</p>' +
-        (withLegend && puz.legenda
+        (puz.legenda
             ? '<a href="' + escapeHtml(puz.legenda) + '" target="_blank" rel="noopener" title="Deschide legenda separat, ca s-o poți mări">' +
               '<img class="puz-legend-image" loading="lazy" src="' + escapeHtml(puz.legenda) +
               '" alt="Legenda planșei de reglementări propuse, ' + escapeHtml(puz.titlu) + '" /></a>'
@@ -876,23 +881,13 @@ function proposalOrder(a, b) {
     return openA ? (endA < endB ? -1 : endA > endB ? 1 : 0) : (endA > endB ? -1 : endA < endB ? 1 : 0);
 }
 
-var proposalListHtml = null;
-
-function updateProposalList(viewport, detailed) {
-    var section = document.getElementById('puz-proposals');
-    var list = document.getElementById('puz-proposals-list');
-    if (!section || !list) {
-        return;
-    }
-    var proposals = puzList.filter(isProposal).sort(proposalOrder);
-    section.hidden = puzState !== 'ready' || proposals.length === 0;
-    var html = proposals.map(function (puz) {
-        return proposalCardHtml(puz, detailed && viewport && viewport.intersects(toLatLngBounds(puz.bounds)));
-    }).join('');
-    if (proposalListHtml !== html) {
-        proposalListHtml = html;
-        list.innerHTML = html;
-    }
+function proposalListItemHtml(puz) {
+    var p = puz.propunere;
+    var status = proposalOpen(puz) ? 'observații până la ' + formatDate(p.consultare_pana_la)
+        : p.etapa === 'aprobare' ? 'așteaptă votul' : '';
+    return '<div class="puz-list-item">' + proposalBadgeHtml(puz) + escapeHtml(puz.titlu) +
+        (status ? ' <span class="puz-muted">(' + escapeHtml(status) + ')</span>' : '') +
+        ' &middot; <a href="#map" data-puz-zoom="' + escapeHtml(puz.id) + '">Arată pe hartă</a></div>';
 }
 
 // What the decision's text says beyond the plate: how long the PUZ is valid, which
@@ -985,54 +980,69 @@ function utrSummaryHtml(puz) {
 
 // The Legenda section lists the PUZ-uri in view, each with the legend cropped from
 // its own plate: designers draw their own symbols, so there is no common legend.
-// A search looks through all of them, wherever the map is; long lists come in pages.
+// Close enough to show the plates, the PUZ-uri in view come as cards with their
+// legends, approved and proposed together as on the map, the proposals labelled.
+// Farther out, or while searching, a short list to pick from, in two tabs: in force
+// and proposed. A search looks through all of them, wherever the map is; long lists
+// come in pages.
 var PUZ_PAGE_SIZE = { card: 6, list: 15 };
+var PUZ_TABS = [{ id: 'vigoare', title: 'În vigoare' }, { id: 'propuse', title: 'Propuse' }];
+var puzTab = 'vigoare';
 var puzSearch = '';
 var puzPage = 0;
 var puzShownKey = '';
+var puzTabsHtml = null;
 
 function updatePuzLegend() {
     var list = document.getElementById('puz-legend-list');
     var note = document.getElementById('puz-legend-note');
-    if (!list || !note || planMode !== 'puz') {
+    var tabs = document.getElementById('puz-tabs');
+    if (!list || !note || !tabs || planMode !== 'puz') {
         return;
     }
+    var ready = puzState === 'ready';
     var query = searchTokens(puzSearch);
     var viewport = theMap && theMap.getBounds();
+    var inView = function (puz) { return !!viewport && viewport.intersects(toLatLngBounds(puz.bounds)); };
+    var visible = puzList.filter(inView);
     // Legend images follow the plates: only for PUZ-uri in view, and only once the
-    // map is close enough to show their plates. Otherwise a short list to pick from.
-    var detailed = theMap && theMap.getZoom() >= PUZ_IMAGE_MIN_ZOOM;
-    updateProposalList(viewport, detailed);
-    var approved = puzList.filter(function (puz) { return !isProposal(puz); });
-    var visible = approved.filter(function (puz) {
-        return viewport && viewport.intersects(toLatLngBounds(puz.bounds));
-    });
-    var shown = visible;
-    if (puzState !== 'ready') {
+    // map is close enough to show their plates.
+    var detailed = ready && !query.length && visible.length > 0 &&
+        theMap.getZoom() >= PUZ_IMAGE_MIN_ZOOM;
+    var shown = [];
+    if (!ready) {
         note.textContent = 'Se încarcă PUZ-urile…';
-    } else if (approved.length === 0) {
-        note.textContent = 'Nu a fost adăugat încă niciun PUZ.';
-    } else if (query.length) {
-        shown = approved.filter(function (puz) { return matchesSearch(puz, query); });
-        detailed = false;
-        analyticsHook('puzSearched', puzSearch, shown.length);
-        note.textContent = shown.length
-            ? capitalize(puzCount(shown.length)) + (shown.length === 1 ? ' găsit' : ' găsite') +
-              ' printre toate cele ' + puzCount(approved.length) + ', oriunde pe hartă.'
-            : 'Niciun PUZ nu se potrivește căutării.';
-    } else if (visible.length === 0) {
-        note.textContent = 'Niciun PUZ aprobat în zona vizibilă a hărții. Mai jos, toate cele ' + puzCount(approved.length)
-            + ' adăugate până acum.';
-        shown = approved;
-        detailed = false;
+    } else if (detailed) {
+        shown = visible;
+        var proposed = visible.filter(isProposal).length;
+        var inForce = visible.length - proposed;
+        var proposedWord = proposed === 1 ? 'propus' : 'propuse';
+        note.textContent = capitalize(puzCount(visible.length)) + (inForce ? '' : ' ' + proposedWord) +
+            ' în zona vizibilă a hărții' +
+            (inForce && proposed ? ': ' + inForce + ' în vigoare și ' + proposed + ' ' + proposedWord : '') + '.';
     } else {
-        note.textContent = capitalize(puzCount(visible.length)) + ' în zona vizibilă a hărții.'
-            + (detailed ? '' : ' Apropie harta ca să vezi planșele și legendele lor.');
+        var listings = {
+            vigoare: puzListing(puzList.filter(function (puz) { return !isProposal(puz); }), query, inView, false),
+            propuse: puzListing(puzList.filter(isProposal).sort(proposalOrder), query, inView, true)
+        };
+        if (query.length) {
+            analyticsHook('puzSearched', puzSearch, listings.vigoare.found + listings.propuse.found);
+        }
+        shown = listings[puzTab].shown;
+        note.textContent = listings[puzTab].note;
+        var tabsHtml = PUZ_TABS.map(function (tab) {
+            var isOn = tab.id === puzTab;
+            return '<li class="nav-item"><a class="nav-link' + (isOn ? ' active' : '') + '" href="#legenda" role="tab"' +
+                ' aria-selected="' + isOn + '" data-puz-tab="' + tab.id + '">' + tab.title +
+                ' <span class="puz-tab-count">' + listings[tab.id].shown.length + '</span></a></li>';
+        }).join('');
+        if (puzTabsHtml !== tabsHtml) {
+            puzTabsHtml = tabsHtml;
+            tabs.innerHTML = tabsHtml;
+        }
     }
-    if (puzState !== 'ready') {
-        shown = [];
-    }
-    var mode = detailed ? 'card' : 'list';
+    tabs.hidden = !ready || detailed;
+    var mode = detailed ? 'card' : 'list:' + puzTab;
     // A new set of PUZ-uri starts again from its first page; panning that keeps the
     // same set in view keeps the page.
     var key = mode + ':' + shown.map(function (puz) { return puz.id; }).join(',');
@@ -1040,7 +1050,7 @@ function updatePuzLegend() {
         puzShownKey = key;
         puzPage = 0;
     }
-    var size = PUZ_PAGE_SIZE[mode];
+    var size = PUZ_PAGE_SIZE[detailed ? 'card' : 'list'];
     var pages = Math.max(1, Math.ceil(shown.length / size));
     puzPage = Math.min(puzPage, pages - 1);
     var renderKey = key + '#' + puzPage;
@@ -1049,8 +1059,37 @@ function updatePuzLegend() {
     }
     list.dataset.key = renderKey;
     var first = puzPage * size;
-    list.innerHTML = shown.slice(first, first + size).map(detailed ? puzCardHtml : puzListItemHtml).join('');
+    list.innerHTML = shown.slice(first, first + size).map(function (puz) {
+        return detailed ? (isProposal(puz) ? proposalCardHtml(puz) : puzCardHtml(puz))
+            : (isProposal(puz) ? proposalListItemHtml(puz) : puzListItemHtml(puz));
+    }).join('');
     renderPuzPager(shown.length, first, size, pages);
+}
+
+// One tab of the list: what matches the search, wherever it is on the map; else what
+// is in view; else everything, so the tab is never empty while it has PUZ-uri.
+function puzListing(all, query, inView, proposed) {
+    var kind = proposed ? 'propus' : 'aprobat';
+    if (all.length === 0) {
+        return { shown: [], found: 0, note: proposed
+            ? 'Acum nu e niciun PUZ în consultare sau în dezbatere publică.'
+            : 'Nu a fost adăugat încă niciun PUZ.' };
+    }
+    if (query.length) {
+        var found = all.filter(function (puz) { return matchesSearch(puz, query); });
+        return { shown: found, found: found.length, note: found.length
+            ? capitalize(puzCount(found.length)) + ' ' + kind + (found.length === 1 ? ' găsit' : 'e găsite') +
+              (all.length > 1 ? ' printre toate cele ' + puzCount(all.length) : '') + ', oriunde pe hartă.'
+            : 'Niciun PUZ ' + kind + ' nu se potrivește căutării.' };
+    }
+    var visible = all.filter(inView);
+    if (visible.length === 0) {
+        return { shown: all, found: 0, note: 'Niciun PUZ ' + kind + ' în zona vizibilă a hărții. Mai jos, ' +
+            (all.length === 1 ? 'singurul PUZ ' + (proposed ? 'propus acum' : 'adăugat până acum')
+                : 'toate cele ' + puzCount(all.length) + (proposed ? ' propuse acum' : ' adăugate până acum')) + '.' };
+    }
+    return { shown: visible, found: 0, note: capitalize(puzCount(visible.length)) + ' ' + kind +
+        (visible.length === 1 ? '' : 'e') + ' în zona vizibilă a hărții. Apropie harta ca să vezi planșele și legendele lor.' };
 }
 
 function renderPuzPager(total, first, size, pages) {
@@ -1083,7 +1122,7 @@ function searchTokens(text) {
 function matchesSearch(puz, tokens) {
     if (!puz.searchText) {
         puz.searchText = normalizeText([
-            'HCL ' + puz.hcl, formatDate(puz.data), puz.titlu
+            isProposal(puz) ? proposalLabel(puz) : 'HCL ' + puz.hcl, formatDate(puz.data), puz.titlu
         ].concat((puz.utr || []).map(function (utr) { return utr.cod + ' ' + utr.denumire; })).join(' '));
     }
     return tokens.every(function (token) { return puz.searchText.indexOf(token) >= 0; });
@@ -1098,6 +1137,16 @@ function initPuzSearch() {
         });
     }
     document.addEventListener('click', function (event) {
+        var tab = event.target.closest && event.target.closest('[data-puz-tab]');
+        if (tab) {
+            event.preventDefault();
+            if (tab.dataset.puzTab !== puzTab) {
+                puzTab = tab.dataset.puzTab;
+                analyticsHook('puzTabChanged', puzTab);
+                updatePuzLegend();
+            }
+            return;
+        }
         var button = event.target.closest && event.target.closest('[data-puz-page]');
         if (!button) {
             return;

@@ -90,23 +90,22 @@ body.mode-puz #legenda .locality-pane {
     border-top: 3px dashed #f07800;
 }
 
-.puz-section-title {
-    font-size: 1.25rem;
-    margin: 20px 0 4px 0;
+/* "În vigoare" / "Propuse", only while the legend is a list */
+.puz-tabs {
+    margin: 4px 0 10px 0;
 }
 
-.puz-section-title small {
-    font-size: 0.85rem;
-}
-
-.puz-proposals {
-    margin-bottom: 28px;
-    padding-bottom: 20px;
-    border-bottom: 1px solid #dee2e6;
-}
-
-.puz-proposals[hidden] {
+.puz-tabs[hidden] {
     display: none;
+}
+
+.puz-tabs .nav-link {
+    cursor: pointer;
+}
+
+.puz-tab-count {
+    color: #6c757d;
+    font-size: 0.85em;
 }
 
 .puz-proposal-card {
@@ -122,6 +121,14 @@ body.mode-puz #legenda .locality-pane {
     color: #fff;
     font-size: 0.8em;
     font-weight: 600;
+}
+
+.puz-list-item .puz-badge {
+    margin: 0 6px 0 0;
+}
+
+.puz-badge-inline {
+    margin: 0;
 }
 
 .puz-proposal-status {

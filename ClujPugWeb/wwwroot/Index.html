@@ -94,9 +94,9 @@
     
     <link href="Theme/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
     <link href="slider-style.css" rel="stylesheet" />
-    <link href="pug-styles.css?v=2026-11-13" rel="stylesheet" />
+    <link href="pug-styles.css?v=2026-12-11" rel="stylesheet" />
     <link href="ad-card-style.css" rel="stylesheet" />
-    <script src="Scripts.js?v=2026-11-29"></script>
+    <script src="Scripts.js?v=2026-12-11"></script>
     <script async defer
             src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCiEpXJMJEE2qVcKbNPgyAjZOnnxf-DBhY&callback=initMapElementToCluj">
     </script>
@@ -197,20 +197,17 @@
                     Fiecare PUZ are legenda lui, decupată din planșa de reglementări aprobată prin hotărârea de consiliu.
                     Pe hartă, conturul <span class="puz-swatch"></span> marchează limita zonei reglementate; un click pe
                     PUZ deschide detaliile. Codurile UTR sunt cele din PUG (secțiunea UTR-uri).
-                    PUZ-urile aflate acum în dezbatere publică, încă neaprobate, au conturul punctat
-                    <span class="puz-swatch puz-swatch-proposal"></span> și sunt listate separat, mai jos.
                 </p>
-                <div id="puz-proposals" class="puz-proposals" hidden>
-                    <h3 class="puz-section-title">În dezbatere acum <small class="text-muted">neaprobate</small></h3>
-                    <p class="legend-group-note">
-                        Propuneri de PUZ la care primăria primește acum observații, și proiecte de hotărâre care
-                        așteaptă votul Consiliului Local. Planșele lor arată ce se propune, nu ce se aplică.
-                    </p>
-                    <div id="puz-proposals-list" class="puz-legend-list"></div>
-                </div>
-                <h3 class="puz-section-title">PUZ-uri aprobate</h3>
+                <p class="legend-group-note">
+                    PUZ-urile propuse, încă neaprobate, au conturul punctat <span class="puz-swatch puz-swatch-proposal"></span>
+                    și o etichetă: <span class="puz-badge puz-badge-inline">În consultare</span> pentru propunerile
+                    la care primăria primește acum observații, <span class="puz-badge puz-badge-inline">În dezbatere publică</span>
+                    pentru proiectele de hotărâre, până la votul Consiliului Local. Planșele lor arată ce se propune,
+                    nu ce se aplică.
+                </p>
                 <input id="puz-search" class="form-control puz-search" type="search" autocomplete="off"
                        placeholder="Caută după nr. HCL, stradă sau UTR" aria-label="Caută un PUZ" />
+                <ul id="puz-tabs" class="nav nav-tabs puz-tabs" role="tablist" hidden></ul>
                 <p id="puz-legend-note" class="legend-group-note"></p>
                 <div id="puz-legend-list" class="puz-legend-list"></div>
                 <div id="puz-legend-pager" class="puz-pager"></div>
