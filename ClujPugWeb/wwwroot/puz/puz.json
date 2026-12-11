@@ -1456,6 +1456,129 @@
   ]
  },
  {
+  "id": "propunere-borhanciului-gerando",
+  "localitate": "cluj",
+  "propunere": {
+   "etapa": "elaborare",
+   "publicat": "2026-12-03",
+   "consultare_de_la": "2026-12-03",
+   "consultare_pana_la": "2026-12-18",
+   "pagina": "https://primariaclujnapoca.ro/strategii-urbane/informarea-si-consultarea-publicului-pud-si-puz/",
+   "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/parte-desenata.pdf",
+   "email": "registratura@primariaclujnapoca.ro"
+  },
+  "data": "2026-12-03",
+  "titlu": "P.U.Z. – dezvoltare zonă de activități economice cu caracter terțiar, str. Borhanciului – str. Antonina de Gerando",
+  "pagina": "https://primariaclujnapoca.ro/strategii-urbane/informarea-si-consultarea-publicului-pud-si-puz/",
+  "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/parte-desenata.pdf",
+  "utr": [
+   {
+    "cod": "Et*",
+    "denumire": "Zonă de activități economice cu caracter terțiar, propusă în locul U.T.R. UEt din P.U.G.: sănătate și asistență socială, activități financiar-bancare, comerciale, alimentație publică, servicii cu acces public, profesionale și manufacturiere; parterele spre spațiul public au de regulă funcțiuni pentru public; locuirea de orice tip, comerțul în clădiri independente (supermarket, mall), depozitarea en gros și construcțiile provizorii sunt interzise. Parcelele construibile au cel puțin 1.000 mp și un front la stradă de cel puțin 15 m. Lotul are 1.997 mp, din care rămân 1.415,55 mp după dezmembrări; se propune o singură clădire.",
+    "pot_max": "50% (parcelă de colț; propus 38,14%), calculat pe cei 1.415,55 mp rămași după dezmembrări",
+    "cut_max": "2,8 (propus 1,98)",
+    "h_max": "21,50 m la cornișă și 25 m în total; 2S+P+4E+E tehnic parțial (etajul tehnic spre nodul TR 35, pe cel mult 40% din suprafața etajului de dedesubt)"
+   },
+   {
+    "cod": "Tr",
+    "denumire": "Zonă de circulație rutieră și amenajări aferente: fâșia de 387 mp din vestul lotului, de-a lungul str. Borhanciului, supusă exproprierii pentru nodul rutier nr. 13 al centurii metropolitane TR 35 (limita U.T.R. Tr după P.U.Z.-ul TR 35); se mențin prevederile R.L.U. al P.U.G. (avizul de oportunitate)",
+    "pot_max": "nu e cazul",
+    "cut_max": "nu e cazul",
+    "h_max": "nu e cazul"
+   }
+  ],
+  "suprafata_m2": 1997,
+  "imagine": "puz/propunere-borhanciului-gerando/plansa.webp",
+  "bounds": {
+   "west": 23.6264718,
+   "south": 46.7554105,
+   "east": 23.6275453,
+   "north": 46.7558304
+  },
+  "limita": [
+   [
+    23.627512,
+    46.7557475
+   ],
+   [
+    23.6273618,
+    46.7557614
+   ],
+   [
+    23.6272176,
+    46.7557747
+   ],
+   [
+    23.6270494,
+    46.7557903
+   ],
+   [
+    23.6269229,
+    46.755802
+   ],
+   [
+    23.6268706,
+    46.7558068
+   ],
+   [
+    23.6268707,
+    46.7557103
+   ],
+   [
+    23.6266092,
+    46.7557326
+   ],
+   [
+    23.6265126,
+    46.7557413
+   ],
+   [
+    23.6264996,
+    46.7557286
+   ],
+   [
+    23.6268198,
+    46.7555064
+   ],
+   [
+    23.6268475,
+    46.7554872
+   ],
+   [
+    23.6271091,
+    46.7554636
+   ],
+   [
+    23.6273479,
+    46.7554422
+   ],
+   [
+    23.6274037,
+    46.755437
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "inventar de coordonate Stereo70",
+   "puncte": 6,
+   "rms_m": 0.1
+  },
+  "legenda": "puz/propunere-borhanciului-gerando/legenda.webp",
+  "diferente_fata_de_plansa": [
+   "Planul de acțiune din partea scrisă (p. 15) dă pentru U.T.R. Et*) „POT max 38,14%, CUT max 1,98”; regulamentul (art. 14-15) și planșa au P.O.T. maxim 50% și C.U.T. maxim 2,8 (parcelă de colț, ca în avizul de oportunitate), iar 38,14% și 1,98 sunt valorile propuse pentru clădire.",
+   "Înălțimea: planșa scrie „Hcornișă max. 25,00 m” pe zona etajului tehnic și „Hcornișă max. 21,50 m” pe restul clădirii; regulamentul (art. 10) dă 21,50 m la cornișă și 25 m înălțimea totală.",
+   "Retragerile: regulamentul (art. 5-6) și planșa dau 5,00 m față de str. Antonina de Gerando (după lărgire), 5,50 m față de fâșia expropriată de pe str. Borhanciului, 4,50 m față de limita de nord și 5,00 m față de latura de vest a decroșului (19-41); art. 6 cere însă, în aceeași frază, și „min. 10,80 m” față de limita laterală stângă. Memoriul (cap. 3.6) dă alte valori – 5 m față de limitele laterale, 6 m față de fundul lotului, 8 m față de drum „după regularizarea Drumului Sf. Ioan la 18 m” – și numește zona „de agrement-turism”, ca și bilanțul de pe planșă („zona agrement pentru public/privat”): pasaje preluate vizibil din alt proiect.",
+   "Accesul auto: memoriul (cap. 3.5.1) îl pune la extremitatea de sud-vest a parcelei; planșa îl desenează în colțul de sud-est, lângă limita de est, cu rampa de 16% spre subsol."
+  ],
+  "conditii": [
+   "Din lotul de 1.997 mp se dezmembrează 580,45 mp: 387 mp pentru nodul rutier nr. 13 al centurii metropolitane TR 35 (teren supus exproprierii, trecut în proprietate publică după proiectul TR 35) și 193,45 mp cu titlu de drum, pentru lărgirea str. Antonina de Gerando la 10 m (carosabil de 7 m în două sensuri și două trotuare de 1,50 m). Dezmembrările se fac înainte de autorizația de construire, iar P.O.T. și C.U.T. se calculează pe suprafața rămasă în proprietate privată.",
+   "Un singur acces auto, de cel mult 6 m, din str. Antonina de Gerando, cu avizul administratorului drumului; accesul se corelează cu proiectul centurii TR 35.",
+   "Parcarea se face în parcelă, de regulă în garaj subteran: se propun 36 de locuri (32 în subsol, 4 la sol, cu încărcare electrică) și 36 pentru biciclete; la autorizare se aplică cumulat normele din Anexa 2 a R.L.U., pentru fiecare funcțiune.",
+   "Spațiile verzi pe sol natural ocupă cel puțin 20% din parcelă și cel puțin 30% din grădina de fațadă (bilanțul planșei: 454,30 mp, 32%); arborii maturi nu se taie.",
+   "Apele pluviale se colectează într-un bazin de retenție pe parcelă, nu spre domeniul public sau spre vecini; la parcare se prevede separator de hidrocarburi, iar rețelele se pozează subteran.",
+   "Echiparea edilitară, drumurile, trotuarele, iluminatul și spațiile verzi din zona studiată cad în sarcina investitorului privat; exproprierea pentru TR 35 cade în sarcina autorității publice locale (planul de acțiune)."
+  ]
+ },
+ {
   "id": "2026-670",
   "localitate": "cluj",
   "hcl": "670/2026",

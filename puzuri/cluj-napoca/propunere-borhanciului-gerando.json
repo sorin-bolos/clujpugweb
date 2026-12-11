@@ -1,0 +1,265 @@
+{
+  "id": "propunere-borhanciului-gerando",
+  "localitate": "cluj",
+  "propunere": {
+    "etapa": "elaborare",
+    "publicat": "2026-12-03",
+    "consultare_de_la": "2026-12-03",
+    "consultare_pana_la": "2026-12-18",
+    "pagina": "https://primariaclujnapoca.ro/strategii-urbane/informarea-si-consultarea-publicului-pud-si-puz/",
+    "pdf": "https://files.primariaclujnapoca.ro/2026/12/03/parte-desenata.pdf",
+    "email": "registratura@primariaclujnapoca.ro"
+  },
+  "titlu": "P.U.Z. – dezvoltare zonă de activități economice cu caracter terțiar, str. Borhanciului – str. Antonina de Gerando",
+  "plansa": {
+    "pagina_pdf": 3,
+    "dpi": 200,
+    "denumire": "Pl. 02 – Plan reglementări urbanistice (varianta cu profilul actual al str. Borhanciului)",
+    "scara": "1:500",
+    "nota": "Partea desenată are 9 pagini, export vectorial din CAD (cu câteva imagini: sigla, ștampile): p. 1 A 00 „Plan de încadrare în zonă / în P.U.G.”, p. 2 A 01 „Plan de situație existent”, p. 3 Pl. 02 „Plan reglementări urbanistice (varianta cu profilul actual al str. Borhanciului)”, A3, 1:500, datată 11.26, p. 4 Pl. 04 „Proprietatea asupra terenurilor”, p. 5 Anexa 1 „Plan reglementări urbanistice (cu ilustrarea extinsă a zonei de amplasament și figurarea nodului rutier nr. 13 – TR 35)”, A2, 1:1000, pp. 6-7 schemele funcționale (subsoluri, parter) și secțiunea transversală, pp. 8-9 studiul de integrare volumetrică. P. 3 și p. 5 au în interiorul limitei același desen (același inventar, aceleași cote, același bilanț); p. 3 e folosită pentru că e planșa de reglementări din borderou (Pl. 02) și e desenată la scară dublă: randată la 200 ppi dă 15,75 px/m, exact 1:500. Legenda publicată: cheia simbolurilor (în două casete, ca să rămână afară clădirea desenată lângă ultimul rând) și blocul U.T.R. din stânga-jos (U.T.R. existent UEt, propus Et*), P.O.T. și C.U.T. propuse și maxime, regimul de înălțime). Au rămas afară inventarul de coordonate, bilanțul teritorial, lista funcțiunilor cu normele de parcare, calculul parcărilor, profilul transversal al str. Antonina de Gerando, cartușul și ștampila. Pe lot e scris, în dreptul clădirii propuse, „proprietar:” urmat de numele societății proprietare: un nume, acoperit cu `decupaj.acopera_px` (trei casete, ca fiecare să ia culoarea fondului de sub ea, cele două nuanțe de portocaliu ale clădirii); în rest, în decupaj sunt doar numere de vârfuri și cadastrale, cote, „U.T.R. Et*)”, „Clădire propusă” și altele asemenea. Numele proprietarului mai apare doar în cartuș, departe de decupaj."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Inventarul „Calculul suprafeței” de pe planșa Pl. 02 (identic pe Anexa 1, p. 5), Nord(X)/Est(Y) în Stereo 70: 15 vârfuri ale lotului nr. cad. 353247, cu lungimile laturilor D(i,i+1), „S(LOT2)=1996.53mp” și „P=205.578m”; numerele vin din ridicarea topografică, iar ordinea din tabel e cea a conturului (`ordine`). Stratul de text al PDF-ului are aceleași valori, dar cu coloanele amestecate, așa că tabelul s-a citit de pe imagine. Control: colțurile 46 (nord-est), 41 (nord-vest), 19 (colțul interior al decroșului), 9 (vârful de vest, pe str. Borhanciului), 34 (sud-vest) și 31 (sud-est), citite pe mijlocul liniei roșii „limita de proprietate”. Verificare: vârful 10 și cele patru cruci ale caroiajului Stereo 70 tipărite pe planșă cu etichetele lor (E 395200 și 395300, N 584940 și 584890), trecute în `repere`.",
+    "suprafata_declarata_m2": 1996.53,
+    "puncte": {
+      "46": [
+        584928.639,
+        395284.279
+      ],
+      "45": [
+        584930.38,
+        395272.831
+      ],
+      "44": [
+        584932.051,
+        395261.843
+      ],
+      "43": [
+        584934.0,
+        395249.033
+      ],
+      "42": [
+        584935.467,
+        395239.388
+      ],
+      "41": [
+        584936.072,
+        395235.407
+      ],
+      "19": [
+        584925.349,
+        395235.228
+      ],
+      "18": [
+        584928.177,
+        395215.296
+      ],
+      "10": [
+        584929.272,
+        395207.933
+      ],
+      "9": [
+        584927.87,
+        395206.913
+      ],
+      "35": [
+        584902.753,
+        395230.946
+      ],
+      "34": [
+        584900.582,
+        395233.024
+      ],
+      "33": [
+        584897.622,
+        395252.958
+      ],
+      "32": [
+        584894.919,
+        395271.158
+      ],
+      "31": [
+        584894.275,
+        395275.409
+      ]
+    },
+    "ordine": [
+      "46",
+      "45",
+      "44",
+      "43",
+      "42",
+      "41",
+      "19",
+      "18",
+      "10",
+      "9",
+      "35",
+      "34",
+      "33",
+      "32",
+      "31"
+    ],
+    "laturi_declarate_m": {
+      "46": 11.58,
+      "45": 11.114,
+      "44": 12.957,
+      "43": 9.756,
+      "42": 4.027,
+      "41": 10.724,
+      "19": 20.132,
+      "18": 7.444,
+      "10": 1.734,
+      "9": 34.763,
+      "35": 3.005,
+      "34": 20.153,
+      "33": 18.4,
+      "32": 4.3,
+      "31": 35.49
+    },
+    "perimetru_declarat_m": 205.578,
+    "nota": "Toate cele 15 laturi și perimetrul se potrivesc la 1 cm, iar aria coordonatelor, 1.996,5 mp, e cea tipărită (1.997 mp în extrasul C.F.). Crucile caroiajului cad la 0,09-0,24 m de potrivirea făcută numai pe colțurile lotului: planșa e orientată spre nord (rotație −0,09°) și desenată exact la 1:500."
+  },
+  "repere": {
+    "C395200_584940": [
+      584940.0,
+      395200.0
+    ],
+    "C395300_584940": [
+      584940.0,
+      395300.0
+    ],
+    "C395200_584890": [
+      584890.0,
+      395200.0
+    ],
+    "C395300_584890": [
+      584890.0,
+      395300.0
+    ]
+  },
+  "gcp_px": {
+    "46": [
+      2340.0,
+      607.0
+    ],
+    "41": [
+      1571.0,
+      492.0
+    ],
+    "9": [
+      1122.5,
+      621.0
+    ],
+    "34": [
+      1530.5,
+      1049.0
+    ],
+    "31": [
+      2203.5,
+      1147.0
+    ],
+    "19": [
+      1567.5,
+      659.5
+    ]
+  },
+  "verificare_px": {
+    "10": [
+      1138.3,
+      598.6
+    ],
+    "C395200_584940": [
+      1013.6,
+      430.5
+    ],
+    "C395300_584940": [
+      2588.4,
+      430.4
+    ],
+    "C395200_584890": [
+      1013.4,
+      1217.3
+    ],
+    "C395300_584890": [
+      2588.0,
+      1217.1
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": [],
+    "acopera_px": [
+      [
+        1787,
+        775,
+        1809,
+        829
+      ],
+      [
+        1809,
+        775,
+        1889,
+        829
+      ],
+      [
+        1889,
+        803,
+        2026,
+        829
+      ]
+    ]
+  },
+  "legenda_px": [
+    [
+      2651,
+      62,
+      3272,
+      780
+    ],
+    [
+      2651,
+      780,
+      3138,
+      862
+    ],
+    [
+      188,
+      1804,
+      700,
+      2136
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Et*",
+      "denumire": "Zonă de activități economice cu caracter terțiar, propusă în locul U.T.R. UEt din P.U.G.: sănătate și asistență socială, activități financiar-bancare, comerciale, alimentație publică, servicii cu acces public, profesionale și manufacturiere; parterele spre spațiul public au de regulă funcțiuni pentru public; locuirea de orice tip, comerțul în clădiri independente (supermarket, mall), depozitarea en gros și construcțiile provizorii sunt interzise. Parcelele construibile au cel puțin 1.000 mp și un front la stradă de cel puțin 15 m. Lotul are 1.997 mp, din care rămân 1.415,55 mp după dezmembrări; se propune o singură clădire.",
+      "pot_max": "50% (parcelă de colț; propus 38,14%), calculat pe cei 1.415,55 mp rămași după dezmembrări",
+      "cut_max": "2,8 (propus 1,98)",
+      "h_max": "21,50 m la cornișă și 25 m în total; 2S+P+4E+E tehnic parțial (etajul tehnic spre nodul TR 35, pe cel mult 40% din suprafața etajului de dedesubt)"
+    },
+    {
+      "cod": "Tr",
+      "denumire": "Zonă de circulație rutieră și amenajări aferente: fâșia de 387 mp din vestul lotului, de-a lungul str. Borhanciului, supusă exproprierii pentru nodul rutier nr. 13 al centurii metropolitane TR 35 (limita U.T.R. Tr după P.U.Z.-ul TR 35); se mențin prevederile R.L.U. al P.U.G. (avizul de oportunitate)",
+      "pot_max": "nu e cazul",
+      "cut_max": "nu e cazul",
+      "h_max": "nu e cazul"
+    }
+  ],
+  "modifica": [],
+  "diferente_fata_de_plansa": [
+    "Planul de acțiune din partea scrisă (p. 15) dă pentru U.T.R. Et*) „POT max 38,14%, CUT max 1,98”; regulamentul (art. 14-15) și planșa au P.O.T. maxim 50% și C.U.T. maxim 2,8 (parcelă de colț, ca în avizul de oportunitate), iar 38,14% și 1,98 sunt valorile propuse pentru clădire.",
+    "Înălțimea: planșa scrie „Hcornișă max. 25,00 m” pe zona etajului tehnic și „Hcornișă max. 21,50 m” pe restul clădirii; regulamentul (art. 10) dă 21,50 m la cornișă și 25 m înălțimea totală.",
+    "Retragerile: regulamentul (art. 5-6) și planșa dau 5,00 m față de str. Antonina de Gerando (după lărgire), 5,50 m față de fâșia expropriată de pe str. Borhanciului, 4,50 m față de limita de nord și 5,00 m față de latura de vest a decroșului (19-41); art. 6 cere însă, în aceeași frază, și „min. 10,80 m” față de limita laterală stângă. Memoriul (cap. 3.6) dă alte valori – 5 m față de limitele laterale, 6 m față de fundul lotului, 8 m față de drum „după regularizarea Drumului Sf. Ioan la 18 m” – și numește zona „de agrement-turism”, ca și bilanțul de pe planșă („zona agrement pentru public/privat”): pasaje preluate vizibil din alt proiect.",
+    "Accesul auto: memoriul (cap. 3.5.1) îl pune la extremitatea de sud-vest a parcelei; planșa îl desenează în colțul de sud-est, lângă limita de est, cu rampa de 16% spre subsol."
+  ],
+  "conditii": [
+    "Din lotul de 1.997 mp se dezmembrează 580,45 mp: 387 mp pentru nodul rutier nr. 13 al centurii metropolitane TR 35 (teren supus exproprierii, trecut în proprietate publică după proiectul TR 35) și 193,45 mp cu titlu de drum, pentru lărgirea str. Antonina de Gerando la 10 m (carosabil de 7 m în două sensuri și două trotuare de 1,50 m). Dezmembrările se fac înainte de autorizația de construire, iar P.O.T. și C.U.T. se calculează pe suprafața rămasă în proprietate privată.",
+    "Un singur acces auto, de cel mult 6 m, din str. Antonina de Gerando, cu avizul administratorului drumului; accesul se corelează cu proiectul centurii TR 35.",
+    "Parcarea se face în parcelă, de regulă în garaj subteran: se propun 36 de locuri (32 în subsol, 4 la sol, cu încărcare electrică) și 36 pentru biciclete; la autorizare se aplică cumulat normele din Anexa 2 a R.L.U., pentru fiecare funcțiune.",
+    "Spațiile verzi pe sol natural ocupă cel puțin 20% din parcelă și cel puțin 30% din grădina de fațadă (bilanțul planșei: 454,30 mp, 32%); arborii maturi nu se taie.",
+    "Apele pluviale se colectează într-un bazin de retenție pe parcelă, nu spre domeniul public sau spre vecini; la parcare se prevede separator de hidrocarburi, iar rețelele se pozează subteran.",
+    "Echiparea edilitară, drumurile, trotuarele, iluminatul și spațiile verzi din zona studiată cad în sarcina investitorului privat; exproprierea pentru TR 35 cade în sarcina autorității publice locale (planul de acțiune)."
+  ]
+}
