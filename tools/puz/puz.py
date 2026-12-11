@@ -1112,7 +1112,8 @@ def cmd_overlay(r, args):
     for k, (X, Y) in zip(labels, P):
         if -20 < X < im.width + 20 and -20 < Y < im.height + 20:
             d.ellipse([X - 2, Y - 2, X + 2, Y + 2], outline=(0, 120, 0))
-            d.text((X + 3, Y - 13), k, fill=(0, 110, 0), font=f)
+            if k:   # a traced boundary's vertices have no names; Pillow fails on empty text
+                d.text((X + 3, Y - 13), k, fill=(0, 110, 0), font=f)
     for k, (x, y) in r["gcp_px"].items():   # picked control points as blue crosses
         X, Y = (x - args.x0) * s, (y - args.y0) * s
         d.line([(X - 6, Y), (X + 6, Y)], fill=(0, 0, 255)); d.line([(X, Y - 6), (X, Y + 6)], fill=(0, 0, 255))
