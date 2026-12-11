@@ -1,0 +1,356 @@
+{
+  "id": "propunere-aleea-uranus-vest",
+  "localitate": "cluj",
+  "propunere": {
+    "etapa": "elaborare",
+    "publicat": "2026-12-07",
+    "consultare_de_la": "2026-12-07",
+    "consultare_pana_la": "2026-12-22",
+    "pagina": "https://primariaclujnapoca.ro/strategii-urbane/informarea-si-consultarea-publicului-pud-si-puz/",
+    "pdf": "https://files.primariaclujnapoca.ro/2026/12/07/parte-desenata-1.pdf",
+    "email": "registratura@primariaclujnapoca.ro"
+  },
+  "titlu": "P.U.Z. de urbanizare – aleea Uranus – vest",
+  "plansa": {
+    "pagina_pdf": 5,
+    "dpi": 200,
+    "denumire": "U5 – Plan concept propus",
+    "scara": "1:1000",
+    "nota": "Partea desenată are 5 pagini A3 scanate la 200 ppi: p. 1 U.02' „Plan încadrare în PUG” (1:5000), p. 2 U.01 „Plan încadrare în zonă”, p. 3 U.01' „Plan încadrare în zonă (GIS)”, p. 4 U.03 „Plan situație existentă” (1:1000) și p. 5 U5 „Plan concept propus” (1:1000, datată 03.12.2026). Borderoul din partea scrisă anunță la U4 și U5 câte un „Plan reglementări urbanistice”, dar PDF-ul nu are niciun U4, iar U5 se numește „Plan concept propus”; e singura planșă cu zonificarea propusă (U.T.R. Liu, subzona S_Is, limita U.T.R., zona construibilă) și cu inventarul de coordonate, așa că ea e folosită. Planșa e micșorată pe A3: ~6,15 px/m la 200 ppi, adică cam 1:1290, nu 1:1000 cât scrie în cartuș. Legenda e cheia de simboluri, în două casete, ca să rămână afară cele două ștampile de alături; planșa nu dă indicatori pe U.T.R. (ei vin din memoriu și din avizul de oportunitate). Profilul stradal, imaginea aeriană, inventarul de coordonate, cartușul și ștampilele sunt lăsate afară. Pe loturi scriu doar „Locuire”, numărul lotului și două rânduri scurte cu semne „+” (regimul de înălțime, după formă; ilizibile la rezoluția scanării), așa că nu s-a acoperit niciun nume; numele beneficiarilor apar doar în cartuș, departe de suprafața publicată."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Inventar de coordonate de pe planșa U5 (același ca pe U.03), Nord(X)/Est(Y) în Stereo 70: 39 de puncte, numerotate după ridicarea topografică, nu în ordinea conturului (de aici `ordine`, care urmează tabelul), cu lungimile laturilor D(i,i+1) și „S(Supr.PUZ)=21101mp”. Control: colțurile 459 și 461 (nord-vest), 357 (nord-est), 649 (sud-vest), 338 (treapta din latura de sud) și 654 (sud-est, pe aleea Uranus), citite pe linia subțire a limitei, nu pe banda roșie întreruptă, desenată spre exterior. Verificare: 331 (capătul de sus al treptei din latura de sud), 470 (decroșul de pe latura de vest) și 364 și 642, marcajele de vârf de pe latura de nord.",
+    "suprafata_declarata_m2": 21101,
+    "puncte": {
+      "459": [
+        583942.993,
+        395263.418
+      ],
+      "461": [
+        583932.298,
+        395257.702
+      ],
+      "463": [
+        583912.821,
+        395265.101
+      ],
+      "466": [
+        583893.098,
+        395272.594
+      ],
+      "643": [
+        583875.556,
+        395276.463
+      ],
+      "644": [
+        583875.913,
+        395278.87
+      ],
+      "646": [
+        583867.92,
+        395280.21
+      ],
+      "645": [
+        583868.467,
+        395278.335
+      ],
+      "470": [
+        583844.822,
+        395282.265
+      ],
+      "647": [
+        583844.195,
+        395278.178
+      ],
+      "649": [
+        583819.491,
+        395281.403
+      ],
+      "648": [
+        583818.902,
+        395283.295
+      ],
+      "650": [
+        583810.033,
+        395311.765
+      ],
+      "651": [
+        583803.484,
+        395333.088
+      ],
+      "652": [
+        583796.86,
+        395354.392
+      ],
+      "653": [
+        583790.18,
+        395375.875
+      ],
+      "340": [
+        583783.117,
+        395396.911
+      ],
+      "340'": [
+        583783.57,
+        395397.134
+      ],
+      "338": [
+        583777.744,
+        395415.467
+      ],
+      "331": [
+        583782.762,
+        395418.056
+      ],
+      "654": [
+        583774.244,
+        395450.074
+      ],
+      "655": [
+        583786.71,
+        395455.051
+      ],
+      "1": [
+        583800.473,
+        395461.115
+      ],
+      "303": [
+        583814.753,
+        395434.559
+      ],
+      "308": [
+        583819.989,
+        395437.678
+      ],
+      "349": [
+        583828.316,
+        395441.936
+      ],
+      "352": [
+        583834.303,
+        395445.243
+      ],
+      "352'": [
+        583835.233,
+        395445.736
+      ],
+      "656": [
+        583845.903,
+        395451.566
+      ],
+      "657": [
+        583850.156,
+        395453.835
+      ],
+      "658": [
+        583851.934,
+        395454.768
+      ],
+      "659": [
+        583855.607,
+        395456.695
+      ],
+      "660": [
+        583866.85,
+        395463.05
+      ],
+      "357": [
+        583878.271,
+        395469.472
+      ],
+      "358": [
+        583881.761,
+        395458.176
+      ],
+      "641": [
+        583885.94,
+        395444.483
+      ],
+      "642": [
+        583896.28,
+        395412.114
+      ],
+      "364": [
+        583900.961,
+        395397.211
+      ],
+      "367": [
+        583910.945,
+        395365.431
+      ]
+    },
+    "ordine": [
+      "459",
+      "461",
+      "463",
+      "466",
+      "643",
+      "644",
+      "646",
+      "645",
+      "470",
+      "647",
+      "649",
+      "648",
+      "650",
+      "651",
+      "652",
+      "653",
+      "340",
+      "340'",
+      "338",
+      "331",
+      "654",
+      "655",
+      "1",
+      "303",
+      "308",
+      "349",
+      "352",
+      "352'",
+      "656",
+      "657",
+      "658",
+      "659",
+      "660",
+      "357",
+      "358",
+      "641",
+      "642",
+      "364",
+      "367"
+    ],
+    "laturi_declarate_m": {
+      "459": 12.127,
+      "461": 20.835,
+      "463": 21.098,
+      "466": 17.964,
+      "643": 2.433,
+      "644": 8.105,
+      "646": 1.953,
+      "645": 23.969,
+      "470": 4.135,
+      "647": 24.914,
+      "649": 1.982,
+      "648": 29.819,
+      "650": 22.306,
+      "651": 22.31,
+      "652": 22.498,
+      "653": 22.19,
+      "340": 0.505,
+      "340'": 19.236,
+      "338": 5.647,
+      "331": 33.132,
+      "654": 13.423,
+      "655": 15.04,
+      "1": 30.152,
+      "303": 6.095,
+      "308": 9.353,
+      "349": 6.84,
+      "352": 1.053,
+      "352'": 12.159,
+      "656": 4.82,
+      "657": 2.008,
+      "658": 4.148,
+      "659": 12.915,
+      "660": 13.103,
+      "357": 11.823,
+      "358": 14.317,
+      "641": 33.98,
+      "642": 15.621,
+      "364": 33.311,
+      "367": 106.929
+    },
+    "nota": "Toate cele 39 de laturi se potrivesc la 1 cm. Aria coordonatelor, 20.909,1 mp, e cu 0,9% sub cei 21.101 mp tipăriți sub tabel, dar aproape de cei 20.895 mp din acte (memoriul). Diferența vine de la ieșirea străzii noi în aleea Uranus: planșele U5 și U.03 desenează latura de nord a ieșirii cu ~6 m mai la nord decât traseul 308-303-1 din tabel (colțul desenat cade la 0,25 m de punctul 308, capătul de pe aleea Uranus la ~6,6 m de punctul 1); cu colțurile desenate în locul punctelor 303 și 1, aria ar fi 21.104 mp, cât e tipărit. Limita publicată e cea din tabel, așa că fâșia de ~195 mp dintre cele două linii nu apare în planșa decupată. Punctul 656 nu e folosit: linia cadastrală de lângă eticheta lui atinge limita la 1,5 m de el."
+  },
+  "gcp_px": {
+    "459": [
+      442.0,
+      917.0
+    ],
+    "461": [
+      428.0,
+      991.0
+    ],
+    "357": [
+      1769.0,
+      917.0
+    ],
+    "649": [
+      775.0,
+      1611.0
+    ],
+    "338": [
+      1634.0,
+      1609.0
+    ],
+    "654": [
+      1844.0,
+      1566.0
+    ]
+  },
+  "verificare_px": {
+    "331": [
+      1642.0,
+      1573.0
+    ],
+    "470": [
+      729.0,
+      1461.0
+    ],
+    "364": [
+      1301.0,
+      916.0
+    ],
+    "642": [
+      1402.0,
+      917.0
+    ]
+  },
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      2088,
+      1384,
+      2602,
+      1633
+    ],
+    [
+      2088,
+      1633,
+      2560,
+      1893
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Liu",
+      "denumire": "Zonă de locuințe cu regim redus de înălțime, pe un parcelar de tip urban: locuințe individuale izolate, cuplate sau înșiruite, cu funcțiunile complementare admise; tot teritoriul P.U.Z.-ului, din care 14.633 mp zonă de locuire, 4.291 mp străzi noi, 1.369 mp subzona S_Is și 602 mp zone verzi cu acces public (bilanțul memoriului)",
+      "pot_max": "35%",
+      "cut_max": "0,9",
+      "h_max": "nestabilită (nici memoriul, nici avizul de oportunitate nu dau o înălțime)"
+    },
+    {
+      "cod": "S_Is",
+      "denumire": "Subzonă de instituții și servicii publice sau de interes public, în clădiri dedicate: pe planșă „imobil dotări cu acces public”, pe parcela din colțul de nord-est (1.369 mp)",
+      "pot_max": "cel mult 60% (cel din R.G.U. sau din normele specifice programului de arhitectură, fără a trece de 60%)",
+      "cut_max": "cel mult 2,2 (cu aceeași regulă)",
+      "h_max": "nestabilită (nici memoriul, nici avizul de oportunitate nu dau o înălțime)"
+    }
+  ],
+  "modifica": [],
+  "diferente_fata_de_plansa": [],
+  "conditii": [
+    "Accesul auto se face din aleea Uranus (nr. cad. 351807, în domeniul public).",
+    "Se propune o stradă nouă între strada Praga și aleea Uranus, cu ampriza de circa 15 m: carosabil cu două sensuri, parcări longitudinale, trotuare și aliniamente verzi pe ambele părți (memoriul dă un carosabil de 7 m, profilul de pe planșă 6 m: 1,80 trotuar + 1,45 zonă verde + 2,50 parcare + 6,00 carosabil + 1,45 zonă verde + 1,80 trotuar). Profilele transversale urmează Anexa 6 a R.L.U. al P.U.G.",
+    "Trei străzi private de incintă, sub 35 m lungime și cu ampriza de 6 m, de tip „shared space”: zonă rezidențială, cu viteza de cel mult 20 km/h, prioritate pentru pietoni și staționare doar în locurile amenajate.",
+    "Parcarea se face în întregime în interiorul parcelelor, la sol sau în clădiri.",
+    "Spațiul verde pe sol natural: cel puțin 40% din zona de locuire (5.853 mp în bilanțul memoriului).",
+    "Zone verzi amenajate cu acces public: 602 mp în bilanț; avizul de oportunitate le cere ca subzonă verde cu acces public nelimitat (P.O.T. max. 5%, C.U.T. max. 0,1), plantată lângă stradă sau compactă, ca scuar sau grădină. Planșa nu le delimitează separat.",
+    "Circulațiile noi și echiparea tehnico-edilitară cad în sarcina proprietarilor parcelelor din zona reglementată, iar toate investițiile propuse prin P.U.Z. în sarcina inițiatorilor; autoritățile publice locale nu au sarcini financiare."
+  ]
+}
