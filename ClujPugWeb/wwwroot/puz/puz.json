@@ -2397,6 +2397,128 @@
   ]
  },
  {
+  "id": "propunere-colonia-sopor-etapa-ii",
+  "localitate": "cluj",
+  "propunere": {
+   "etapa": "aprobare",
+   "publicat": "2026-10-23",
+   "consultare_de_la": "2026-10-23",
+   "consultare_pana_la": "2026-11-07",
+   "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-de-urbanizare-colonia-sopor-etapa-ii/",
+   "pdf": "https://files.primariaclujnapoca.ro/2026/10/23/anexe-colonia-sopor.pdf",
+   "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/10/23/proiect-de-hotarare-colonia-sopor.pdf",
+   "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "data": "2026-10-23",
+  "titlu": "P.U.Z. de urbanizare – Colonia Sopor – etapa II",
+  "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-de-urbanizare-colonia-sopor-etapa-ii/",
+  "pdf": "https://files.primariaclujnapoca.ro/2026/10/23/anexe-colonia-sopor.pdf",
+  "utr": [
+   {
+    "cod": "Lid*",
+    "denumire": "Locuințe cu regim redus de înălțime, de mică densitate, pe teritorii fără infrastructură completă – locuințe individuale (unifamiliale), cu o unitate locativă pe parcelă, și anexele lor; regim de construire izolat; parcelele 1-14",
+    "pot_max": "20%",
+    "cut_max": "0,4",
+    "h_max": "8 m la cornișă sau atic, 12 m la coamă; cel mult două niveluri supraterane: (S)+P+M, (S)+P+E sau D+P"
+   },
+   {
+    "cod": "S_Is*",
+    "denumire": "Subzonă de instituții și servicii publice și de interes public – funcțiuni de sănătate și asistență socială, de învățământ și cercetare, culturale și de cult; regim de construire izolat; parcela 15",
+    "pot_max": "60%",
+    "cut_max": "2,2",
+    "h_max": "8 m la cornișă sau atic, 12 m la coamă; (S)+P+M, (S)+P+1 sau D+P"
+   },
+   {
+    "cod": "S_Va*",
+    "denumire": "Subzonă verde – scuar, grădină, parc cu acces public nelimitat – plantații, alei pietonale și velo, mobilier urban, amenajări pentru joacă, odihnă și sport; două suprafețe, la nord și lângă parcela 6",
+    "pot_max": "5%",
+    "cut_max": "0,1",
+    "h_max": "4 m la cornișă; (S/D)+P"
+   }
+  ],
+  "suprafata_m2": 16360,
+  "imagine": "puz/propunere-colonia-sopor-etapa-ii/plansa.webp",
+  "bounds": {
+   "west": 23.6553972,
+   "south": 46.7407673,
+   "east": 23.6575259,
+   "north": 46.7431376
+  },
+  "limita": [
+   [
+    23.6566907,
+    46.7430154
+   ],
+   [
+    23.6567569,
+    46.743115
+   ],
+   [
+    23.6572682,
+    46.743087
+   ],
+   [
+    23.6571636,
+    46.7428908
+   ],
+   [
+    23.6574487,
+    46.742835
+   ],
+   [
+    23.6573793,
+    46.7426859
+   ],
+   [
+    23.6562488,
+    46.740798
+   ],
+   [
+    23.6561727,
+    46.740836
+   ],
+   [
+    23.6559927,
+    46.7409145
+   ],
+   [
+    23.6558128,
+    46.7409848
+   ],
+   [
+    23.6556329,
+    46.7410551
+   ],
+   [
+    23.6554687,
+    46.7411379
+   ],
+   [
+    23.6554879,
+    46.7411862
+   ]
+  ],
+  "georeferentiere": {
+   "metoda": "caroiaj Stereo70, limită trasată pe planșă",
+   "puncte": 5,
+   "rms_m": 0.19
+  },
+  "legenda": "puz/propunere-colonia-sopor-etapa-ii/legenda.webp",
+  "conditii": [
+   "U.T.R. Lid*: parcele de cel puțin 800 mp (regulamentul, art. 4, și planșa), cu o singură clădire pe parcelă. Clădirile se retrag cel puțin 5 m de la aliniament (la parcelele de colț, de la ambele; garajele 6 m), de la limitele laterale cel puțin jumătate din înălțime, dar nu mai puțin de 4,50 m (garajele se pot alipi, cu calcan de cel mult 2,80 m), iar de la limita posterioară cel puțin înălțimea clădirii, dar nu mai puțin de 12 m (și garajele).",
+   "U.T.R. S_Is* (parcela 15, de cel puțin 800 mp): clădirile se retrag cel puțin 5 m de la aliniament și cel puțin jumătate din înălțime, dar nu mai puțin de 4,5 m, de la limitele laterale și posterioară; parcarea se face numai în interiorul parcelei, în garaje colective subterane sau supraterane ori la sol, după Anexa 2 a R.L.U. al P.U.G.",
+   "U.T.R. S_Va*: suprafața de lângă parcela 6 de cel puțin 185 mp, cea de la nord de cel puțin 1330 mp (planșa și regulamentul); clădirile se retrag cel puțin 4,5 m de la limitele laterale și posterioare; parcarea e interzisă, în afară de vehiculele de întreținere.",
+   "Accesul în zonă se face din circulația publică nr. cad. 354532, care se desprinde din str. Borhanciului spre sud-est (în dreptul nr. 108A), iar pe parcelele de locuințe din strada „B” propusă, cu ampriza de 9 m, respectiv 11,3 m; pe o parcelă, un singur acces pietonal și un singur acces carosabil, lat de 3-6 m. La locuințe se asigură două locuri de parcare în parcelă (și două pentru serviciile de proximitate).",
+   "Înainte de autorizațiile de construire pe parcelele cu acces din ea: strada „B” se înscrie în C.F. ca „drum”, se echipează edilitar (inclusiv rețea pluvială) și partea ei carosabilă se aduce la stratul de uzură, pe baza unui proiect de specialitate care respectă NP 051/2012, cu avizul Poliției Rutiere pentru semnalizare; până la recepția construcțiilor se fac trotuarele și iluminatul stradal. Strada „B” are acces public nelimitat.",
+   "Fâșia necesară regularizării circulației publice nr. cad. 354532 de-a lungul P.U.Z.-ului (259,9 mp pe planșă) se dezmembrează din parcela inițială, se înscrie în C.F. ca „drum” și se aduce la stratul de uzură până la recepția străzii „B”.",
+   "Strada „B” și fâșia pentru circulația publică nr. cad. 354532 se transferă gratuit în domeniul public, conform planșei A.05 „Plan proprietatea asupra terenurilor”, înainte de recepția locuințelor.",
+   "Cele două parcele S_Va* se înscriu în C.F. ca „spațiu verde cu acces public nelimitat” și se amenajează pe baza unui proiect de specialitate înainte de recepția locuințelor; în ele se prevăd iluminat public, puncte de alimentare cu apă și un spațiu pentru deșeuri și resturi vegetale (compost).",
+   "Toate clădirile se racordează la rețelele publice; până la canalizarea publică, apele uzate se epurează în sisteme individuale. Apele pluviale se gestionează individual sau colectiv și nu se scurg spre domeniul public sau spre vecini; firidele de branșament se integrează în împrejmuire, cablurile nu se montează aerian, iar fiecare parcelă are un spațiu pentru deșeuri pe 5 fracții, accesibil din spațiul public.",
+   "Spații verzi pe sol natural: cel puțin 50% din fiecare parcelă Lid*, 20% în S_Is* și 60% în S_Va* (regulamentul, art. 13); arborii maturi nu se taie decât dacă sunt un pericol sau împiedică construcțiile. Împrejmuirile au cel mult 2,2 m, cu soclu opac de cel mult 80 cm.",
+   "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ]
+ },
+ {
   "id": "2026-628",
   "localitate": "cluj",
   "hcl": "628/2026",

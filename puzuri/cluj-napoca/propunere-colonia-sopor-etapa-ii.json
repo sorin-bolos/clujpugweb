@@ -1,0 +1,200 @@
+{
+  "id": "propunere-colonia-sopor-etapa-ii",
+  "localitate": "cluj",
+  "propunere": {
+    "etapa": "aprobare",
+    "publicat": "2026-10-23",
+    "consultare_de_la": "2026-10-23",
+    "consultare_pana_la": "2026-11-07",
+    "pagina": "https://primariaclujnapoca.ro/cetateni/dezbatere-publica/planul-urbanistic-zonal-de-urbanizare-colonia-sopor-etapa-ii/",
+    "pdf": "https://files.primariaclujnapoca.ro/2026/10/23/anexe-colonia-sopor.pdf",
+    "proiect_hotarare": "https://files.primariaclujnapoca.ro/2026/10/23/proiect-de-hotarare-colonia-sopor.pdf",
+    "email": "consultarepublica@primariaclujnapoca.ro"
+  },
+  "titlu": "P.U.Z. de urbanizare – Colonia Sopor – etapa II",
+  "plansa": {
+    "pagina_pdf": 11,
+    "dpi": 300,
+    "denumire": "A.03 – Reglementări urbanistice",
+    "scara": "1:600",
+    "nota": "PDF-ul „Anexe” are 11 pagini A4 scanate la 300 ppi: p. 1-10 sunt Regulamentul local de urbanism (Anexa 1), iar p. 11 e singura planșă, A.03 „Reglementări urbanistice” (Anexa 2; cartuș: P.U.Z. de urbanizare – zona Colonia Sopor, etapa II, proiect nr. 114/2022, scara 1:600, data 08.04.2026), micșorată pe A4 (~6,6 px/m la 300 ppi, adică ~1:1800), cu nordul în sus. Proiectul de hotărâre numește planșa „A.03. Reglementări urbanistice”. La vest e desenat conturul P.U.Z.-ului aprobat prin HCL 462/2025 („etapa 1”, publicat pe hartă), iar la nord limita P.U.Z.-ului aprobat prin HCL 510/2022. Proiectul de hotărâre nu modifică P.U.Z.-ul etapei I: e un P.U.Z. separat, pentru terenul vecin de la est (nr. cad. 312951, 300131 și 312870), a cărui stradă „B” continuă strada „A” a etapei I; doar în preambul raportul de specialitate e citat cu denumirea P.U.Z.-ului etapei I („strada Soporului – latura nordică”). Legenda cuprinde cheia de simboluri (limite, zonificare, construcții și amenajări, accese), blocul „U.T.R. conform P.U.G. Cluj-Napoca” cu P.O.T., C.U.T. și înălțimi pentru Lid*, S_Va* și S_Is* și tabelul „Suprafețe minime parcele rezultate în urma PUZ-ului”; cheia e scrisă mărunt și se citește greu în scanare, dar denumirile și indicatorii U.T.R. sunt și în proiectul de hotărâre. Bilanțurile teritoriale (existent și propus), bilanțul locurilor de parcare, profilele stradale, secțiunile S-01 și S-02, cartușul și ștampila sunt lăsate afară. Pe loturi scrie doar „PARCELA 1”-„PARCELA 15”, cu cote, iar vecinii sunt notați cu numere cadastrale; numele beneficiarilor apar doar în eticheta „Zonă reglementată” de la est de limită și în cartuș, iar un nume de vecin pe lotul de la est de colțul de sud-est, toate în afara suprafeței publicate, așa că nu s-a acoperit niciun nume. Parcelele 1-14 sunt U.T.R. Lid*, parcela 15 e S_Is*, cele două suprafețe S_Va* sunt la nord și lângă parcela 6, iar strada „B” (hașurată gri) leagă str. Colonia Soporului de strada „A” a etapei I."
+  },
+  "coordonate": {
+    "crs": "EPSG:3844",
+    "sursa": "Planșa nu are inventar de coordonate și nici caroiaj Stereo 70. Pe ea e desenat însă, la vest, conturul P.U.Z.-ului aprobat prin HCL 462/2025 („PUZ aprobat cu HCL nr. 462 din 7 iulie 2025 – etapa 1”), publicat pe hartă din inventarul lui de coordonate (rețeta 2025-462); latura lui de est (502-504, 223,57 m) e chiar latura de vest a acestui P.U.Z. Colțurile acelui contur, citite pe planșă pe linia lui punctată groasă, sunt punctele de control, cu coordonatele din inventarul HCL 462/2025 (`repere`): H462_520 (colțul de nord-vest al etapei I), H462_551 și H462_555 (colțurile scobiturii de pe latura ei de nord), H462_502 (colțul comun: nord-est al etapei I, vârful 9 al acestei etape) și H462_504 (colțul comun de la stradă); de verificare: H462_552 și H462_554. Potrivirea afină dă 6,6 px/m și reziduuri de 0,02-0,36 m la control și de 0,35 și 0,61 m la verificare. Verificări independente: latura de vest a etapei I (511-520, din inventar) cade pe linia desenată pe toată lungimea vizibilă, la 0,3-0,5 m; laturile 10-12 și 12-13 ies 39,20 m și 23,22 m, față de cotele 39,36 m și 23,09 m de pe planșă; clădirile existente desenate pe planșă cad pe acoperișurile din imaginea satelitară. Vârful 10 cade la 0,1 m de punctul 120 din inventarul P.U.Z.-ului vecin aprobat prin HCL 510/2022 (modificat prin HCL 645/2025), iar punctul lui 123 cade pe latura 12-13; între ele însă, limita publicată a acelui P.U.Z. (punctele 121-122-123, cu un zigzag) intră până la ~10 m în colțul de nord-est al acestei zone, o suprapunere de ~135 mp pe care planșa de față nu o arată (aici limita P.U.Z. 510 e desenată mai la nord, ca o linie dreaptă). Metoda cu repere OpenStreetMap a fost încercată și lăsată: clădirile din OSM se abat de la cele desenate (și de la acoperișuri) cu 3-7 m, în direcții diferite. Limita e trasată (`limita_px`) pe conturul zonei reglementate: latura de vest pe linia comună cu etapa I, la nord linia punctată 9-10-12-13-15 (cu scobitura din dreptul zonei A), latura de est pe linia groasă continuă, iar spre stradă marginea de nord a circulației publice existente (nr. cad. 354532), astfel încât fâșia rezervată lărgirii drumului (259,9 mp) rămâne înăuntru. Aria trasată, 16 360 mp, față de suprafața măsurată de 16 031 mp (15 986 mp din acte) din bilanț și din Art. 1 al proiectului de hotărâre: +2,0%.",
+    "suprafata_declarata_m2": 16031,
+    "puncte": {}
+  },
+  "repere": {
+    "H462_520": [
+      583484.313,
+      397407.562
+    ],
+    "H462_551": [
+      583468.677,
+      397441.471
+    ],
+    "H462_552": [
+      583473.273,
+      397443.626
+    ],
+    "H462_554": [
+      583472.903,
+      397458.337
+    ],
+    "H462_555": [
+      583484.14,
+      397463.53
+    ],
+    "H462_502": [
+      583475.81,
+      397489.03
+    ],
+    "H462_504": [
+      583273.7,
+      397393.45
+    ]
+  },
+  "gcp_px": {
+    "H462_520": [
+      619,
+      778
+    ],
+    "H462_551": [
+      846,
+      877
+    ],
+    "H462_555": [
+      988,
+      776
+    ],
+    "H462_502": [
+      1156,
+      830
+    ],
+    "H462_504": [
+      537,
+      2155
+    ]
+  },
+  "verificare_px": {
+    "H462_552": [
+      854,
+      849
+    ],
+    "H462_554": [
+      957,
+      850
+    ]
+  },
+  "limita_px": [
+    [
+      1156,
+      832
+    ],
+    [
+      1190,
+      760
+    ],
+    [
+      1447,
+      783
+    ],
+    [
+      1393,
+      925
+    ],
+    [
+      1536,
+      967
+    ],
+    [
+      1500,
+      1075
+    ],
+    [
+      918,
+      2441
+    ],
+    [
+      880,
+      2413
+    ],
+    [
+      790,
+      2355
+    ],
+    [
+      700,
+      2303
+    ],
+    [
+      610,
+      2251
+    ],
+    [
+      528,
+      2190
+    ],
+    [
+      538,
+      2155
+    ]
+  ],
+  "decupaj": {
+    "buffer_m": 1.5,
+    "exclude_px": []
+  },
+  "legenda_px": [
+    [
+      1868,
+      1080,
+      2205,
+      1876
+    ],
+    [
+      1866,
+      2226,
+      2233,
+      2552
+    ]
+  ],
+  "utr": [
+    {
+      "cod": "Lid*",
+      "denumire": "Locuințe cu regim redus de înălțime, de mică densitate, pe teritorii fără infrastructură completă – locuințe individuale (unifamiliale), cu o unitate locativă pe parcelă, și anexele lor; regim de construire izolat; parcelele 1-14",
+      "pot_max": "20%",
+      "cut_max": "0,4",
+      "h_max": "8 m la cornișă sau atic, 12 m la coamă; cel mult două niveluri supraterane: (S)+P+M, (S)+P+E sau D+P"
+    },
+    {
+      "cod": "S_Is*",
+      "denumire": "Subzonă de instituții și servicii publice și de interes public – funcțiuni de sănătate și asistență socială, de învățământ și cercetare, culturale și de cult; regim de construire izolat; parcela 15",
+      "pot_max": "60%",
+      "cut_max": "2,2",
+      "h_max": "8 m la cornișă sau atic, 12 m la coamă; (S)+P+M, (S)+P+1 sau D+P"
+    },
+    {
+      "cod": "S_Va*",
+      "denumire": "Subzonă verde – scuar, grădină, parc cu acces public nelimitat – plantații, alei pietonale și velo, mobilier urban, amenajări pentru joacă, odihnă și sport; două suprafețe, la nord și lângă parcela 6",
+      "pot_max": "5%",
+      "cut_max": "0,1",
+      "h_max": "4 m la cornișă; (S/D)+P"
+    }
+  ],
+  "modifica": [],
+  "diferente_fata_de_plansa": [],
+  "conditii": [
+    "U.T.R. Lid*: parcele de cel puțin 800 mp (regulamentul, art. 4, și planșa), cu o singură clădire pe parcelă. Clădirile se retrag cel puțin 5 m de la aliniament (la parcelele de colț, de la ambele; garajele 6 m), de la limitele laterale cel puțin jumătate din înălțime, dar nu mai puțin de 4,50 m (garajele se pot alipi, cu calcan de cel mult 2,80 m), iar de la limita posterioară cel puțin înălțimea clădirii, dar nu mai puțin de 12 m (și garajele).",
+    "U.T.R. S_Is* (parcela 15, de cel puțin 800 mp): clădirile se retrag cel puțin 5 m de la aliniament și cel puțin jumătate din înălțime, dar nu mai puțin de 4,5 m, de la limitele laterale și posterioară; parcarea se face numai în interiorul parcelei, în garaje colective subterane sau supraterane ori la sol, după Anexa 2 a R.L.U. al P.U.G.",
+    "U.T.R. S_Va*: suprafața de lângă parcela 6 de cel puțin 185 mp, cea de la nord de cel puțin 1330 mp (planșa și regulamentul); clădirile se retrag cel puțin 4,5 m de la limitele laterale și posterioare; parcarea e interzisă, în afară de vehiculele de întreținere.",
+    "Accesul în zonă se face din circulația publică nr. cad. 354532, care se desprinde din str. Borhanciului spre sud-est (în dreptul nr. 108A), iar pe parcelele de locuințe din strada „B” propusă, cu ampriza de 9 m, respectiv 11,3 m; pe o parcelă, un singur acces pietonal și un singur acces carosabil, lat de 3-6 m. La locuințe se asigură două locuri de parcare în parcelă (și două pentru serviciile de proximitate).",
+    "Înainte de autorizațiile de construire pe parcelele cu acces din ea: strada „B” se înscrie în C.F. ca „drum”, se echipează edilitar (inclusiv rețea pluvială) și partea ei carosabilă se aduce la stratul de uzură, pe baza unui proiect de specialitate care respectă NP 051/2012, cu avizul Poliției Rutiere pentru semnalizare; până la recepția construcțiilor se fac trotuarele și iluminatul stradal. Strada „B” are acces public nelimitat.",
+    "Fâșia necesară regularizării circulației publice nr. cad. 354532 de-a lungul P.U.Z.-ului (259,9 mp pe planșă) se dezmembrează din parcela inițială, se înscrie în C.F. ca „drum” și se aduce la stratul de uzură până la recepția străzii „B”.",
+    "Strada „B” și fâșia pentru circulația publică nr. cad. 354532 se transferă gratuit în domeniul public, conform planșei A.05 „Plan proprietatea asupra terenurilor”, înainte de recepția locuințelor.",
+    "Cele două parcele S_Va* se înscriu în C.F. ca „spațiu verde cu acces public nelimitat” și se amenajează pe baza unui proiect de specialitate înainte de recepția locuințelor; în ele se prevăd iluminat public, puncte de alimentare cu apă și un spațiu pentru deșeuri și resturi vegetale (compost).",
+    "Toate clădirile se racordează la rețelele publice; până la canalizarea publică, apele uzate se epurează în sisteme individuale. Apele pluviale se gestionează individual sau colectiv și nu se scurg spre domeniul public sau spre vecini; firidele de branșament se integrează în împrejmuire, cablurile nu se montează aerian, iar fiecare parcelă are un spațiu pentru deșeuri pe 5 fracții, accesibil din spațiul public.",
+    "Spații verzi pe sol natural: cel puțin 50% din fiecare parcelă Lid*, 20% în S_Is* și 60% în S_Va* (regulamentul, art. 13); arborii maturi nu se taie decât dacă sunt un pericol sau împiedică construcțiile. Împrejmuirile au cel mult 2,2 m, cu soclu opac de cel mult 80 cm.",
+    "Toate investițiile propuse prin P.U.Z. sunt suportate de beneficiari."
+  ]
+}
