@@ -1932,7 +1932,7 @@ def cmd_audit(r, args):
     checks.append("commit %s: %d fișiere" % (git("rev-parse", "--short", commit).strip(), len(files)))
     if not msg.startswith("PUZ "):
         problems.append("ultimul commit nu e al unui PUZ: %s" % (msg.splitlines() or [""])[0])
-    elif ref not in msg and not stare == "integrat":
+    elif ref not in msg and not stare == "integrat" and not is_proposal(r):
         notes.append("mesajul commit-ului nu pomenește %s" % ref)
     if outside:
         problems.append("commit-ul atinge fișiere din afara PUZ-ului: %s" % ", ".join(outside))

@@ -950,7 +950,8 @@ function amendmentsHtml(puz) {
 function differencesHtml(puz) {
     var items = puz.diferente_fata_de_plansa || [];
     return items.length
-        ? '<div class="puz-diff"><strong>' + (isProposal(puz) ? 'Textul proiectului de hotărâre' : 'Textul hotărârii') +
+        ? '<div class="puz-diff"><strong>' + (!isProposal(puz) ? 'Textul hotărârii' :
+            puz.propunere.etapa === 'aprobare' ? 'Textul proiectului de hotărâre' : 'Partea scrisă a propunerii') +
           ' diferă de planșă:</strong>' + itemsHtml(items) + '</div>'
         : '';
 }
